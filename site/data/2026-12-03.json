@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T07:40+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "AWS re:InventでAmazon初のオープンウェイトモデル「Ergo」が発表され、AIエージェント基盤をめぐる動きが加速",
+  "items": [
+    {
+      "title": "Amazon、高速かつ低コストなオープンウェイトモデル「Ergo」を発表",
+      "original_title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "summary": "AmazonがAWS re:Inventで、初のオープンウェイトモデル「Ergo」を発表しました。高速でコスト効率が高いモデルとして紹介され、Hacker Newsでは1600ポイント超と大きな注目を集めています。AWSはあわせてBedrock、Graviton5、Trainiumの新機能も発表しており、より高度なエージェントを支える基盤の強化が狙いです。",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50718402",
+      "author": null,
+      "category": "ai",
+      "score": 10,
+      "tags": [
+        "Amazon Ergo",
+        "オープンウェイト",
+        "AWS",
+        "re:Invent"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50718410"
+        },
+        {
+          "source": "rss",
+          "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+        }
+      ]
+    },
+    {
+      "title": "Ty 1.0 リリース：高速なPython型チェッカー兼言語サーバー",
+      "original_title": "Ty 1.0: Fast Python type checker and language server",
+      "summary": "高速なPython型チェッカーおよび言語サーバー「Ty」がバージョン1.0に到達しました。Hacker Newsで670ポイント超を集めており、Pythonの型チェックとエディタ連携の選択肢として注目されています。",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50717444",
+      "author": null,
+      "category": "backend",
+      "score": 8,
+      "tags": [
+        "Python",
+        "Ty",
+        "型チェック",
+        "言語サーバー"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAIとAWSがre:Inventでパートナーシップを拡大",
+      "original_title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAIとAWSは、企業のサイバー防御の強化とAI活用を支援するため、パートナーシップを拡大すると発表しました。AWS re:Inventでの発表です。",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "OpenAI",
+        "AWS",
+        "re:Invent"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT Plusで「dots」が世界中で利用可能に",
+      "original_title": "Bringing dots to more people in ChatGPT",
+      "summary": "OpenAIは、日常的なタスクを先回りして処理するプロアクティブなアシスタント「dots」を、ChatGPT Plusの全世界のユーザー向けに提供開始しました。",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "ChatGPT",
+        "OpenAI",
+        "dots"
+      ],
+      "related": []
+    },
+    {
+      "title": "AWS、ソフトウェアサプライチェーンや脅威対策を強化する「AWS Continuum」を拡張",
+      "original_title": "AWS is making a higher standard of security possible",
+      "summary": "AWSはre:Inventで、AWS Continuumにソフトウェアサプライチェーン保護や脅威対策などの新機能を追加したと発表しました。セキュリティ水準の引き上げを目的としています。",
+      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "AWS",
+        "セキュリティ",
+        "サプライチェーン"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claudeの5分間プロンプトキャッシュとGPTの30分キャッシュ：中断コストの比較",
+      "original_title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "summary": "Claudeの5分間のプロンプトキャッシュとGPTの30分間キャッシュを比べ、作業の中断がコストにどう影響するかを論じた記事です。Hacker Newsで440ポイント超を集めました。",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50717029",
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "プロンプトキャッシュ",
+        "Claude",
+        "GPT",
+        "コスト"
+      ],
+      "related": []
+    },
+    {
+      "title": "Varlock、Cloudflareに参画",
+      "original_title": "Varlock is joining Cloudflare",
+      "summary": "環境変数に構造化されたスキーマ検証とセキュリティガードレールを提供するVarlockが、Cloudflareに参画することを発表しました。",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "Cloudflare",
+        "Varlock",
+        "環境変数"
+      ],
+      "related": []
+    },
+    {
+      "title": "ATProtoのプライベートデータプロトコルがベータ版に",
+      "original_title": "ATProto's private data protocol is now in beta",
+      "summary": "ATProtoのプライベートデータ向けプロトコルがベータ版として公開されました。Hacker Newsで380ポイント超を集めています。",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50719485",
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "ATProto",
+        "プロトコル",
+        "プライベートデータ"
+      ],
+      "related": []
+    },
+    {
+      "title": "Backblaze、B2上のファイル名を広告トラッカーへ再び送信",
+      "original_title": "Backblaze sending the names of files on B2 to an ad tracker again",
+      "summary": "BackblazeがB2に保存されたファイルの名前を広告トラッカーに送信していると指摘する投稿です。再発として報告されており、Hacker Newsで350ポイント超を集めました。",
+      "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50717723",
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "Backblaze",
+        "プライバシー",
+        "B2"
+      ],
+      "related": []
+    },
+    {
+      "title": "WebP画像を黒塗りする際の注意点",
+      "original_title": "Take care redacting WebP images",
+      "summary": "WebP画像をリダクション（黒塗り）する際に注意すべき点を扱った記事です。Lobstersのgraphics・privacyタグで共有されました。",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/pyhph5/take_care_redacting_webp_images",
+      "author": null,
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "WebP",
+        "プライバシー",
+        "画像"
+      ],
+      "related": []
+    },
+    {
+      "title": "Laravelを再構想したRust製フルスタックフレームワーク「Laravel Rust」",
+      "original_title": "Laravel, reimagined in Rust: The fastest full-stack framework in the world",
+      "summary": "Laravelの設計をRustで再構想したフルスタックフレームワークが紹介されました。「世界最速」を掲げており、Hacker NewsとLobstersの両方で話題になっています。",
+      "url": "https://laravel.com/rust",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50718151",
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "Laravel",
+        "Rust",
+        "フレームワーク"
+      ],
+      "related": [
+        {
+          "source": "lobsters",
+          "url": "https://lobste.rs/s/olmjh7/introducing_laravel_rust"
+        }
+      ]
+    },
+    {
+      "title": "パスキーは正しく実装すれば最強で美しい",
+      "original_title": "パスキーは最強で美しいよ、正しく実装すればね",
+      "summary": "パスキーを正しく実装することの価値を論じたZennの記事です。150以上のいいねを集めています。",
+      "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
+      "source": "zenn",
+      "post_url": null,
+      "author": "Kanta Oikawa",
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "パスキー",
+        "認証",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "CSSの「corner-shape」で面取りされた角を作る",
+      "original_title": "Creating Beveled Corners with “corner-shape”",
+      "summary": "CSSの corner-shape プロパティを使って、面取り（ベベル）された角を作る方法を紹介する記事です。",
+      "url": "https://www.joshwcomeau.com/css/bevel-corners/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/0errbn/creating_beveled_corners_with_corner",
+      "author": null,
+      "category": "web",
+      "score": 4,
+      "tags": [
+        "CSS",
+        "corner-shape"
+      ],
+      "related": []
+    },
+    {
+      "title": "TinyGo 0.45.0 リリース",
+      "original_title": "TinyGo 0.45.0",
+      "summary": "小型デバイスやWebAssembly向けのGoコンパイラであるTinyGoのバージョン0.45.0がリリースされました。",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50724771",
+      "author": null,
+      "category": "backend",
+      "score": 4,
+      "tags": [
+        "TinyGo",
+        "Go",
+        "リリース"
+      ],
+      "related": []
+    },
+    {
+      "title": "AIエージェント時代のE2E自動テストフレームワーク「e2e」",
+      "original_title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+      "summary": "AIエージェント時代を想定したE2E自動テストフレームワーク「e2e」を紹介するZennの記事です。",
+      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "source": "zenn",
+      "post_url": null,
+      "author": "tsuemura",
+      "category": "web",
+      "score": 4,
+      "tags": [
+        "E2Eテスト",
+        "AIエージェント",
+        "Zenn"
+      ],
+      "related": []
+    }
+  ]
+}
