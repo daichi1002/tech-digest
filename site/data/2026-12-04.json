@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:40+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "ポスト量子暗号への移行が各社で本格化し、Cloudflareは2027年までの完全対応を表明",
+  "items": [
+    {
+      "title": "Cloudflare、2027年までに完全なポスト量子対応を表明",
+      "original_title": "Cloudflare will be fully post-quantum in 2027",
+      "summary": "Cloudflareが2027年にサービス全体をポスト量子暗号に対応させると発表し、HNで650ポイントと大きな注目を集めました。関連してポスト量子暗号への移行に関する共同声明や、Tailscale v1.106でのポスト量子鍵交換の対応も話題になっています。インフラ事業者による移行が本格化しており、利用側も対応状況の確認が必要になりそうです。",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50744609",
+      "author": null,
+      "category": "infra",
+      "score": 9,
+      "tags": [
+        "ポスト量子暗号",
+        "Cloudflare",
+        "Tailscale",
+        "セキュリティ"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50740554"
+        },
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50750276"
+        }
+      ]
+    },
+    {
+      "title": "ポスト量子WireGuardとWireGuard v2、AIによる発見の動向",
+      "original_title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "summary": "ポスト量子対応のWireGuardやWireGuard v2、そして進行中のAIによる発見について扱った投稿で、HNで975ポイントを集めました。VPNの基盤プロトコルの今後に関わる話題として注目されています。",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50736464",
+      "author": null,
+      "category": "infra",
+      "score": 8,
+      "tags": [
+        "WireGuard",
+        "ポスト量子暗号",
+        "VPN"
+      ],
+      "related": []
+    },
+    {
+      "title": "MiniMax M4が発表、オープンウェイトモデルの差も議論に",
+      "original_title": "Introducing MiniMax M4",
+      "summary": "MiniMax M4の公開がHNで308ポイントを集めました。同時に、欧州発のオープンモデル「Prelude 9B」や、オープンウェイトモデルが最先端モデルにどこまで迫っているかを論じる記事も上位に入っており、オープンモデルの動向への関心の高さがうかがえます。",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50747624",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "MiniMax",
+        "オープンウェイト",
+        "LLM",
+        "Prelude"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50749376"
+        },
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50748168"
+        }
+      ]
+    },
+    {
+      "title": "「AI Kill Chain」の構造を分析した記事",
+      "original_title": "Anatomy of an AI Kill Chain",
+      "summary": "AIを使った攻撃の流れ（Kill Chain）を分析した記事で、HNで518ポイント、386コメントと活発に議論されました。AIエージェントを扱う開発者にとってセキュリティ上の論点を整理する材料になります。",
+      "url": "https://ai-killchain.airwars.org",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50742477",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "AIセキュリティ",
+        "エージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "エージェントハーネスにも「eBPF」が必要だという提言",
+      "original_title": "Agent harnesses need their eBPF",
+      "summary": "「Agent harnesses need their eBPF」と題した投稿がHNで271ポイントを獲得しました。エージェント実行基盤における観測や制御の仕組みの必要性を論じる内容とみられ、エージェント開発者に関連する話題です。",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50740535",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "エージェント",
+        "eBPF",
+        "観測性"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI、アライメントの測り方を解説",
+      "original_title": "How we measure alignment",
+      "summary": "アライメントを、静的な評価、学習中・運用中のモニタリング、敵対的な監査という3つの方法で測定していると説明する記事です。各手法で何が分かり、何が分からないのかが解説されています。",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "アライメント",
+        "評価",
+        "OpenAI"
+      ],
+      "related": []
+    },
+    {
+      "title": "misa77: zstdより最大3倍高速な展開と高い圧縮率を謳う圧縮ツール",
+      "original_title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "summary": "Show HNで公開されたmisa77は、zstdに比べて最大3倍速い展開と、より良い圧縮率を謳っています。HNで228ポイントを集めました。",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50742379",
+      "author": null,
+      "category": "backend",
+      "score": 6,
+      "tags": [
+        "圧縮",
+        "zstd",
+        "Show HN"
+      ],
+      "related": []
+    },
+    {
+      "title": "AIにバイナリを直接編集させ、-O3より高速化しLean 4で正しさを証明",
+      "original_title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+      "summary": "AIに直接バイナリを編集させたところ、コンパイラの-O3より速くなり、その正しさをLean 4で証明できたという事例を紹介するZenn記事です。72いいねを集めました。",
+      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+      "source": "zenn",
+      "post_url": null,
+      "author": "Koukyosyumei",
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Lean 4",
+        "最適化",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "IntuitとOpenAI、セキュリティ業務を自動化するNightFalconを構築",
+      "original_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalconはIntuitの業務コンテキストとOpenAIのサイバー能力を組み合わせ、複雑なワークフローの調査を自動化し、対応策の提示を支援するものです。",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "OpenAI",
+        "Intuit",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "S3 Wormholeが公開",
+      "original_title": "Launching S3 Wormhole",
+      "summary": "「Launching S3 Wormhole」としてHNで108ポイントを集めた発表です。S3に関連する新サービスとして公開されました。",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50736311",
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "S3",
+        "AWS"
+      ],
+      "related": []
+    },
+    {
+      "title": "SHA-256の38ステップ縮小版で衝突を発見",
+      "original_title": "A Collision for 38-Step SHA-256",
+      "summary": "SHA-256の38ステップ版に対する衝突が報告されました。暗号ハッシュの安全性研究に関する話題で、Lobstersで14ポイントを獲得しています。",
+      "url": "https://eprint.iacr.org/2026/2913",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/ltlc5f/collision_for_38_step_sha_256",
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "暗号",
+        "SHA-256"
+      ],
+      "related": []
+    },
+    {
+      "title": "NixOS 26.11がリリース",
+      "original_title": "NixOS 26.11 released",
+      "summary": "NixOSの新リリース26.11が公開されました。Lobstersで66ポイントを集めています。",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/pqbxd3/nixos_26_11_released",
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "NixOS",
+        "リリース"
+      ],
+      "related": []
+    },
+    {
+      "title": "ノートPCで同時10億接続（C1B問題）に挑戦",
+      "original_title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+      "summary": "1台のノートPC上で10億同時接続の問題に取り組んだ記事で、Lobstersで35ポイントを獲得しました。大量接続処理に関心のあるバックエンド開発者向けの話題です。",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/cytisv/solving_1_billion_concurrent",
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "ネットワーク",
+        "同時接続"
+      ],
+      "related": []
+    },
+    {
+      "title": "App ID prefixがTeam IDと異なり実機とシミュレーターで挙動が分かれた事例",
+      "original_title": "App ID prefix に苦しめられた話",
+      "summary": "認証基盤の入れ替え開発で、実機ではログインできるのにシミュレーターではできない問題が発生しました。原因はアプリのApp ID prefixがTeam IDと異なっていたことで、Appleに依頼してprefixをTeam IDに揃えたという体験談です。",
+      "url": "https://qiita.com/kz_kazuki/items/997f89126c65be0a07bf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "mobile",
+      "score": 5,
+      "tags": [
+        "iOS",
+        "App ID",
+        "認証"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLMアプリケーション評価のアンチパターン7選",
+      "original_title": "LLMアプリケーション評価のアンチパターン7選",
+      "summary": "LLMアプリケーションを評価する際に陥りがちなアンチパターンを7つ整理したZenn記事で、64いいねを獲得しています。",
+      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
+      "source": "zenn",
+      "post_url": null,
+      "author": "aishift",
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "LLM",
+        "評価"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Codeにキーワード→ファイルパスのマップを置き、ファイル特定を約25秒から約8秒へ短縮",
+      "original_title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "summary": "キーワードとファイルパスの対応表を配置することで、Claude Codeがファイルを特定する時間が約25秒から約8秒に短縮されたという検証記事です。",
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "source": "zenn",
+      "post_url": null,
+      "author": "happy_elements",
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "Claude Code",
+        "パフォーマンス"
+      ],
+      "related": []
+    },
+    {
+      "title": "AIエージェントに任せた長時間ジョブの完了検知をどう設計するか",
+      "original_title": "AI エージェントに任せた長時間ジョブの完了検知をどう設計するか",
+      "summary": "AIエージェントを常駐させて調査から実装、定時ジョブまで任せる使い方が広がる中で、エージェントの外側で動く長時間ジョブの完了検知をどう設計するかを論じた記事です。",
+      "url": "https://qiita.com/mitsuakiejima/items/33b482d0e3fad8fae759?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "AIエージェント",
+        "ジョブ設計"
+      ],
+      "related": []
+    },
+    {
+      "title": "エージェントと画面の間にAG-UIを推す理由",
+      "original_title": "エージェントと画面の間に AG-UI を推す理由",
+      "summary": "エージェントとUIをつなぐ層としてAG-UIを採用する理由を解説したZenn記事で、43いいねを集めています。",
+      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+      "source": "zenn",
+      "post_url": null,
+      "author": "chot",
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "AG-UI",
+        "エージェント",
+        "フロントエンド"
+      ],
+      "related": []
+    },
+    {
+      "title": "「The Demise of Deno」: Denoの衰退を論じる記事",
+      "original_title": "The Demise of Deno",
+      "summary": "JavaScriptランタイムDenoの先行きについて論じた記事がLobstersで共有されています。Denoの採用を検討している開発者は一読の価値があります。",
+      "url": "https://kitsonkelly.com/posts/demise-of-deno",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/ikt7eo/demise_deno",
+      "author": null,
+      "category": "web",
+      "score": 4,
+      "tags": [
+        "Deno",
+        "JavaScript"
+      ],
+      "related": []
+    },
+    {
+      "title": "Apple、App Store Awardsの受賞者を発表",
+      "original_title": "App Store Award winners announced",
+      "summary": "Appleが今年のApp Store Awardsの受賞者を発表し、世界各地の開発者の優れた作品を称えています。",
+      "url": "https://developer.apple.com/news/?id=asa-winners-2026",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "mobile",
+      "score": 4,
+      "tags": [
+        "App Store",
+        "Apple"
+      ],
+      "related": []
+    },
+    {
+      "title": "管理画面のMarkdownプレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
+      "original_title": "管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
+      "summary": "管理画面のMarkdownプレビューを公開サイトと同じ見た目にするため、iframeとcreatePortalを使う方法を紹介する記事です。",
+      "url": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
+      "source": "zenn",
+      "post_url": null,
+      "author": "my_vision",
+      "category": "web",
+      "score": 4,
+      "tags": [
+        "React",
+        "Markdown",
+        "createPortal"
+      ],
+      "related": []
+    },
+    {
+      "title": "無料のCloudflareでMinecraftサーバーを動かす",
+      "original_title": "無料のCloudflareでMinecraftサーバーを動かす",
+      "summary": "無料枠のCloudflareを使ってMinecraftサーバーを動かす方法を紹介するZenn記事です。",
+      "url": "https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202",
+      "source": "zenn",
+      "post_url": null,
+      "author": "yadokani",
+      "category": "infra",
+      "score": 4,
+      "tags": [
+        "Cloudflare",
+        "Minecraft"
+      ],
+      "related": []
+    },
+    {
+      "title": "VS Code 1.149のModel routerをGUIで作り、判断のスコアを確認",
+      "original_title": "モデル選びを自動化！VS Code 1.149 の Model router を GUI で作って、判断の点数を見てみた",
+      "summary": "VS Code 1.149のModel routerをGUIで作成し、モデル選択の判断に付くスコアを検証した記事です。",
+      "url": "https://qiita.com/shahin0809/items/4dfccad3a722dd03914c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "VS Code",
+        "GitHub Copilot"
+      ],
+      "related": []
+    },
+    {
+      "title": "脆弱性だらけのWebアプリを作り、35種類の攻撃手法を解説する本を執筆",
+      "original_title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
+      "summary": "意図的に脆弱なWebアプリを作り、35種類の攻撃手法を解説する本を書いた経緯を紹介する記事です。生成AIの普及で攻撃の自動化やAI特有の脆弱性が話題になっている背景が語られています。",
+      "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "backend",
+      "score": 4,
+      "tags": [
+        "セキュリティ",
+        "脆弱性"
+      ],
+      "related": []
+    }
+  ]
+}
