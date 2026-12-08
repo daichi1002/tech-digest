@@ -1,521 +1,653 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "candidates": [
   {
    "id": 0,
    "source": "hn",
-   "title": "Making open-source models reliable research assistants for mathematicians",
-   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-   "post_url": "https://news.ycombinator.com/item?id=50784883",
-   "snippet": "779 points, 290 comments"
+   "title": "Thank You HN: Six Years of Mathematics",
+   "url": "https://news.ycombinator.com/item?id=50798828",
+   "post_url": "https://news.ycombinator.com/item?id=50798828",
+   "snippet": "863 points, 92 comments"
   },
   {
    "id": 1,
    "source": "hn",
-   "title": "LLM UI smells and how to avoid them",
-   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "post_url": "https://news.ycombinator.com/item?id=50783703",
-   "snippet": "740 points, 283 comments"
+   "title": "Materia-UI: A Final Fantasy VII UI component library",
+   "url": "https://www.materia-ui.com/",
+   "post_url": "https://news.ycombinator.com/item?id=50795676",
+   "snippet": "725 points, 146 comments"
   },
   {
    "id": 2,
    "source": "hn",
-   "title": "Local models are good enough now",
-   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-   "post_url": "https://news.ycombinator.com/item?id=50783316",
-   "snippet": "523 points, 413 comments"
+   "title": "Critical Vulnerability Chain in TeamViewer Clients",
+   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "post_url": "https://news.ycombinator.com/item?id=50793983",
+   "snippet": "545 points, 147 comments"
   },
   {
    "id": 3,
    "source": "hn",
-   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-   "post_url": "https://news.ycombinator.com/item?id=50787332",
-   "snippet": "449 points, 266 comments"
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "post_url": "https://news.ycombinator.com/item?id=50800677",
+   "snippet": "542 points, 121 comments"
   },
   {
    "id": 4,
    "source": "hn",
-   "title": "Cracking the cryptogram in a Zürich law firm's window",
-   "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-   "post_url": "https://news.ycombinator.com/item?id=50785014",
-   "snippet": "430 points, 69 comments"
+   "title": "So all software is free as in money now?",
+   "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+   "post_url": "https://news.ycombinator.com/item?id=50792816",
+   "snippet": "539 points, 433 comments"
   },
   {
    "id": 5,
    "source": "hn",
-   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-   "post_url": "https://news.ycombinator.com/item?id=50780836",
-   "snippet": "409 points, 123 comments"
+   "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+   "post_url": "https://news.ycombinator.com/item?id=50793627",
+   "snippet": "536 points, 175 comments"
   },
   {
    "id": 6,
    "source": "hn",
-   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-   "post_url": "https://news.ycombinator.com/item?id=50781297",
-   "snippet": "408 points, 159 comments"
+   "title": "They are vibecoding in the field",
+   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+   "post_url": "https://news.ycombinator.com/item?id=50797510",
+   "snippet": "516 points, 291 comments"
   },
   {
    "id": 7,
    "source": "hn",
-   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-   "post_url": "https://news.ycombinator.com/item?id=50784182",
-   "snippet": "339 points, 192 comments"
+   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+   "url": "https://www.int08h.com/post/p-256-obituary/",
+   "post_url": "https://news.ycombinator.com/item?id=50794739",
+   "snippet": "433 points, 160 comments"
   },
   {
    "id": 8,
    "source": "hn",
-   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-   "post_url": "https://news.ycombinator.com/item?id=50780204",
-   "snippet": "335 points, 123 comments"
+   "title": "Tesla and SpaceX end talks over merger",
+   "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+   "post_url": "https://news.ycombinator.com/item?id=50794287",
+   "snippet": "341 points, 561 comments"
   },
   {
    "id": 9,
    "source": "hn",
-   "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-   "post_url": "https://news.ycombinator.com/item?id=50781892",
-   "snippet": "306 points, 146 comments"
+   "title": "Small acts of kindness matter more than you think (2023)",
+   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+   "post_url": "https://news.ycombinator.com/item?id=50797321",
+   "snippet": "338 points, 199 comments"
   },
   {
    "id": 10,
    "source": "hn",
-   "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-   "post_url": "https://news.ycombinator.com/item?id=50784058",
-   "snippet": "261 points, 179 comments"
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "post_url": "https://news.ycombinator.com/item?id=50799662",
+   "snippet": "332 points, 100 comments"
   },
   {
    "id": 11,
    "source": "hn",
-   "title": "Open Music Theory",
-   "url": "https://viva.pressbooks.pub/openmusictheory/",
-   "post_url": "https://news.ycombinator.com/item?id=50780145",
-   "snippet": "248 points, 89 comments"
+   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+   "url": "https://wasmdroid.dev/",
+   "post_url": "https://news.ycombinator.com/item?id=50792971",
+   "snippet": "311 points, 68 comments"
   },
   {
    "id": 12,
    "source": "hn",
-   "title": "How fast can you break an elliptic curve?",
-   "url": "https://ecdlp.live/",
-   "post_url": "https://news.ycombinator.com/item?id=50785772",
-   "snippet": "224 points, 66 comments"
+   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+   "url": "https://defyallchallenges.com/",
+   "post_url": "https://news.ycombinator.com/item?id=50799160",
+   "snippet": "281 points, 65 comments"
   },
   {
    "id": 13,
    "source": "hn",
-   "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
-   "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-   "post_url": "https://news.ycombinator.com/item?id=50787563",
-   "snippet": "210 points, 124 comments"
+   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "post_url": "https://news.ycombinator.com/item?id=50792109",
+   "snippet": "245 points, 99 comments"
   },
   {
    "id": 14,
    "source": "hn",
-   "title": "Minisign 2 Is Here",
-   "url": "https://00f.net/2026/12/04/minisign2/",
-   "post_url": "https://news.ycombinator.com/item?id=50781605",
-   "snippet": "203 points, 21 comments"
+   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+   "post_url": "https://news.ycombinator.com/item?id=50800830",
+   "snippet": "231 points, 67 comments"
   },
   {
    "id": 15,
    "source": "hn",
-   "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
-   "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-   "post_url": "https://news.ycombinator.com/item?id=50785118",
-   "snippet": "136 points, 44 comments"
+   "title": "Little Snitch 7 is available",
+   "url": "https://www.obdev.at/products/littlesnitch/index.html",
+   "post_url": "https://news.ycombinator.com/item?id=50797207",
+   "snippet": "230 points, 121 comments"
   },
   {
    "id": 16,
    "source": "hn",
-   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-   "url": "https://twitter.com/game00dev/status/2129709935953076495",
-   "post_url": "https://news.ycombinator.com/item?id=50788769",
-   "snippet": "130 points, 31 comments"
+   "title": "GitHub needs collective moderation primitives",
+   "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+   "post_url": "https://news.ycombinator.com/item?id=50797440",
+   "snippet": "199 points, 108 comments"
   },
   {
    "id": 17,
    "source": "hn",
-   "title": "NSA weighing restrictions on AI-powered cryptography work",
-   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "post_url": "https://news.ycombinator.com/item?id=50787397",
-   "snippet": "116 points, 87 comments"
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "post_url": "https://news.ycombinator.com/item?id=50796259",
+   "snippet": "194 points, 74 comments"
   },
   {
    "id": 18,
    "source": "hn",
-   "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-   "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-   "post_url": "https://news.ycombinator.com/item?id=50788570",
-   "snippet": "112 points, 43 comments"
+   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "post_url": "https://news.ycombinator.com/item?id=50803268",
+   "snippet": "190 points, 93 comments"
   },
   {
    "id": 19,
    "source": "hn",
-   "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-   "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-   "post_url": "https://news.ycombinator.com/item?id=50780294",
-   "snippet": "109 points, 35 comments"
+   "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+   "post_url": "https://news.ycombinator.com/item?id=50802204",
+   "snippet": "174 points, 79 comments"
   },
   {
    "id": 20,
    "source": "hn",
-   "title": "StudyBolt – Every AI study tool combined into one platform",
-   "url": "https://studybolt.ai/",
-   "post_url": "https://news.ycombinator.com/item?id=50787683",
-   "snippet": "101 points, 0 comments"
+   "title": "Bento: Take Software Apart",
+   "url": "https://takeitapart.app/",
+   "post_url": "https://news.ycombinator.com/item?id=50796407",
+   "snippet": "171 points, 59 comments"
   },
   {
    "id": 21,
-   "source": "lobsters",
-   "title": "The Last Human Release of SQLite",
-   "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
-   "post_url": "https://lobste.rs/s/cljmxt/last_human_release_sqlite",
-   "snippet": "53 points, tags: databases, person"
+   "source": "hn",
+   "title": "Tesla, SpaceX Call Off Merger Talks",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+   "post_url": "https://news.ycombinator.com/item?id=50794338",
+   "snippet": "170 points, 3 comments"
   },
   {
    "id": 22,
-   "source": "lobsters",
-   "title": "What are the filter / map / reduce of error handling?",
-   "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
-   "post_url": "https://lobste.rs/s/s0vewy/what_are_filter_map_reduce_error_handling",
-   "snippet": "13 points, tags: plt"
+   "source": "hn",
+   "title": "Exit Signs: A deep dive into the backhaul infrastructure of residential proxies",
+   "url": "https://arxiv.org/abs/2612.07426",
+   "post_url": "https://news.ycombinator.com/item?id=50797112",
+   "snippet": "167 points, 110 comments"
   },
   {
    "id": 23,
-   "source": "lobsters",
-   "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
-   "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
-   "post_url": "https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap",
-   "snippet": "18 points, tags: ai, hardware, linux, mac"
+   "source": "hn",
+   "title": "The Flattening of Culture Enters the A.I. Era",
+   "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+   "post_url": "https://news.ycombinator.com/item?id=50795092",
+   "snippet": "159 points, 128 comments"
   },
   {
    "id": 24,
-   "source": "lobsters",
-   "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
-   "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
-   "post_url": "https://lobste.rs/s/kghacv/intel_hyper_threading_bug_multiple_core",
-   "snippet": "12 points, tags: hardware"
+   "source": "hn",
+   "title": "The smooth 4D Poincaré conjecture is false",
+   "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+   "post_url": "https://news.ycombinator.com/item?id=50794140",
+   "snippet": "149 points, 117 comments"
   },
   {
    "id": 25,
-   "source": "lobsters",
-   "title": "Embedded Rust from Scratch",
-   "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
-   "post_url": "https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch",
-   "snippet": "36 points, tags: hardware, rust"
+   "source": "hn",
+   "title": "Show HN: Low-Poly Version of Helsinki",
+   "url": "https://helsinki.catjam.fi/",
+   "post_url": "https://news.ycombinator.com/item?id=50792969",
+   "snippet": "136 points, 41 comments"
   },
   {
    "id": 26,
-   "source": "lobsters",
-   "title": "For random numbers on the GPU, encrypt a counter",
-   "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
-   "post_url": "https://lobste.rs/s/hsfd0y/for_random_numbers_on_gpu_encrypt_counter",
-   "snippet": "8 points, tags: programming"
+   "source": "hn",
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "url": "https://mrbruh.com/zoom/",
+   "post_url": "https://news.ycombinator.com/item?id=50803168",
+   "snippet": "135 points, 17 comments"
   },
   {
    "id": 27,
-   "source": "lobsters",
-   "title": "How we sped up Forester by 10x",
-   "url": "https://www.forester-notes.org/K9UX/",
-   "post_url": "https://lobste.rs/s/e8pig6/how_we_sped_up_forester_by_10x",
-   "snippet": "20 points, tags: ml, performance"
+   "source": "hn",
+   "title": "I Found an RCE on www.google.com",
+   "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce",
+   "post_url": "https://news.ycombinator.com/item?id=50794603",
+   "snippet": "118 points, 42 comments"
   },
   {
    "id": 28,
-   "source": "lobsters",
-   "title": "Aseprite Model Maker 3D",
-   "url": "https://puszke.itch.io/asepritemodelmaker",
-   "post_url": "https://lobste.rs/s/lzzjns/aseprite_model_maker_3d",
-   "snippet": "29 points, tags: art, games"
+   "source": "hn",
+   "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+   "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+   "post_url": "https://news.ycombinator.com/item?id=50798847",
+   "snippet": "116 points, 74 comments"
   },
   {
    "id": 29,
-   "source": "lobsters",
-   "title": "Create your own TLA+ tools",
-   "url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial/",
-   "post_url": "https://lobste.rs/s/l0hqnc/create_your_own_tla_tools",
-   "snippet": "2 points, tags: formalmethods"
+   "source": "hn",
+   "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+   "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+   "post_url": "https://news.ycombinator.com/item?id=50792703",
+   "snippet": "108 points, 36 comments"
   },
   {
    "id": 30,
-   "source": "lobsters",
-   "title": "Turning BIRD configuration language into NixOS modules through lexer and parser specifications",
-   "url": "https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302",
-   "post_url": "https://lobste.rs/s/qlrrtq/turning_bird_configuration_language",
-   "snippet": "5 points, tags: networking, nix, plt"
+   "source": "hn",
+   "title": "Disruption with GitHub Actions",
+   "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+   "post_url": "https://news.ycombinator.com/item?id=50799396",
+   "snippet": "106 points, 72 comments"
   },
   {
    "id": 31,
    "source": "lobsters",
-   "title": "Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)",
-   "url": "https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html",
-   "post_url": "https://lobste.rs/s/17y91s/trickles_stateless_network_stack_for",
-   "snippet": "13 points, tags: networking"
+   "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+   "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+   "post_url": "https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all",
+   "snippet": "49 points, tags: a11y"
   },
   {
    "id": 32,
    "source": "lobsters",
-   "title": "NixOS is not just a distro — it's a manifesto",
-   "url": "https://r1w1s1.github.io/articles/nixos-manifesto/",
-   "post_url": "https://lobste.rs/s/i0afzx/nixos_is_not_just_distro_it_s_manifesto",
-   "snippet": "1 points, tags: culture, linux, nix"
+   "title": "The Tech Stack for My First Book",
+   "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+   "post_url": "https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book",
+   "snippet": "21 points, tags: programming"
   },
   {
    "id": 33,
    "source": "lobsters",
-   "title": "Expert commentaries on AI-generated mathematical proofs",
-   "url": "https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf",
-   "post_url": "https://lobste.rs/s/msspgy/expert_commentaries_on_ai_generated",
-   "snippet": "1 points, tags: math, pdf"
+   "title": "Document Everything",
+   "url": "https://gracefulliberty.com/articles/document-everything/",
+   "post_url": "https://lobste.rs/s/y9vqdq/document_everything",
+   "snippet": "22 points, tags: practices"
   },
   {
    "id": 34,
    "source": "lobsters",
-   "title": "Programming Domain Warping: Water, Fire and everything in between",
-   "url": "https://www.youtube.com/watch?v=AVTuFuE55Pg",
-   "post_url": "https://lobste.rs/s/y3rwr8/programming_domain_warping_water_fire",
-   "snippet": "1 points, tags: graphics, video"
+   "title": "Economics be damned",
+   "url": "https://blog.happyfellow.dev/economics-be-damned/",
+   "post_url": "https://lobste.rs/s/umppdv/economics_be_damned",
+   "snippet": "25 points, tags: practices"
   },
   {
    "id": 35,
-   "source": "github",
-   "title": "Niko1221/Strata",
-   "url": "https://github.com/Niko1221/Strata",
-   "snippet": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. / C++ / 1,170 stars today"
+   "source": "lobsters",
+   "title": "Yes, P-256 is probably cooked",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "post_url": "https://lobste.rs/s/vjmkx5/yes_p_256_is_probably_cooked",
+   "snippet": "32 points, tags: security"
   },
   {
    "id": 36,
-   "source": "github",
-   "title": "bitcoin/bitcoin",
-   "url": "https://github.com/bitcoin/bitcoin",
-   "snippet": "Bitcoin Core integration/staging tree / C++ / 276 stars today"
+   "source": "lobsters",
+   "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+   "url": "https://agus.red/writeups/tcp-port-hijack/",
+   "post_url": "https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve",
+   "snippet": "10 points, tags: linux, security"
   },
   {
    "id": 37,
-   "source": "github",
-   "title": "andrewyng/openworker",
-   "url": "https://github.com/andrewyng/openworker",
-   "snippet": "Python / 427 stars today"
+   "source": "lobsters",
+   "title": "Security incident follow-up",
+   "url": "https://hex.pm/blog/security-incident-follow-up",
+   "post_url": "https://lobste.rs/s/kyajp0/security_incident_follow_up",
+   "snippet": "26 points, tags: elixir, erlang, gleam, security"
   },
   {
    "id": 38,
-   "source": "github",
-   "title": "jundot/omlx",
-   "url": "https://github.com/jundot/omlx",
-   "snippet": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar / Python / 306 stars today"
+   "source": "lobsters",
+   "title": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
+   "url": "https://kerkour.com/rust-fast-cryptography",
+   "post_url": "https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no",
+   "snippet": "8 points, tags: cryptography, rust"
   },
   {
    "id": 39,
-   "source": "github",
-   "title": "jesdga95/basalt",
-   "url": "https://github.com/jesdga95/basalt",
-   "snippet": "Local inference engine optimized for NVIDIA Blackwell / C++ / 304 stars today"
+   "source": "lobsters",
+   "title": "What are you doing this week?",
+   "url": "https://lobste.rs/s/31am7r/what_are_you_doing_this_week",
+   "post_url": "https://lobste.rs/s/31am7r/what_are_you_doing_this_week",
+   "snippet": "17 points, tags: ask, programming"
   },
   {
    "id": 40,
-   "source": "github",
-   "title": "Infisical/infisical",
-   "url": "https://github.com/Infisical/infisical",
-   "snippet": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. / TypeScript / 702 stars today"
+   "source": "lobsters",
+   "title": "How to Stop Generic Type Explosion in Rust",
+   "url": "https://edvong.com/stop-generic-type-explosion/",
+   "post_url": "https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust",
+   "snippet": "11 points, tags: compilers, rust"
   },
   {
    "id": 41,
-   "source": "github",
-   "title": "ChromeDevTools/chrome-devtools-mcp",
-   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-   "snippet": "Chrome DevTools for coding agents / TypeScript / 405 stars today"
+   "source": "lobsters",
+   "title": "If you use Tokio, you should override the default allocator",
+   "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+   "post_url": "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override",
+   "snippet": "10 points, tags: performance, rust"
   },
   {
    "id": 42,
-   "source": "github",
-   "title": "RinDig/icm-architect",
-   "url": "https://github.com/RinDig/icm-architect",
-   "snippet": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one / Python / 2,723 stars today"
+   "source": "lobsters",
+   "title": "Gödel’s letter to von Neumann",
+   "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
+   "post_url": "https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann",
+   "snippet": "4 points, tags: math, pdf"
   },
   {
    "id": 43,
-   "source": "github",
-   "title": "unslothai/unsloth",
-   "url": "https://github.com/unslothai/unsloth",
-   "snippet": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. / Python / 476 stars today"
+   "source": "lobsters",
+   "title": "Practical recommendations from the NSA cryptography advisory",
+   "url": "https://hashman.ca/nsa-advisory/",
+   "post_url": "https://lobste.rs/s/htwgu1/practical_recommendations_from_nsa",
+   "snippet": "3 points, tags: cryptography, security"
   },
   {
    "id": 44,
-   "source": "github",
-   "title": "thesysdev/openui",
-   "url": "https://github.com/thesysdev/openui",
-   "snippet": "The Open Standard for Generative UI / TypeScript / 1,056 stars today"
+   "source": "lobsters",
+   "title": "The CertiRocq Verified Compiler",
+   "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+   "post_url": "https://lobste.rs/s/hcx5ym/certirocq_verified_compiler",
+   "snippet": "15 points, tags: compilers, formalmethods"
   },
   {
    "id": 45,
-   "source": "github",
-   "title": "ArnasDon/wacrm",
-   "url": "https://github.com/ArnasDon/wacrm",
-   "snippet": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. / TypeScript / 357 stars today"
+   "source": "lobsters",
+   "title": "Using 4016017 threads and asynchronous exceptions to solve AoC1.1",
+   "url": "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html",
+   "post_url": "https://lobste.rs/s/rrb90x/using_4016017_threads_asynchronous",
+   "snippet": "11 points, tags: haskell"
   },
   {
    "id": 46,
-   "source": "github",
-   "title": "BitterSecurity/Decepticon",
-   "url": "https://github.com/BitterSecurity/Decepticon",
-   "snippet": "Autonomous Hacking Agent for Red Team / Python / 73 stars today"
+   "source": "lobsters",
+   "title": "Beyond the theorem economy",
+   "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+   "post_url": "https://lobste.rs/s/fh9tjl/beyond_theorem_economy",
+   "snippet": "1 points, tags: ai, math"
   },
   {
    "id": 47,
+   "source": "lobsters",
+   "title": "The Stacks: How Far Can an Instruction See?",
+   "url": "https://speakinginswift.substack.com/p/the-stacks-how-far-can-an-instruction",
+   "post_url": "https://lobste.rs/s/dnx0wy/stacks_how_far_can_instruction_see",
+   "snippet": "1 points, tags: compilers"
+  },
+  {
+   "id": 48,
+   "source": "lobsters",
+   "title": "More progress on the book",
+   "url": "https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book/",
+   "post_url": "https://lobste.rs/s/5bvl2n/more_progress_on_book",
+   "snippet": "5 points, tags: book, haskell, plt"
+  },
+  {
+   "id": 49,
+   "source": "github",
+   "title": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "snippet": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one / Python / 1,293 stars today"
+  },
+  {
+   "id": 50,
+   "source": "github",
+   "title": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "snippet": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. / C++ / 2,852 stars today"
+  },
+  {
+   "id": 51,
+   "source": "github",
+   "title": "bitcoin/bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "snippet": "Bitcoin Core integration/staging tree / C++ / 573 stars today"
+  },
+  {
+   "id": 52,
+   "source": "github",
+   "title": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "snippet": "The Open Standard for Generative UI / TypeScript / 1,306 stars today"
+  },
+  {
+   "id": 53,
+   "source": "github",
+   "title": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "snippet": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. / TypeScript / 582 stars today"
+  },
+  {
+   "id": 54,
+   "source": "github",
+   "title": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "snippet": "Local inference engine optimized for NVIDIA Blackwell / C++ / 523 stars today"
+  },
+  {
+   "id": 55,
+   "source": "github",
+   "title": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "snippet": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. / Rust / 1,026 stars today"
+  },
+  {
+   "id": 56,
+   "source": "github",
+   "title": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "snippet": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. / Python / 483 stars today"
+  },
+  {
+   "id": 57,
+   "source": "github",
+   "title": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "snippet": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar / Python / 305 stars today"
+  },
+  {
+   "id": 58,
+   "source": "github",
+   "title": "lukasz-madon/awesome-remote-job",
+   "url": "https://github.com/lukasz-madon/awesome-remote-job",
+   "snippet": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python / 1,780 stars today"
+  },
+  {
+   "id": 59,
+   "source": "github",
+   "title": "flectar/mail",
+   "url": "https://github.com/flectar/mail",
+   "snippet": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle. / Rust / 270 stars today"
+  },
+  {
+   "id": 60,
+   "source": "github",
+   "title": "jackwener/OpenCLI",
+   "url": "https://github.com/jackwener/OpenCLI",
+   "snippet": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. / JavaScript / 124 stars today"
+  },
+  {
+   "id": 61,
+   "source": "github",
+   "title": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+   "snippet": "Chrome DevTools for coding agents / TypeScript / 432 stars today"
+  },
+  {
+   "id": 62,
+   "source": "github",
+   "title": "avelino/awesome-go",
+   "url": "https://github.com/avelino/awesome-go",
+   "snippet": "A curated list of awesome Go frameworks, libraries and software / Go / 219 stars today"
+  },
+  {
+   "id": 63,
+   "source": "github",
+   "title": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "snippet": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. / JavaScript / 712 stars today"
+  },
+  {
+   "id": 64,
+   "source": "github",
+   "title": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "snippet": "Autonomous Hacking Agent for Red Team / Python / 684 stars today"
+  },
+  {
+   "id": 65,
    "source": "zenn",
    "title": "コーディングエージェントのハーネスは自作せよ（このように）",
    "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
    "author": "finatext",
-   "snippet": "224 likes, tech, published 2026-12-04"
+   "snippet": "288 likes, tech, published 2026-12-04"
   },
   {
-   "id": 48,
+   "id": 66,
+   "source": "zenn",
+   "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+   "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+   "author": "ハルミ",
+   "snippet": "50 likes, idea, published 2026-12-07"
+  },
+  {
+   "id": 67,
+   "source": "zenn",
+   "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+   "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
+   "author": "dress_code",
+   "snippet": "38 likes, tech, published 2026-12-07"
+  },
+  {
+   "id": 68,
+   "source": "zenn",
+   "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+   "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+   "author": "dalab",
+   "snippet": "37 likes, tech, published 2026-12-07"
+  },
+  {
+   "id": 69,
+   "source": "zenn",
+   "title": "ハーネスエンジニアリングの定義を知っておこう",
+   "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+   "author": "finatext",
+   "snippet": "31 likes, tech, published 2026-12-07"
+  },
+  {
+   "id": 70,
    "source": "zenn",
    "title": "RustでLaravel作んな、PHPで所有権作んぞ",
    "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
    "author": "uzuraming",
-   "snippet": "73 likes, idea, published 2026-12-03"
+   "snippet": "91 likes, idea, published 2026-12-03"
   },
   {
-   "id": 49,
+   "id": 71,
+   "source": "zenn",
+   "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
+   "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
+   "author": "google_cloud_jp",
+   "snippet": "21 likes, tech, published 2026-12-07"
+  },
+  {
+   "id": 72,
+   "source": "zenn",
+   "title": "もっと暇になろう。そして実験をしよう。",
+   "url": "https://zenn.dev/gennei/articles/c930a338308701",
+   "author": "げんえい",
+   "snippet": "23 likes, idea, published 2026-12-07"
+  },
+  {
+   "id": 73,
+   "source": "zenn",
+   "title": "GoのドメインモデルをRustに変換してLeanで形式検証してみました",
+   "url": "https://zenn.dev/polysoft/articles/7ae6a5f8386fcc",
+   "author": "poly_soft",
+   "snippet": "20 likes, tech, published 2026-12-07"
+  },
+  {
+   "id": 74,
+   "source": "zenn",
+   "title": "「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える",
+   "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
+   "author": "nttdata_tech",
+   "snippet": "36 likes, tech, published 2026-12-07"
+  },
+  {
+   "id": 75,
    "source": "zenn",
    "title": "履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」",
    "url": "https://zenn.dev/azookey/articles/1f566c7167b6e4",
    "author": "azookey",
-   "snippet": "22 likes, tech, published 2026-12-06"
+   "snippet": "37 likes, tech, published 2026-12-06"
   },
   {
-   "id": 50,
+   "id": 76,
    "source": "zenn",
-   "title": "Claude Code のサブスクリプションで e2e を動かす",
-   "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-   "author": "ubie_dev",
-   "snippet": "45 likes, tech, published 2026-12-05"
+   "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
+   "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
+   "author": "mediba",
+   "snippet": "25 likes, tech, published 2026-12-06"
   },
   {
-   "id": 51,
+   "id": 77,
    "source": "zenn",
-   "title": "マンションの屋上にStarlinkを置かせてもらった話",
-   "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
-   "author": "おうこだ",
-   "snippet": "36 likes, idea, published 2026-12-04"
+   "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
+   "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
+   "author": "wn_engineering",
+   "snippet": "31 likes, idea, published 2026-12-07"
   },
   {
-   "id": 52,
-   "source": "zenn",
-   "title": "47年前のPCでLLM",
-   "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-   "author": "churadata",
-   "snippet": "42 likes, tech, published 2026-12-04"
-  },
-  {
-   "id": 53,
-   "source": "zenn",
-   "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
-   "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
-   "author": "いまいまい",
-   "snippet": "24 likes, tech, published 2026-12-05"
-  },
-  {
-   "id": 54,
-   "source": "zenn",
-   "title": "Skill / MCP と計測でたわむれる",
-   "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
-   "author": "google_cloud_jp",
-   "snippet": "26 likes, tech, published 2026-12-05"
-  },
-  {
-   "id": 55,
-   "source": "zenn",
-   "title": "脆弱性判断AI Agentのおかげで安眠できる",
-   "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-   "author": "wwwave",
-   "snippet": "20 likes, idea, published 2026-12-04"
-  },
-  {
-   "id": 56,
-   "source": "zenn",
-   "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
-   "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
-   "author": "hacobell_dev",
-   "snippet": "33 likes, tech, published 2026-12-04"
-  },
-  {
-   "id": 57,
-   "source": "zenn",
-   "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
-   "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-   "author": "google_cloud_jp",
-   "snippet": "60 likes, tech, published 2026-12-03"
-  },
-  {
-   "id": 58,
-   "source": "zenn",
-   "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
-   "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-   "author": "watany",
-   "snippet": "235 likes, idea, published 2026-11-30"
-  },
-  {
-   "id": 59,
+   "id": 78,
    "source": "zenn",
    "title": "PRレビューのダブルミートプロキシ問題",
    "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
    "author": "karamage",
-   "snippet": "76 likes, idea, published 2026-12-05"
+   "snippet": "110 likes, idea, published 2026-12-05"
   },
   {
-   "id": 60,
+   "id": 79,
    "source": "rss",
-   "feed": "Qiita - 人気の記事",
-   "title": "委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた",
-   "url": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "2026 年 11 月、CX プラットフォーム「KARTE」への不正アクセスのあと、利用企業の公表が毎日のように続きました。各社の発表の数を足すと、1 億件を超えます。では、1 社への侵入が、なぜ「1.8 億件」の数になるのでしょうか。 答えは、本体と利用企業とで、数えてい..."
+   "feed": "The GitHub Blog",
+   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "snippet": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog ."
   },
   {
-   "id": 61,
+   "id": 80,
    "source": "rss",
    "feed": "Qiita - 人気の記事",
-   "title": "Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件",
-   "url": "https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "はじめに 最近、Microsoft CopilotにHTMLを作ってもらうことにハマっています。 調べものをした結果や、何かを比較した結果など、とりあえずHTMLにしてもらうと、結構見やすいんですよね。 で、最近は見やすくしてもらうだけでなく、HTMLにちょっとした機能を..."
+   "title": "チャットは“ほぼ”間違った UI？ GitHub Blog「When chat is the wrong UI」を読んで、Canvas で自作ツールを作ってみた",
+   "url": "https://qiita.com/shahin0809/items/38c3709c05ae7ab3adb1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "はじめに こんにちは！一人アドカレ７日目のロホマン シャヒンです！ この記事は、次の2つの Advent Calendar 2026 の７日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ..."
   },
   {
-   "id": 62,
+   "id": 81,
    "source": "rss",
    "feed": "Qiita - 人気の記事",
-   "title": "【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか",
-   "url": "https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "はじめに こんにちは！一人アドカレ６日目のロホマン シャヒンです！ この記事は、VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026の６日目です。 この記事が少し..."
+   "title": "技術力という枷にハマった学生エンジニアへ",
+   "url": "https://qiita.com/Inlet-back/items/b1384c396ce80add81a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "※これはあくまでお気持ち表明と同じ学生に向けたエールです。自戒も込めて 技術力とは何か。 手段や手法などを用いて物事を成し遂げる能力 辞書にはこう書かれてた。だから何やねんと思うかもしれない。 じゃあみんな、技術力と聞いて何を思い浮かべた？ コードを書ける？アプリを作..."
   },
   {
-   "id": 63,
+   "id": 82,
    "source": "rss",
    "feed": "Qiita - 人気の記事",
-   "title": "手動診断でしか見つからない脆弱性の話",
-   "url": "https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "こんにちは、株式会社ドットログのひよっこセキュリティエンジニアです。 今回は、私の生業としている脆弱性診断の強みでもある手動診断について、自動スキャンとの違いを交えながらお話しします。 目次 はじめに 自動スキャンが得意なこと 自動・手動・コードレビューの役割分担 自..."
-  },
-  {
-   "id": 64,
-   "source": "rss",
-   "feed": "Qiita - 人気の記事",
-   "title": "ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）",
-   "url": "https://qiita.com/songchong/items/b535cffe00b67e9cf65f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "Web アプリや Chrome 拡張機能を作ると、データをブラウザのどこに保存するかを決める場面があります。保存先は 7 種あり、どれが安全なのかは、仕様を読むだけでは分かりにくいところがあります。IT連携マップ編集部は、7 種の保存先を XSS 耐性・容量・暗号化・消去リ..."
-  },
-  {
-   "id": 65,
-   "source": "rss",
-   "feed": "Qiita - 人気の記事",
-   "title": "e2eのexplore機能を使い、工夫してみた〜AIエージェント時代のE2E自動テストフレームワーク〜",
-   "url": "https://qiita.com/55ymzn/items/be957cc224cb50df84a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "はじめに 本記事は、e2e Advent Calendar 2026 の記事です。 末村さんが以下の記事で「どなたか記事書いてほしいです！」と書いていたので、しゃあなしの explore 機能を試してみました。v0.26.1 のものです。 AIエージェント時代のE..."
+   "title": "【GuardDuty】夜中に起こされたくない！EC2の隔離をLambdaで自動化してみた",
+   "url": "https://qiita.com/KyoyaNishida/items/c1d13497aaf42a7e917f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "はじめに 2026年12月5日に、「企業のサイバー対応業務を、残業の上限規制の例外にする指針を政府が検討している」と日経が報じました。 Xの投稿は、12月7日の時点で330万回以上表示されていて、エンジニアの反応もたくさん流れてきました。 正直、夜中に起こされる前提なのか..."
   }
  ]
 }
