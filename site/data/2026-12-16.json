@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T07:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "AIエージェントの運用とセキュリティ、そしてクラウド/モバイルの新機能が注目の一日",
+  "items": [
+    {
+      "title": "GPT-6.3 Astra は動画生成と3Dモデリングに強いとの評価",
+      "original_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "「GPT-6.3 Astra は動画生成と3Dモデリングで非常に強力だ」とするスレッドが Hacker News で774ポイント・357コメントを集めました。実際の性能は元記事とコメントでの確認が必要ですが、生成AIのマルチモーダル能力への関心の高さがうかがえます。",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50899404",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "GPT-6.3",
+        "動画生成",
+        "3D"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini Agent が Hacker News で話題に",
+      "original_title": "Gemini Agent",
+      "summary": "「Gemini Agent」が Hacker News で588ポイント・292コメントを獲得しました。エージェント型AIへの関心が引き続き高いことを示しています。詳細は元記事で確認してください。",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50893169",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Gemini",
+        "エージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "MacBook内蔵のモーションセンサーからキー入力を読み取れる",
+      "original_title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "summary": "MacBook の内蔵モーションセンサーを使って、打鍵内容を読み取れるとする報告です。Hacker News で406ポイントを集めました。サイドチャネル攻撃として、デバイスのセンサー権限を考える上で参考になります。",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50896804",
+      "author": null,
+      "category": "mobile",
+      "score": 7,
+      "tags": [
+        "セキュリティ",
+        "MacBook",
+        "サイドチャネル"
+      ],
+      "related": []
+    },
+    {
+      "title": "Microsoft 365 でサービス劣化が発生",
+      "original_title": "Service Degradation on Microsoft 365",
+      "summary": "Microsoft 365 でサービス劣化が発生しているとの情報が Hacker News で316ポイントを集めました。クラウドサービス依存のリスクを改めて確認させる出来事です。",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50891222",
+      "author": null,
+      "category": "infra",
+      "score": 7,
+      "tags": [
+        "Microsoft 365",
+        "障害"
+      ],
+      "related": []
+    },
+    {
+      "title": "AWS Ops Agent for FinOps（プレビュー）が登場",
+      "original_title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+      "summary": "AWS Organizations 全体のコストを分析でき、Billing and Cost Management Data Hub のリソース単位のコストデータに自然言語で質問できます。エンジニアが AWS Ops Agent からコストを確認することも可能です。現在はプレビューです。",
+      "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 7,
+      "tags": [
+        "AWS",
+        "FinOps",
+        "プレビュー"
+      ],
+      "related": []
+    },
+    {
+      "title": "フランス財務省の情報システムへの不正アクセス",
+      "original_title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "summary": "フランス財務省の情報システムに対して不正アクセスがあったと報じられ、Hacker News で277ポイントを集めました。詳細は元記事を確認してください。",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50897197",
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "セキュリティ",
+        "インシデント"
+      ],
+      "related": []
+    },
+    {
+      "title": "iOS 27.2 の App Replacement で既存ユーザーを新アプリへ移行",
+      "original_title": "Migrate your current users to a new app with App Replacement",
+      "summary": "iOS 27.2 と iPadOS 27.2 から、App Replacement により既存ユーザーを同じ目的・機能を持つ新しいアプリへ移行できるようになります。アプリの作り直しやバンドル変更時の選択肢として注目されます。",
+      "url": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "mobile",
+      "score": 6,
+      "tags": [
+        "iOS 27.2",
+        "App Store"
+      ],
+      "related": []
+    },
+    {
+      "title": "RUSTSEC-2026-0675: ecdsa の P-521 prehash 署名で RFC 6979 nonce を再利用",
+      "original_title": "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
+      "summary": "Rust の ecdsa クレートで、P-521 の prehash 署名が RFC 6979 の nonce を再利用するという脆弱性（RUSTSEC-2026-0675）が公開されました。暗号・Rust・セキュリティのタグが付けられており、利用者は勧告を確認してください。",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash",
+      "author": null,
+      "category": "backend",
+      "score": 6,
+      "tags": [
+        "Rust",
+        "暗号",
+        "RUSTSEC"
+      ],
+      "related": []
+    },
+    {
+      "title": "AIにAWS CLIを実行させる際、aws sso login の profile 制限だけでは安全とは言えない",
+      "original_title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "summary": "AIにAWS CLIを実行させるとき、aws sso login のprofileを制限すれば安心だと思っていたが、そうではなかったという Zenn の記事です（85 likes）。エージェントに権限を与える際の注意点として参考になります。",
+      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "source": "zenn",
+      "post_url": null,
+      "author": "genda_jp",
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "AWS CLI",
+        "AIエージェント",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "週明けにCIのLLM料金が15万円になっていた",
+      "original_title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+      "summary": "CI で使う LLM の料金が週明けに15万円になっていたという Zenn の体験記です（95 likes）。CI への LLM 組み込み時のコスト管理を考えるきっかけになります。",
+      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+      "source": "zenn",
+      "post_url": null,
+      "author": "timetree",
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "CI",
+        "LLM",
+        "コスト"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI駆動開発の「非決定論×非決定論」という落とし穴",
+      "original_title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "summary": "AI駆動開発における「非決定論×非決定論」の問題を論じた Zenn の記事で、238 likes を集めています。",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "source": "zenn",
+      "post_url": null,
+      "author": "karamage",
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "AI駆動開発",
+        "非決定論"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare がプライバシーポリシーと契約条項を更新",
+      "original_title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "summary": "Cloudflare は、AI駆動の攻撃が数分で進行する状況を踏まえ、契約を更新しました。顧客のプライバシー保護の約束を維持しつつ、リアルタイム防御を支える仕組みについて明確化したとしています。",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "Cloudflare",
+        "プライバシー"
+      ],
+      "related": []
+    },
+    {
+      "title": "サブスクリプションのグループ購入（Group Purchases）が開始",
+      "original_title": "Scale your subscriptions with Group Purchases",
+      "summary": "アプリのサブスクリプションをより多くの人に提供するため、購読者が複数シートをまとめて購入できる Group Purchases が開始されました。",
+      "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "mobile",
+      "score": 5,
+      "tags": [
+        "サブスクリプション",
+        "App Store"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI時代に useEffect を Lint で禁止した話",
+      "original_title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+      "summary": "人類にもAIにも useEffect は早すぎたとして、Lint で禁止したという Zenn の記事です（115 likes）。React の実装方針を考える際の参考になります。",
+      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+      "source": "zenn",
+      "post_url": null,
+      "author": "microcms",
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "React",
+        "useEffect",
+        "Lint"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nubank が AI エージェント向け MCP サーバーを提供へ",
+      "original_title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "summary": "ブラジルの Nubank が AI エージェント向けに MCP サーバーを提供すると報じられ、Hacker News で104ポイントを集めました。",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50899739",
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "MCP",
+        "Nubank",
+        "エージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nano Banana 3 で構成図をSVG出力し手で書き換える",
+      "original_title": "【Nano Banana 3】構成図の文字崩れから卒業！SVGで出して手で書き換えてみた",
+      "summary": "Google Cloud で一般提供となった Gemini Nano Banana 3 は、API で後から文字を書き換えられる SVG を出力できます。構成図の文字崩れの問題を、SVG の手修正で解決する方法を紹介した記事です。",
+      "url": "https://qiita.com/KyoyaNishida/items/73d4bc60863bf8275587?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "Nano Banana 3",
+        "SVG",
+        "Google Cloud"
+      ],
+      "related": []
+    }
+  ]
+}
