@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T10:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "Redisのバックアップ流出やLinux権限昇格脆弱性「Dirty Wrap」など、セキュリティ関連の話題とAIコーディング関連の動きが目立つ一日",
+  "items": [
+    {
+      "title": "Redisが侵害を認める：26顧客DBのバックアップ計8.4MBが流出",
+      "original_title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "summary": "Redisが、26の顧客データベースのバックアップ計8.4MBが持ち出された侵害を認めたと報じられています。Redisを利用している開発者は、自社が影響対象に含まれるかの確認と、認証情報の見直しを検討すべき内容です。",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50923985",
+      "author": null,
+      "category": "backend",
+      "score": 9,
+      "tags": [
+        "Redis",
+        "セキュリティ",
+        "情報漏えい"
+      ],
+      "related": []
+    },
+    {
+      "title": "CVE-2026-145930「Dirty Wrap」：Linux v4.20〜v7.4-rc6の全カーネルに影響する権限昇格",
+      "original_title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+      "summary": "Linuxカーネルのv4.20（2018年）からv7.4-rc6までのすべてのバージョンに影響する権限昇格の脆弱性CVE-2026-145930「Dirty Wrap」が公開されました。広範なカーネルが対象のため、運用中のサーバーやコンテナホストの修正状況を確認する必要があります。",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux",
+      "author": null,
+      "category": "infra",
+      "score": 9,
+      "tags": [
+        "Linux",
+        "CVE",
+        "セキュリティ",
+        "カーネル"
+      ],
+      "related": []
+    },
+    {
+      "title": "新しいDeepSeek Flashがコーディングベンチマークで Sonnet 5.5 と GPT-6 Astra を上回ると報告",
+      "original_title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "summary": "新しいDeepSeek Flashが、あるコーディングベンチマークでSonnet 5.5とGPT-6 Astraを上回ったと報告されています。また別の話題として、Artificial AnalysisのCoding Agent Indexで12ポイント向上したとも伝えられています。結果は各報告元の評価条件に依存する点に注意が必要です。",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50922254",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "DeepSeek",
+        "LLM",
+        "ベンチマーク",
+        "コーディング"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50916885"
+        }
+      ]
+    },
+    {
+      "title": "Gemini Live 1 と Gemini Live Duplex 1 が登場、Gemini Titanium も話題に",
+      "original_title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "「Gemini Live 1」と「Gemini Live Duplex 1」が公開され、Hacker Newsで議論になっています。関連して「Gemini Titanium」も多くの注目を集めています。詳細な仕様は候補データには含まれていないため、一次情報の確認が必要です。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50925298",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Gemini",
+        "Google",
+        "LLM"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50921547"
+        }
+      ]
+    },
+    {
+      "title": "Google、FTC和解で10億ドルを支払い、学校がAIモードをオプトアウト可能に",
+      "original_title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "summary": "GoogleがFTCとの和解で10億ドルを支払い、学校がAIモードをオプトアウトできるようにすると報じられました。AI機能の提供方法に対する規制面の動きとして注目されます。",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50921426",
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Google",
+        "FTC",
+        "規制",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI攻撃ツールの台頭：Allstateは継続的な攻撃を受け、技術的負債が問われる",
+      "original_title": "Allstate has been attacked almost continuously by AI tools",
+      "summary": "Allstateが、AIツールによるほぼ継続的な攻撃を受けていると報じられています。関連して「AI攻撃ツールが技術的負債に対する追加請求を迫っている」という論考も注目を集めており、レガシーな実装の放置がリスクになるという議論です。",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50921788",
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "セキュリティ",
+        "AI",
+        "技術的負債"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50914441"
+        }
+      ]
+    },
+    {
+      "title": "iOSで「許可しない」をタップしてもアプリがカメラにアクセスできてしまう問題",
+      "original_title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "summary": "iOSで、カメラへのアクセス許可ダイアログで「許可しない」をタップしたにもかかわらず、アプリがカメラにアクセスできたという報告が話題になっています。iOSアプリ開発者やプライバシーを重視するユーザーにとって、権限管理の挙動を確認する材料になります。",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50924548",
+      "author": null,
+      "category": "mobile",
+      "score": 6,
+      "tags": [
+        "iOS",
+        "プライバシー",
+        "権限"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare Workers向けOIDCバインディング：静的キーなしでAWS・Google Cloud等に認証",
+      "original_title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "summary": "CloudflareがWorkers向けのOIDCバインディングを紹介しています。AWS、Google Cloud、Anthropic、OpenAIに対して静的キーなしで認証でき、OIDC JWTや短命なアクセストークンがコードに露出しない点が特徴です。",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "Cloudflare",
+        "Workers",
+        "OIDC",
+        "認証"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ladybird 2026.51.0 (alpha) 公開、ブラウザ拡張機能のサポートを追加",
+      "original_title": "Ladybird 2026.51.0 (alpha) released with browser extension support",
+      "summary": "独自エンジンのブラウザLadybirdがalpha版2026.51.0をリリースし、ブラウザ拡張機能のサポートが加わりました。ブラウザエンジンの選択肢の動向として注目されます。",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50922999",
+      "author": null,
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "Ladybird",
+        "ブラウザ",
+        "拡張機能"
+      ],
+      "related": []
+    },
+    {
+      "title": "Xorg-Server 26.1.0 リリース、5年ぶりのメジャーリリース",
+      "original_title": "Xorg-Server 26.1.0",
+      "summary": "X.Org Server 26.1が公開され、約5年ぶりの大きなリリースになると伝えられています。Linuxデスクトップ環境に関わる更新です。",
+      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50925118",
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "Xorg",
+        "Linux"
+      ],
+      "related": [
+        {
+          "source": "lobsters",
+          "url": "https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five"
+        }
+      ]
+    },
+    {
+      "title": "useEffectは経験則ではなく「外部システムとのやり取りのパターン」で使い分ける",
+      "original_title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
+      "summary": "Zennの記事で、ReactのuseEffectを経験則に頼らず、外部システムとのやり取りのパターンに応じて使うことが提案されています。useEffectの使いどころを整理したい人向けの内容です。",
+      "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
+      "source": "zenn",
+      "post_url": null,
+      "author": "calloc134",
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "React",
+        "useEffect",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "PR artifactsとAgent Mergeを試す：エージェントが作ったPRを証跡つきでレビュー",
+      "original_title": "PR artifacts と Agent Mergeを試した：エージェントが作った PR を、証跡つきでレビューする",
+      "summary": "GitHub Copilot関連のアドベントカレンダー記事で、PR artifactsとAgent Mergeを試した内容が紹介されています。エージェントが作成したPRを証跡つきでレビューする流れが主題です。",
+      "url": "https://qiita.com/shahin0809/items/9e0bf9daed8d313f064d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "GitHub",
+        "Copilot",
+        "PR"
+      ],
+      "related": []
+    },
+    {
+      "title": "evalsを使ってGitHub Copilotをより効果的にする方法",
+      "original_title": "How to use evals to make GitHub Copilot more effective",
+      "summary": "GitHub Blogが、日常的に使うスキルを作成・改善するためのステップバイステップのガイドとして、evalsを使ってGitHub Copilotをより効果的にする方法を紹介しています。",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "GitHub Copilot",
+        "evals"
+      ],
+      "related": []
+    },
+    {
+      "title": "E2EをAIに丸投げする前の整備",
+      "original_title": "E2EをAIに丸投げする前の整備",
+      "summary": "Zennの記事で、E2EテストをAIに任せる前に整えておくべきことが扱われています。AIを活用したテスト自動化に取り組む際の準備の参考になります。",
+      "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+      "source": "zenn",
+      "post_url": null,
+      "author": "levtech",
+      "category": "web",
+      "score": 4,
+      "tags": [
+        "E2E",
+        "テスト",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHubトレンド：mattpocock/skills（Claude Code向けスキル集）",
+      "original_title": "mattpocock/skills",
+      "summary": "mattpocock/skillsが、「Skills for Real Engineers」として自身の.agentsディレクトリの内容を公開し、本日1,313スターを獲得してGitHubトレンド入りしています。",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "GitHub",
+        "Claude Code",
+        "skills"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHubトレンド：gofiber/fiber（Express風のGo製Webフレームワーク）",
+      "original_title": "gofiber/fiber",
+      "summary": "Express風のAPIを持つGo製Webフレームワークgofiber/fiberがGitHubトレンドに掲載されています。",
+      "url": "https://github.com/gofiber/fiber",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "backend",
+      "score": 3,
+      "tags": [
+        "Go",
+        "Fiber",
+        "フレームワーク"
+      ],
+      "related": []
+    }
+  ]
+}
