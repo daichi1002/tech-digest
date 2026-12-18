@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "Mistral 5 の新モデル登場とPgBouncer・Keycloak・PHPなど基盤ソフトのセキュリティ脆弱性が話題",
+  "items": [
+    {
+      "title": "Mistral 5 Nano と Flash が公開",
+      "original_title": "Mistral 5 Nano and Flash",
+      "summary": "Hacker News で「Mistral 5 Nano and Flash」が814ポイントを集め、大きな話題になっています。関連する投稿も複数あり、Mistral の新モデルへの関心の高さがうかがえます。詳細は元記事で確認してください。",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50940325",
+      "author": null,
+      "category": "ai",
+      "score": 9,
+      "tags": [
+        "Mistral",
+        "LLM"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50937919"
+        },
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50937281"
+        }
+      ]
+    },
+    {
+      "title": "PgBouncer 1.26.2 が10件のCVEを修正",
+      "original_title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "summary": "PgBouncer 1.26.2 で10件のCVEが修正されました。その中にはパスワード「MD5」でログインできてしまう問題も含まれています。PgBouncer を使っている環境では早めの更新確認が必要です。",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50928992",
+      "author": null,
+      "category": "backend",
+      "score": 8,
+      "tags": [
+        "PgBouncer",
+        "PostgreSQL",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "Keycloak に認証バイパス/アカウント乗っ取りの脆弱性",
+      "original_title": "Keycloak authentication bypass/account takeover vulnerability",
+      "summary": "Keycloak に認証バイパスおよびアカウント乗っ取りにつながる脆弱性が報告されました。認証基盤として利用している場合は、影響範囲と修正状況の確認が重要です。",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50942394",
+      "author": null,
+      "category": "backend",
+      "score": 8,
+      "tags": [
+        "Keycloak",
+        "セキュリティ",
+        "認証"
+      ],
+      "related": []
+    },
+    {
+      "title": "PHP のシェルエスケープがレガシー文字セットで回避されるコマンドインジェクション (CVE-2026-128988)",
+      "original_title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "summary": "CVE-2026-128988 として、PHP のシェルエスケープがレガシー文字セットを使うことで回避され、コマンドインジェクションにつながる問題が報告されています。古い文字セットを扱う PHP アプリケーションは注意が必要です。",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50936130",
+      "author": null,
+      "category": "backend",
+      "score": 7,
+      "tags": [
+        "PHP",
+        "CVE",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "1Password の自動入力で名前・メール・カード番号の一部が漏洩",
+      "original_title": "1Password autofill leaked name, email and partial card numbers",
+      "summary": "1Password の自動入力機能により、名前、メールアドレス、カード番号の一部が漏洩したと報じられています。ブラウザ拡張による自動入力の安全性を見直すきっかけになりそうです。",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50939439",
+      "author": null,
+      "category": "web",
+      "score": 7,
+      "tags": [
+        "1Password",
+        "セキュリティ",
+        "プライバシー"
+      ],
+      "related": []
+    },
+    {
+      "title": "Go 1.28 のリリース候補版が公開",
+      "original_title": "Go 1.28 Release Candidate is released",
+      "summary": "Go 1.28 の Release Candidate が公開されました。正式リリースに向けて、手元のプロジェクトでビルドやテストを試す良いタイミングです。",
+      "url": "https://go.dev/doc/go1.28",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50938897",
+      "author": null,
+      "category": "backend",
+      "score": 7,
+      "tags": [
+        "Go",
+        "リリース"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini の利用規約違反の疑いでGCPプロジェクト全体が停止されたとの報告",
+      "original_title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "summary": "Gemini の利用規約違反の疑いを理由に、GCP プロジェクト全体が Google により停止されたという投稿が話題です。クラウド利用時のアカウント停止リスクと、その備えを考えさせられます。",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50938539",
+      "author": null,
+      "category": "infra",
+      "score": 7,
+      "tags": [
+        "GCP",
+        "Gemini",
+        "運用"
+      ],
+      "related": []
+    },
+    {
+      "title": "Electron に別れを: Rune でネイティブ・Web両対応のデスクトップアプリ",
+      "original_title": "Goodbye Electron: Native desktop and web on Rune",
+      "summary": "「Goodbye Electron: Native desktop and web on Rune」が Hacker News で760ポイントを獲得しました。Electron の代替となる、ネイティブとWebの両方に対応するデスクトップアプリの選択肢として注目されています。",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50936753",
+      "author": null,
+      "category": "web",
+      "score": 6,
+      "tags": [
+        "Electron",
+        "Rune",
+        "デスクトップ"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026年11月のセキュリティインシデントの技術的分析",
+      "original_title": "Technical analysis of the November 2026 security incident",
+      "summary": "「Technical analysis of the November 2026 security incident」が公開され、Hacker News で議論になっています。インシデントの技術的な振り返りは、自社の対策を見直す参考になります。",
+      "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50939388",
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "セキュリティ",
+        "インシデント"
+      ],
+      "related": []
+    },
+    {
+      "title": "欧州運営の無料ポスト量子CA「Magnolia」",
+      "original_title": "Magnolia, a free post-quantum CA operated in Europe",
+      "summary": "Magnolia は欧州で運営される無料のポスト量子認証局です。Lobsters では暗号、Merkle tree、Web のタグで共有されています。",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated",
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "ポスト量子",
+        "CA",
+        "暗号"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google検索が30件目以降でログインを要求するように",
+      "original_title": "Google Search now forcing login after 30 results",
+      "summary": "Google 検索で30件の結果を超えるとログインが求められるようになったと話題です。検索結果の取得を自動化しているツールなどにも影響が出る可能性があります。",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50928360",
+      "author": null,
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "Google",
+        "検索"
+      ],
+      "related": []
+    },
+    {
+      "title": "元VirtualBox開発者がフォーク作成を検討",
+      "original_title": "Former VirtualBox Developers Looking At Creating A Fork",
+      "summary": "元 VirtualBox の開発者らがフォークの作成を検討していると伝えられています。仮想化ソフトの今後の方向性に影響する可能性があります。",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at",
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "VirtualBox",
+        "仮想化"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mojo v1.3.0 リリース",
+      "original_title": "Mojo v1.3.0",
+      "summary": "プログラミング言語 Mojo の v1.3.0 がリリースされました。Lobsters で共有されています。",
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/kzymf0/mojo_v1_3_0",
+      "author": null,
+      "category": "backend",
+      "score": 4,
+      "tags": [
+        "Mojo",
+        "リリース"
+      ],
+      "related": []
+    },
+    {
+      "title": "Decepticon: レッドチーム向け自律型ハッキングエージェント",
+      "original_title": "BitterSecurity/Decepticon",
+      "summary": "GitHub Trending に、レッドチーム向けの自律型ハッキングエージェント「Decepticon」(Python) が登場し、1日で1,432スターを獲得しました。",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "GitHub",
+        "セキュリティ",
+        "エージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "claude-code-best-practice: Claude Code 活用のベストプラクティス集",
+      "original_title": "shanraisshan/claude-code-best-practice",
+      "summary": "「vibe coding から agentic engineering へ」を掲げる Claude Code のベストプラクティス集が GitHub Trending で1日1,270スターを獲得しました。",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "Claude Code",
+        "GitHub"
+      ],
+      "related": []
+    },
+    {
+      "title": "人間のレビューなしで Python 4,000行を2週間で TypeScript に移植",
+      "original_title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
+      "summary": "Zenn に、人間のレビューに頼らず Python 4,000行を2週間で TypeScript に移植した事例が投稿され、22 likes を集めています。",
+      "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
+      "source": "zenn",
+      "post_url": null,
+      "author": "bita",
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "TypeScript",
+        "Python",
+        "移植"
+      ],
+      "related": []
+    }
+  ]
+}
