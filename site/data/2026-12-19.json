@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "Redis・Contaboなど開発基盤のセキュリティ侵害が相次ぎ、AIモデル・エージェント関連の話題も多い一日",
+  "items": [
+    {
+      "title": "Redis、GitHub侵害を確認：乗っ取られたアカウントが署名鍵に影響",
+      "original_title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "summary": "RedisがGitHub上での侵害を認めたと報じられています。乗っ取られたアカウントが署名鍵に影響したとされ、Redisを利用する開発者は公式発表を確認し、配布物の検証状況に注意が必要です。HNでは128ポイントを集めています。",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50957204",
+      "author": null,
+      "category": "infra",
+      "score": 9,
+      "tags": [
+        "Redis",
+        "セキュリティ",
+        "GitHub",
+        "サプライチェーン"
+      ],
+      "related": []
+    },
+    {
+      "title": "Contaboに侵害：影響範囲は同社自身も調査中",
+      "original_title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "summary": "VPS事業者Contaboが侵害を受けたとされ、被害の深刻度については同社も把握しようとしている状況だと伝えられています。利用者は自分の環境への影響や認証情報の見直しを検討すべきです。",
+      "url": "https://chalmovsky.com/posts/contabo",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50951711",
+      "author": null,
+      "category": "infra",
+      "score": 8,
+      "tags": [
+        "Contabo",
+        "セキュリティ",
+        "クラウド"
+      ],
+      "related": []
+    },
+    {
+      "title": "CockroachDBの新バージョンはクローズドソースに",
+      "original_title": "New versions of CockroachDB are going to be closed source",
+      "summary": "CockroachDBの今後の新バージョンがクローズドソースになるという話題がHNで155ポイントを集めています。ライセンス変更は採用中のチームにとって運用・移行計画に関わるため、今後の方針を確認する必要があります。",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50957123",
+      "author": null,
+      "category": "backend",
+      "score": 8,
+      "tags": [
+        "CockroachDB",
+        "ライセンス",
+        "データベース"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropicの「Rattle」言語が話題に、パーサーのバグ報告も",
+      "original_title": "Anthropic's Rattle Language",
+      "summary": "Anthropicの「Rattle」言語がHNで532ポイントを集めて議論になっています。Lobstersでは、Anthropicの検証済みRattleパーサーに3つのバグがあったとする記事も投稿されています。",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50953345",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "Anthropic",
+        "Rattle",
+        "プログラミング言語"
+      ],
+      "related": [
+        {
+          "source": "lobsters",
+          "url": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle"
+        }
+      ]
+    },
+    {
+      "title": "GPT-Live-1.2、フルデュプレックスのビデオ対応",
+      "original_title": "GPT‑Live‑1.2 with full-duplex video",
+      "summary": "「GPT-Live-1.2」がフルデュプレックスのビデオに対応したとしてHNで372ポイントを集めています。関連してLobstersでは、デュプレックス問題へのカスケード型アプローチを扱う記事も共有されています。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50953208",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "OpenAI",
+        "音声",
+        "マルチモーダル"
+      ],
+      "related": [
+        {
+          "source": "lobsters",
+          "url": "https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems"
+        }
+      ]
+    },
+    {
+      "title": "新しいLiteRTアクセラレータでGemma 4をデスクトップで高速化",
+      "original_title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "summary": "GoogleのLiteRTの新しいアクセラレータにより、Gemma 4をデスクトップでより高速に実行できるとする記事がHNで注目されています。ローカルLLM推論を試す開発者に関係する話題です。",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50952346",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Gemma",
+        "LiteRT",
+        "ローカルLLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "RTX 3090 1枚でMistral 5 Nano(95B)が107.9 tok/s",
+      "original_title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "summary": "RTX 3090 1枚でMistral 5 Nano(95B)を107.9 tok/sで動かしたというShow HNが163ポイントを集めています。コンシューマGPUでの大規模モデル推論の最適化事例として参考になります。",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50956530",
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Mistral",
+        "推論高速化",
+        "GPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "「Gemini Helium」がHNで議論に",
+      "original_title": "Gemini Helium",
+      "summary": "「Gemini Helium」がHNで571ポイント、465コメントを集める大きな話題になっています。詳細は元記事の確認が必要ですが、コメント数からも関心の高さがうかがえます。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50953587",
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Gemini",
+        "Google"
+      ],
+      "related": []
+    },
+    {
+      "title": "Git、3.0リリースに向けて準備中",
+      "original_title": "Git prepares for its 3.0 release",
+      "summary": "Gitが3.0のリリースに向けた準備を進めているとLobstersで共有されています。バージョン管理の基盤ツールの大きな節目となるため、変更点の動向を追っておく価値があります。",
+      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release",
+      "author": null,
+      "category": "backend",
+      "score": 6,
+      "tags": [
+        "Git",
+        "VCS"
+      ],
+      "related": []
+    },
+    {
+      "title": "RPKI障害時のBGPを観測：2026年11月18日のトラストアンカー更新",
+      "original_title": "Observing BGP during an RPKI outage",
+      "summary": "2026年11月18日にRIPE NCCが更新したRPKIトラストアンカー証明書が、一部ネットワークでRPKI障害を引き起こしました。その際のBGPの挙動を観測した記事です。",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "BGP",
+        "RPKI",
+        "ネットワーク"
+      ],
+      "related": []
+    },
+    {
+      "title": "AIベンチマークを批判的に読む：「Lies, Damned Lies, and AI Benchmarks」",
+      "original_title": "Lies, Damned Lies, and AI Benchmarks",
+      "summary": "AIベンチマークの数字の信頼性を問う記事がHNで454ポイントを集めました。モデル選定でベンチマークに頼る際の注意点を考える材料になります。",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50948647",
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "ベンチマーク",
+        "LLM評価"
+      ],
+      "related": []
+    },
+    {
+      "title": "約30MBのGo製OpenAI Skydive代替OSSが公開",
+      "original_title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "summary": "OpenAI Skydiveの代替となる、約30MBのGo製オープンソース実装がHNで271ポイントを集めています。軽量さが特徴です。",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50947359",
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "Go",
+        "OSS",
+        "OpenAI"
+      ],
+      "related": []
+    },
+    {
+      "title": "GCC・Clang・Rustの文字列ソートが二次時間で遅い問題",
+      "original_title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "summary": "GCC、Clang、Rustにおける文字列ソートが二次的に遅くなるという指摘がHNで112ポイントを集めました。コンパイラや標準ライブラリの性能特性に関心のある開発者向けの話題です。",
+      "url": "https://github.com/tczajka/slow-sort",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50946046",
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "Rust",
+        "GCC",
+        "Clang",
+        "性能"
+      ],
+      "related": []
+    },
+    {
+      "title": "Discordの負荷制御：障害時に適切なトラフィックを切り捨てる方法",
+      "original_title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+      "summary": "Discordが問題発生時に適切なトラフィックを選んで切り捨てる(load shedding)方法を紹介する記事がLobstersで共有されています。分散システムと性能に関するタグが付いています。",
+      "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/fqd4br/shed_load_how_discord_sheds_right_traffic",
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "Discord",
+        "負荷制御",
+        "分散システム"
+      ],
+      "related": []
+    },
+    {
+      "title": "HCP Terraformのインシデントを受けてやっておいて良かったこと・悪かったこと",
+      "original_title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
+      "summary": "HCP Terraformのインシデントを受けて、事前にやっておいて良かった対策と、やっておけば良かった対策を振り返るZenn記事です。IaC基盤に依存するチームの備えの参考になります。",
+      "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
+      "source": "zenn",
+      "post_url": null,
+      "author": "aishift",
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "Terraform",
+        "インシデント",
+        "IaC"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare公式MCPサーバーをClaudeにつなぎ、不正アクセス調査を一度の質問で行う",
+      "original_title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+      "summary": "Cloudflareの公式MCPサーバーをClaudeに接続して、不正アクセスの調査を一度の質問で済ませる方法を紹介するZenn記事です。",
+      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+      "source": "zenn",
+      "post_url": null,
+      "author": "Kentaro Ohkouchi",
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "Cloudflare",
+        "MCP",
+        "Claude"
+      ],
+      "related": []
+    },
+    {
+      "title": "Signalのセキュリティをマシンコードレベルで形式検証",
+      "original_title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "summary": "Signalのセキュリティをマシンコードレベルで形式検証する取り組みがHNで191ポイントを集めています。",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50946331",
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "Signal",
+        "形式検証",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHubの新機能「PR artifacts」を試してみた",
+      "original_title": "GitHub の新機能 PR artifacts を色々試してみた",
+      "summary": "GitHubの新機能PR artifactsを実際に試した結果をまとめたZenn記事です。",
+      "url": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
+      "source": "zenn",
+      "post_url": null,
+      "author": "peoplex_blog",
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "GitHub",
+        "Pull Request"
+      ],
+      "related": []
+    },
+    {
+      "title": "Copilotのクラウドセッションに自分のskills/custom agentsを持ち込めるように",
+      "original_title": "Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ",
+      "summary": "GitHub Copilotのクラウドセッションで、自分のskillsやcustom agentsを利用できるようになったとして、使い方と設定方法をまとめた記事です。",
+      "url": "https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "GitHub Copilot",
+        "エージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "Sakana CodeをClaude Codeと比較",
+      "original_title": "Sakana AIは3大AIの海で流れを変えるか ── Sakana CodeをClaude Codeと比べてみた",
+      "summary": "2026年12月に登場したSakana AIのSakana Codeを、Claude Codeなどの定番コーディングエージェントと比べてみた記事です。",
+      "url": "https://qiita.com/ryunosukefujie/items/51f4e798facae607d3b2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "Sakana AI",
+        "Claude Code",
+        "コーディングエージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAIがChatGPTの「Intelligent UI」を構築した方法",
+      "original_title": "How we built Intelligent UI in ChatGPT",
+      "summary": "OpenAIがChatGPTのIntelligent UIを、新しいレスポンス形式、サーバー側コンパイラ、クライアントランタイム、プラットフォームネイティブのレンダラーで構築した経緯を解説しています。",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "UI"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAIモデルでEtchedチップの推論を高速化：28時間でKimi-K3カーネルを最適化",
+      "original_title": "From better models to faster inference with Etched",
+      "summary": "OpenAIのモデルがEtchedチップ上の推論を高速化し、28時間でKimi-K3カーネルを構築・最適化して推定性能上限の97%に到達したと紹介されています。",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "OpenAI",
+        "Etched",
+        "推論"
+      ],
+      "related": []
+    }
+  ]
+}
