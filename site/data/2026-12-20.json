@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T10:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "AI研究をめぐるAnthropicの対応とライセンス・オープン性の議論がHNを席巻",
+  "items": [
+    {
+      "title": "AI研究に関するセーフガードの拡充が大きな議論に",
+      "original_title": "Expanding our safeguards on AI research",
+      "summary": "「Expanding our safeguards on AI research」がHacker Newsで744ポイント・759コメントを集めました。同時に「Anthropic is becoming one of the greatest threats to scientific freedom」(1804ポイント)や「Cancel Claude and Keep AI Research Open」といった批判的な投稿も上位に並び、AI研究のオープン性をめぐる議論が今日の大きな話題になっています。",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50960304",
+      "author": null,
+      "category": "ai",
+      "score": 9,
+      "tags": [
+        "Anthropic",
+        "AI研究",
+        "オープン性"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50965083"
+        },
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50970379"
+        }
+      ]
+    },
+    {
+      "title": "「NO CLAUDE」条項を加えたMITベースのライセンス(MITNC-1.0)が話題",
+      "original_title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "summary": "「MIT + NO CLAUDE License (MITNC-1.0)」がHacker Newsで1525ポイント・389コメントを獲得しました。「It's Time to Declaude」という関連投稿も出ており、AIによるコード利用とライセンスのあり方に関心が集まっています。",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50966598",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "ライセンス",
+        "Claude",
+        "OSS"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=50968602"
+        }
+      ]
+    },
+    {
+      "title": "Anthropicの検証済みRattleパーサーに3つのバグ",
+      "original_title": "Three bugs in Anthropic's verified Rattle parser",
+      "summary": "「Three bugs in Anthropic's verified Rattle parser」がHacker Newsで558ポイント・148コメントを集めました。形式検証済みとされるパーサーで見つかったバグを扱っており、検証済みソフトウェアの信頼性を考えるうえで参考になります。",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50958822",
+      "author": null,
+      "category": "backend",
+      "score": 7,
+      "tags": [
+        "Anthropic",
+        "パーサー",
+        "形式検証"
+      ],
+      "related": []
+    },
+    {
+      "title": "1Password、偽の採用面接によるインシデントを受けLinux端末の利用を停止へ",
+      "original_title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "summary": "「1Password to stop using Linux devices after fake job interview led to breach」がHacker Newsで219ポイントを集めました。偽の採用面接が侵害につながったとされ、開発者を狙ったソーシャルエンジニアリングへの警戒が必要です。",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50965782",
+      "author": null,
+      "category": "infra",
+      "score": 7,
+      "tags": [
+        "セキュリティ",
+        "1Password",
+        "Linux"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitLab.comがポスト量子SSH鍵に対応",
+      "original_title": "Gitlab.com now supports post-quantum SSH keys",
+      "summary": "GitLab.comがポスト量子暗号のSSH鍵をサポートしたことがHacker Newsで285ポイントを集めました。Git運用における量子耐性暗号への移行が一歩進みます。",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50961089",
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "GitLab",
+        "SSH",
+        "ポスト量子暗号"
+      ],
+      "related": []
+    },
+    {
+      "title": "「Reject all」を押してもトラッキングが止まらない人気サイトの実態",
+      "original_title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "summary": "「Reject all」をクリックしても、人気サイトでトラッキングが止まらなかったという調査記事がHacker Newsで355ポイントを集めました。Webサイトのクッキー同意UIの実装を見直すきっかけになりそうです。",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50961743",
+      "author": null,
+      "category": "web",
+      "score": 6,
+      "tags": [
+        "プライバシー",
+        "Cookie",
+        "トラッキング"
+      ],
+      "related": []
+    },
+    {
+      "title": "antirez/ds4: DeepSeek 4 Flash/PRO向けローカル推論エンジン",
+      "original_title": "antirez/ds4",
+      "summary": "antirez氏のds4は、DeepSeek 4 FlashおよびPRO向けのローカル推論エンジンです。Metal、CUDA、ROCmに対応し、C言語で実装されています。GitHub Trendingに入りました。",
+      "url": "https://github.com/antirez/ds4",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "DeepSeek",
+        "ローカルLLM",
+        "推論"
+      ],
+      "related": []
+    },
+    {
+      "title": "「Are we over Electron yet?」がHNで議論に",
+      "original_title": "Are we over Electron yet?",
+      "summary": "「Are we over Electron yet?」がHacker Newsで110ポイント・83コメントを集めました。デスクトップアプリ開発におけるElectronの是非が改めて議論されています。",
+      "url": "https://areweoverelectronyet.com/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50967898",
+      "author": null,
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "Electron",
+        "デスクトップアプリ"
+      ],
+      "related": []
+    },
+    {
+      "title": "fastrepl/anarlog: ローカルファーストのオープンソースAI議事録ツール",
+      "original_title": "fastrepl/anarlog",
+      "summary": "anarlogは、ボット不要でローカルのSQLiteに保存し、BYOKに対応するAIノートアプリです。Rust/GPUIによるネイティブ実装で、Granolaの代替を目指しています。本日598スターを獲得しました。",
+      "url": "https://github.com/fastrepl/anarlog",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "Rust",
+        "AI",
+        "OSS"
+      ],
+      "related": []
+    },
+    {
+      "title": "google-gemini/gemini-skills: Gemini API/SDK向けスキル集",
+      "original_title": "google-gemini/gemini-skills",
+      "summary": "Gemini API、SDK、モデルやエージェントとのやり取りのためのスキルを集めたリポジトリです。Pythonで書かれ、本日464スターを獲得しました。",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "Gemini",
+        "スキル",
+        "GitHub"
+      ],
+      "related": []
+    },
+    {
+      "title": "作業をすべてClaude Code Projectsに移し、ターミナルから起動しなくなった話",
+      "original_title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+      "summary": "Zennの記事で、作業をClaude Code Projectsに集約した結果、ターミナルでClaude Codeを起動しなくなったという体験が語られています。38いいねを集めました。",
+      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+      "source": "zenn",
+      "post_url": null,
+      "author": "atamaplus",
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "Claude Code",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "ローカルLLMのコーディングエージェントを試してみた",
+      "original_title": "ローカルLLMのコーディングエージェントを試してみた",
+      "summary": "Zennで、ローカルLLMを使ったコーディングエージェントを試した記事が27いいねを集めました。ローカル環境でのエージェント開発に関心がある人向けの内容です。",
+      "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+      "source": "zenn",
+      "post_url": null,
+      "author": "mediba",
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "ローカルLLM",
+        "コーディングエージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI駆動開発の認知負荷を下げるための工夫",
+      "original_title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+      "summary": "AI駆動開発で生じる認知負荷とどう付き合うかを扱ったZennの記事です。工夫をまとめた記事は77いいね、入社2か月の視点から書かれた関連記事も30いいねを集めました。",
+      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+      "source": "zenn",
+      "post_url": null,
+      "author": "choimake",
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "AI駆動開発",
+        "認知負荷"
+      ],
+      "related": [
+        {
+          "source": "zenn",
+          "url": "https://zenn.dev/hacobu/articles/a072cd829f43cd"
+        }
+      ]
+    },
+    {
+      "title": "ECS Fargateの踏み台に移行した話",
+      "original_title": "ECS Fargate の踏み台に移行した話",
+      "summary": "ECS Fargateの踏み台(Bastion)構成に移行した経緯をまとめたZennの記事で、32いいねを集めました。AWSでの運用改善の参考になります。",
+      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
+      "source": "zenn",
+      "post_url": null,
+      "author": "levtech",
+      "category": "infra",
+      "score": 4,
+      "tags": [
+        "ECS",
+        "Fargate",
+        "AWS"
+      ],
+      "related": []
+    },
+    {
+      "title": "Fearless SIMDのv1.0以降の進捗",
+      "original_title": "Progress on Fearless SIMD since v1.0",
+      "summary": "Lobstersで、Rustのパフォーマンス関連プロジェクト「Fearless SIMD」のv1.0以降の進捗を紹介する記事が13ポイントを集めました。",
+      "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0",
+      "author": null,
+      "category": "backend",
+      "score": 4,
+      "tags": [
+        "Rust",
+        "SIMD",
+        "パフォーマンス"
+      ],
+      "related": []
+    }
+  ]
+}
