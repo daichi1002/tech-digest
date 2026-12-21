@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "Anthropicトラフィックのブロック論争とCloudflareのフィンガープリント問題、AIエージェント関連ツールの話題が中心",
+  "items": [
+    {
+      "title": "ウェブサイトでAnthropicのトラフィックをブロックする呼びかけ",
+      "original_title": "Block Anthropic traffic from your websites",
+      "summary": "「Block Anthropic traffic from your websites」と題した投稿がHacker Newsで1345ポイント・572コメントを集め、大きな議論になっています。AIクローラーへの対応方針を考えるサイト運営者にとって注目の話題です。",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50976255",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "Anthropic",
+        "クローラー",
+        "robots"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare、フィンガープリント回避を試みるユーザーをブロック",
+      "original_title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "summary": "「Cloudflare blocks users who try to avoid being fingerprinted」がHacker Newsで634ポイント・320コメントを獲得しました。ブラウザのプライバシー対策とボット対策の衝突という観点で、Webの開発・運用者に関係する話題です。",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50975635",
+      "author": null,
+      "category": "web",
+      "score": 7,
+      "tags": [
+        "Cloudflare",
+        "プライバシー",
+        "フィンガープリント"
+      ],
+      "related": []
+    },
+    {
+      "title": "TypeScriptの新しいContent Mapper APIが大きな話題に",
+      "original_title": "TypeScript's new Content Mapper API is a big deal",
+      "summary": "「TypeScript's new Content Mapper API is a big deal」がHacker Newsで528ポイント・136コメントを集めました。TypeScriptの新APIに関する話題で、フロントエンド開発者は内容を確認しておく価値があります。",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50974454",
+      "author": null,
+      "category": "web",
+      "score": 7,
+      "tags": [
+        "TypeScript",
+        "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "他人のGeminiチャットタイトルのライブフィードを取得できた件",
+      "original_title": "I got a live feed of everyone's Gemini chat titles",
+      "summary": "「I got a live feed of everyone's Gemini chat titles」がHacker Newsで290ポイントを集めました。タイトルからはGeminiのチャット情報の扱いに関する問題が示唆されます。詳細は元記事で確認してください。",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50980867",
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Gemini",
+        "プライバシー"
+      ],
+      "related": []
+    },
+    {
+      "title": "Copilot code reviewがGA：Adaptive/Maxの費用や1/14の既定値変更など",
+      "original_title": "Copilot code review が GA：Adaptive / Max の費用、30% オフ、1/14 の既定値変更、重大度フィルター",
+      "summary": "Copilot code reviewの一般提供開始に関する解説記事です。タイトルによると、Adaptive/Maxの費用、30%オフ、1/14の既定値変更、重大度フィルターが取り上げられています。",
+      "url": "https://qiita.com/shahin0809/items/77113e4d4123c4375dba?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "GitHub Copilot",
+        "コードレビュー"
+      ],
+      "related": []
+    },
+    {
+      "title": "Compiler Explorerへの攻撃に関する事後報告（12/17〜12/19）",
+      "original_title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+      "summary": "Lobstersで共有された、2026年12月17日から19日にかけてのCompiler Explorerのハッキングに関するポストモーテムです。セキュリティタグが付いており、インシデントから学べる内容として参考になります。",
+      "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks",
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "セキュリティ",
+        "ポストモーテム"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google、広範な検索結果の表示にサインインを要求",
+      "original_title": "Google confirms sign-in requirement for extensive search results",
+      "summary": "「Google confirms sign-in requirement for extensive search results」がHacker Newsで125ポイント・75コメントを集めました。Googleが多くの検索結果の閲覧にサインインを求める方針を確認したという話題です。",
+      "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50975289",
+      "author": null,
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "Google",
+        "検索"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ruby 4.1は最もメモリ効率の良いRubyに",
+      "original_title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+      "summary": "Lobstersで共有された「Ruby 4.1 Is the Most Memory Efficient Version of Ruby」という記事です。Rubyのメモリ効率改善に関する話題で、Rubyバックエンド開発者は確認しておくとよいでしょう。",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version",
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "Ruby"
+      ],
+      "related": []
+    },
+    {
+      "title": "分散ファイルシステム「3FS」",
+      "original_title": "3FS: High Performance Distributed Filesystem",
+      "summary": "高性能分散ファイルシステム「3FS: High Performance Distributed Filesystem」がHacker Newsで231ポイントを集めました。ストレージやインフラ設計に関心のあるエンジニアに向く話題です。",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=50979897",
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "3FS",
+        "分散ファイルシステム"
+      ],
+      "related": []
+    },
+    {
+      "title": "jcode：Rust製の高性能コーディングエージェントハーネス",
+      "original_title": "1jehuang/jcode",
+      "summary": "GitHubトレンドに入った1jehuang/jcodeは、大規模なマルチエージェント開発向けに作られたRust製の高性能コーディングエージェントハーネスです。本日180スターを獲得しています。",
+      "url": "https://github.com/1jehuang/jcode",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "Rust",
+        "コーディングエージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "AG-UI：エージェントをフロントエンドに組み込むプロトコル",
+      "original_title": "ag-ui-protocol/ag-ui",
+      "summary": "ag-ui-protocol/ag-uiは、AIエージェントをフロントエンドアプリケーションに取り込むためのAgent-User Interaction Protocolです。TypeScript製で、本日91スターを獲得しました。",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "AG-UI",
+        "TypeScript",
+        "エージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "Authorization: Bearerをやめて、DPoPを使おう",
+      "original_title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
+      "summary": "Zennで95いいねを集めた記事で、タイトルはBearerトークンの代わりにDPoPを使うことを提案しています。API認証のセキュリティ設計に関心のあるバックエンドエンジニア向けです。",
+      "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+      "source": "zenn",
+      "post_url": null,
+      "author": "yutotuy",
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "DPoP",
+        "認証",
+        "OAuth"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic発表の新言語「Rattle」を覗いてみた",
+      "original_title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+      "summary": "Zennの記事で、Anthropicが発表したとされる新言語Rattleを試し読みした内容です。35いいねを獲得しています。",
+      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+      "source": "zenn",
+      "post_url": null,
+      "author": "ほげさん",
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "Anthropic",
+        "Rattle"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini Agentを実機検証：自律実行・承認フロー・管理コンソール",
+      "original_title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
+      "summary": "Zennの記事で、新登場のGemini Agentを実機で検証しています。タイトルによると自律実行、承認フロー、管理コンソールまでを解説しています。",
+      "url": "https://zenn.dev/softbank/articles/8263621ebd895d",
+      "source": "zenn",
+      "post_url": null,
+      "author": "softbank",
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "Gemini Agent",
+        "AIエージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "Amazon EBS Adaptive VolumesのTRIMと性能負荷を実機で測定",
+      "original_title": "君たちはどうTRIMるか ― Amazon EBS Adaptive VolumesのTRIMと性能負荷を実機で測定してみた",
+      "summary": "Amazon EBS Adaptive VolumesにおけるTRIMと性能負荷を実機で測定したアドベントカレンダー記事です。EBSの運用に関わるエンジニア向けの内容です。",
+      "url": "https://qiita.com/hachi3tsu/items/e865de8fd63838347d18?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 4,
+      "tags": [
+        "AWS",
+        "EBS"
+      ],
+      "related": []
+    }
+  ]
+}
