@@ -1,0 +1,341 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T10:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "Claude Opus 5.6のデータ保持やセキュリティ監査をめぐる議論と、AI駆動のサイバー攻撃への防御が焦点",
+  "items": [
+    {
+      "title": "Claude Opus 5.6はデフォルトでデータ保持が必須に",
+      "original_title": "Claude Opus 5.6 requires data retention by default",
+      "summary": "Claudeのchangelogに、Claude Opus 5.6ではデータ保持がデフォルトで必要になるとの記載が公開され、Hacker Newsで616ポイント・265コメントと大きな議論になっています。ゼロデータ保持を前提にAPIを利用している開発者は、利用条件の確認が必要です。",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51009951",
+      "author": null,
+      "category": "ai",
+      "score": 9,
+      "tags": [
+        "Claude",
+        "Opus 5.6",
+        "データ保持",
+        "プライバシー"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare: AIを使ったサイバー攻撃への防御で得た教訓",
+      "original_title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "summary": "Cloudflareによると、12月1日以降インシデント対応の依頼が3,000%増加しており、攻撃者は本番以外のサイト、API、盗まれたトークンに対してエージェント型フレームワークを使っています。記事では攻撃の展開の流れと、それを防ぐ方法が解説されています。",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 9,
+      "tags": [
+        "Cloudflare",
+        "セキュリティ",
+        "AIエージェント",
+        "インシデント対応"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claudeが「Defense Access」なしでは自サイトのXSS監査を完了しないという報告",
+      "original_title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "summary": "自分のウェブサイトのXSS監査を依頼したところ、Claudeが「Defense Access」がないと最後まで実行しなかったという投稿で、Hacker Newsで1673ポイント・508コメントを集めました。AIによるセキュリティ作業の制限が、開発者の正当な利用にどう影響するかが議論されています。",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51002442",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "Claude",
+        "XSS",
+        "セキュリティ監査",
+        "AI安全性"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare、Autonomous WAFを発表（クローズドベータ）",
+      "original_title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "summary": "Autonomous WAFは、個別には無害に見えるリクエストでアプリを探るAIエージェントに対し、ゾーンのトラフィックの挙動を数分単位で観察して攻撃キャンペーンや異常を検出し、阻止するルールを提案します。現在はクローズドベータで、Cloudflare WAFのオプション機能になる予定です。",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 8,
+      "tags": [
+        "Cloudflare",
+        "WAF",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "Codeberg上のForgejoリポジトリが侵害された可能性",
+      "original_title": "Forgejo repo on Codeberg potentially compromised",
+      "summary": "Codeberg上のforgejo/forgejoリポジトリが侵害された可能性があるとして、該当コミットのページがHacker Newsで129ポイント・111コメントを集めています。Forgejoを利用・ビルドしている場合は、続報と公式の案内を確認する必要があります。",
+      "url": "https://codeberg.org/forgejo/forgejo/commit/c22889bd39944392f81d00c0c02f348f86350047",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51011081",
+      "author": null,
+      "category": "infra",
+      "score": 8,
+      "tags": [
+        "Forgejo",
+        "Codeberg",
+        "サプライチェーン",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenWrt 25.12.7、重大な脆弱性を修正",
+      "original_title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "summary": "OpenWrt 25.12.7がリリースされ、重大な脆弱性が修正されたとLWNが報じています。OpenWrtをルーターなどで運用している場合は、アップデートの検討が必要です。",
+      "url": "https://lwn.net/Articles/1115634/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51006467",
+      "author": null,
+      "category": "infra",
+      "score": 7,
+      "tags": [
+        "OpenWrt",
+        "脆弱性",
+        "ルーター"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral Discovery: 科学者向けのフロンティアAI",
+      "original_title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary": "Mistralが科学者向けにフロンティアAIを提供する「Mistral Discovery」を公式ブログで発表し、Hacker Newsで1260ポイント・256コメントと注目を集めました。",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51008586",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Mistral",
+        "科学",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "Kimi K3.2 Flash が公開",
+      "original_title": "Kimi K3.2 Flash",
+      "summary": "KimiがK3.2 Flashを公式ブログで公開し、Hacker Newsで888ポイント・173コメントを集めました。軽量・高速系モデルの新しい選択肢として注目されています。",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51000756",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Kimi",
+        "LLM",
+        "モデルリリース"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google、Geminiをフロンティアに戻した経緯をDeepMind担当者が語る",
+      "original_title": "Google got Gemini back to the frontier",
+      "summary": "Google公式ブログに、GeminiのポストトレーニングについてGoogle DeepMindのMelvin Johnson氏へのQ&Aが掲載され、Hacker Newsで208ポイントを集めました。Geminiがフロンティア水準に戻ったという見方がタイトルで示されています。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51012173",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Gemini",
+        "Google DeepMind",
+        "ポストトレーニング"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI、GPT-6.3 Astra搭載の金融向けChatGPTを発表",
+      "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "OpenAIは、GPT-6.3 Astraを搭載した新しいChatGPT for Financial Servicesを発表しました。金融の推論能力の強化、金融検索の改善、企業スクリーニングツール、拡充された金融データが特徴とされています。",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "金融"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare Realtime向けUDPフラッド対策の構築方法",
+      "original_title": "How we built UDP flood protection for Cloudflare Realtime",
+      "summary": "2025年にトラフィックの急増でインシデントが起きたことを受け、CloudflareはRealtime向けに、エッジでのeBPFソケットフィルタを用いた独自のDoS対策を構築しました。その設計が解説されています。",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "Cloudflare",
+        "eBPF",
+        "DoS対策"
+      ],
+      "related": []
+    },
+    {
+      "title": "NVIDIA/NOCA: デスクトップ・ブラウザ・ターミナルを操作するコンピュータ利用エージェント",
+      "original_title": "NVIDIA/NOCA",
+      "summary": "NVIDIA Open Computer Agent（NOCA）は、隔離されたターゲットマシン上でデスクトップ、ブラウザ、ターミナルのワークフローを扱うコンピュータ利用エージェントとCLIです。Pythonで書かれ、GitHub Trendingで本日2,518スターを獲得しています。",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "NVIDIA",
+        "computer-use",
+        "エージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "NVIDIA/garak: LLMの脆弱性スキャナ",
+      "original_title": "NVIDIA/garak",
+      "summary": "garakはLLMの脆弱性をスキャンするPython製のツールで、GitHub Trendingで本日1,025スターを獲得しています。",
+      "url": "https://github.com/NVIDIA/garak",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "NVIDIA",
+        "garak",
+        "LLMセキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAIのセーフティケースに関する取り組みの更新",
+      "original_title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAIは、学習の開始や一時停止を判断するためにセーフティケースを用いています。この更新では、チームがアラインメント、封じ込め、モニタリングをどう評価するかが説明されています。",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "OpenAI",
+        "AI安全性",
+        "セーフティケース"
+      ],
+      "related": []
+    },
+    {
+      "title": "Rust製hyperのセキュリティ確保にかかるコストの増大",
+      "original_title": "The Rising Cost of Securing hyper",
+      "summary": "Lobstersで54ポイントを集めた、Rustのhyperのセキュリティを保つコストが増大していることを扱う記事です。タグはrustとsecurityです。",
+      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/pejtxv/rising_cost_securing_hyper",
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "Rust",
+        "hyper",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "Chatworkのタイムラインを全面刷新: 6.5万行をノールックマージする仕組み",
+      "original_title": "Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み",
+      "summary": "kubellがZennで、Chatworkのタイムラインを全面刷新した事例を紹介しています。6.5万行の変更を「ノールックマージ」するための仕組みがテーマです。",
+      "url": "https://zenn.dev/kubell/articles/af4c83ade8dc0a",
+      "source": "zenn",
+      "post_url": null,
+      "author": "kubell",
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "Chatwork",
+        "リファクタリング",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "住所を持たずに配送できる設計で個人情報を手放す",
+      "original_title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+      "summary": "Zennで286いいねを集めた記事で、住所を保持せずに配送を行う設計により、個人情報を手放す方法を扱っています。",
+      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+      "source": "zenn",
+      "post_url": null,
+      "author": "クロパンダ",
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "個人情報",
+        "設計",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "本当にアプリケーションにDPoP認証方式は必要か",
+      "original_title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
+      "summary": "Zennの記事で、DPoP認証方式が自分のアプリケーションに本当に必要かを問い直しています。認証方式の採用判断に役立つ内容です。",
+      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
+      "source": "zenn",
+      "post_url": null,
+      "author": "yumemi_inc",
+      "category": "backend",
+      "score": 4,
+      "tags": [
+        "DPoP",
+        "認証",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
+      "original_title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
+      "summary": "Zennで106いいねを集めた記事で、脆弱性対応を自律的に行う「Security Factory」の構築が紹介されています。",
+      "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
+      "source": "zenn",
+      "post_url": null,
+      "author": "ubie_dev",
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "脆弱性対応",
+        "自動化",
+        "Zenn"
+      ],
+      "related": []
+    }
+  ]
+}
