@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T10:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "Claude 5.6の出力仕様変更とAIラボの監査をめぐる議論、オープンウェイトLLMの新リリースが相次ぐ",
+  "items": [
+    {
+      "title": "Claude 5.6がJSON出力の保証を廃止、失敗時は課金されるとの指摘",
+      "original_title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "summary": "「Claude 5.6 kills guaranteed JSON outputs and bills you when it fails」と題する投稿がHacker Newsで566ポイント・185コメントを集めました。構造化出力を前提にしたアプリケーションを運用している開発者にとって、出力の保証や課金の扱いが変わる可能性があるため、移行前に内容の確認が必要です。",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51022703",
+      "author": null,
+      "category": "ai",
+      "score": 9,
+      "tags": [
+        "Claude",
+        "JSON出力",
+        "LLM API"
+      ],
+      "related": []
+    },
+    {
+      "title": "Tell HN: Claudeが自分の作業をすべて止めている",
+      "original_title": "Tell HN: Claude is stopping my everything",
+      "summary": "Hacker Newsで1577ポイント・707コメントと本日最大の反響を得た投稿です。Claudeの利用に関する不満や障害を訴える内容で、AIコーディングツールへの依存リスクを考えるうえで注目されています。",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51019938",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "Claude",
+        "Hacker News"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropicのエージェント制御・監視体制に対する独立評価と監査人の懸念",
+      "original_title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "summary": "「Independent Assessment of Anthropic's Agent Control and Monitoring Systems」と「Auditors Got a Peek Inside Anthropic. They Came Away Spooked」の2件が話題になっています。前者は200ポイント・171コメントで、AIエージェントの制御と監視の仕組みを外部から評価する取り組みとして議論されています。",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51019266",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "Anthropic",
+        "AIエージェント",
+        "安全性"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=51027369"
+        }
+      ]
+    },
+    {
+      "title": "Moonshot Kimi 3.2 Flashが公開",
+      "original_title": "Moonshot Kimi 3.2 Flash",
+      "summary": "Moonshotの「Kimi 3.2 Flash」がHacker Newsで473ポイント・160コメントを集めました。高速なモデルの新バージョンとして、他のLLMとの比較を含めた議論が行われています。",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51019176",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Kimi",
+        "Moonshot",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "GLM-5.4のモデル重みが公開",
+      "original_title": "GLM-5.4 Weights Released",
+      "summary": "GLM-5.4のウェイトが公開されたとして、Hacker Newsで329ポイント・64コメントを集めました。ローカル実行やファインチューニングに使えるオープンウェイトモデルの選択肢が増えます。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51023701",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "GLM",
+        "オープンウェイト",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "Inferrax: Rust製・Metal 4.1対応のLLMエンジンで95B MoEを23GiBで実行",
+      "original_title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "summary": "Show HNで紹介されたInferraxは、RustとMetal 4.1で書かれたLLM推論エンジンで、95BパラメータのMoEモデルを23GiBで動かすとしています。Apple Siliconでの大型モデルのローカル推論に関心がある開発者に参考になります。",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51022963",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Rust",
+        "Metal",
+        "LLM推論",
+        "MoE"
+      ],
+      "related": []
+    },
+    {
+      "title": "通常のRustで最適化されたCUDAを上回る",
+      "original_title": "Beating optimized CUDA with ordinary Rust",
+      "summary": "「Beating optimized CUDA with ordinary Rust」がHacker Newsで285ポイント・118コメントを獲得しました。GPU計算をRustで書く際の性能面の可能性を示す内容として注目されています。",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51025260",
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Rust",
+        "CUDA",
+        "GPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "マルチモーダルLLMのスケール配信: TEPD分離アーキテクチャ",
+      "original_title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "summary": "標準的なprefill-decode分離ではマルチモーダルLLMを大規模に配信するには不十分だとして、トークナイザーとビジョンエンコーダーを分離する手法を紹介する記事です。オープンウェイトのマルチモーダルモデルを運用するチーム向けの内容です。",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "LLM推論",
+        "マルチモーダル",
+        "TEPD"
+      ],
+      "related": []
+    },
+    {
+      "title": "AIエージェント用サンドボックス: FirecrackerとgVisorの比較",
+      "original_title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "summary": "AIエージェントの実行環境を隔離するためのFirecrackerとgVisorを比較した記事で、Hacker Newsで102ポイント・55コメントを集めました。エージェント基盤のサンドボックス選定の参考になります。",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51028083",
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "Firecracker",
+        "gVisor",
+        "サンドボックス"
+      ],
+      "related": []
+    },
+    {
+      "title": "8年間存在したLinuxカーネルの脆弱性で攻撃者がroot権限を取得可能に",
+      "original_title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "summary": "Linuxカーネルに8年前から存在する欠陥により、攻撃者がroot権限を得られると報じられています。Linuxサーバーを運用する場合は、パッチの提供状況を確認する必要があります。",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/v6qqea/8_year_old_linux_kernel_flaw_gives",
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "Linux",
+        "セキュリティ",
+        "カーネル"
+      ],
+      "related": []
+    },
+    {
+      "title": "UTM 5がApple Virtualizationでスナップショットと使い捨てVMに対応",
+      "original_title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "summary": "UTM 5がApple Virtualizationでスナップショットと使い捨てVMを利用できるようになりました。Hacker Newsで350ポイントを集め、Mac上で検証環境を手軽に作りたい開発者に有用です。",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51018472",
+      "author": null,
+      "category": "mobile",
+      "score": 6,
+      "tags": [
+        "UTM",
+        "macOS",
+        "仮想化"
+      ],
+      "related": []
+    },
+    {
+      "title": "型チェック・Lint・整形をRust製ツールに替え、検査時間が6分から1分半に",
+      "original_title": "型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）",
+      "summary": "型チェック、Lint、整形をRust製のtsrs・Oxlint・Oxfmtに置き換え、検査時間を6分から1分半に短縮した事例です。フロントエンドのCI高速化を検討しているチームの参考になります。",
+      "url": "https://zenn.dev/zozotech/articles/015c191f0ae8b8",
+      "source": "zenn",
+      "post_url": null,
+      "author": "zozotech",
+      "category": "web",
+      "score": 6,
+      "tags": [
+        "Oxlint",
+        "Oxfmt",
+        "tsrs",
+        "CI"
+      ],
+      "related": []
+    },
+    {
+      "title": "IPv6のみのホストからGitHubを使う方法",
+      "original_title": "Using GitHub from IPv6-only hosts",
+      "summary": "IPv6のみの環境からGitHubへ接続する方法を解説した記事で、Hacker Newsで168ポイントを集めました。IPv6専用のサーバーやCI環境を運用する場合に役立ちます。",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51019417",
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "GitHub",
+        "IPv6"
+      ],
+      "related": []
+    },
+    {
+      "title": "その処理はwasmで書くか、JSで書くか",
+      "original_title": "その処理 wasm で書く？ JS で書く？",
+      "summary": "処理をWebAssemblyで書くべきかJavaScriptで書くべきかを検討するZenn記事です。フロントエンドで重い処理を扱う際の判断材料になります。",
+      "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
+      "source": "zenn",
+      "post_url": null,
+      "author": "progate",
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "WebAssembly",
+        "JavaScript"
+      ],
+      "related": []
+    },
+    {
+      "title": "さようならRails",
+      "original_title": "さようならRails",
+      "summary": "Zennで65いいねを集めた、Railsから離れる経験を語る記事です。フレームワーク選定や移行を考えるバックエンド開発者の参考になります。",
+      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+      "source": "zenn",
+      "post_url": null,
+      "author": "iototaku",
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "Rails",
+        "移行"
+      ],
+      "related": []
+    },
+    {
+      "title": "生成AIの使いすぎをGoogle Cloudで防ぐ: 気づく・止める・絞る",
+      "original_title": "生成 AI の使いすぎ、Google Cloud ではどう防ぐ? 気づく・止める・絞るで整理した",
+      "summary": "業務で生成AIを使う際の費用の膨張を防ぐために、Google Cloudでどう設定すべきかを「気づく・止める・絞る」の観点で整理した記事です。",
+      "url": "https://qiita.com/ta-ito0611/items/16e9df0af3c04e80c1e9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "Google Cloud",
+        "コスト管理",
+        "生成AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Amazon Bedrockでモデルごとの入出力保持の有無を確認する",
+      "original_title": "Amazon Bedrock で、モデルごとに「入出力が AWS 側に保持されるか」を確かめる",
+      "summary": "Amazon Bedrockでモデルを呼ぶ際に、入出力がAWS側に保持されるかをモデルごとに確かめる方法を扱った記事です。業務利用でデータの取り扱いを確認したい場合に参考になります。",
+      "url": "https://qiita.com/k-morita412/items/6d884d56d294f862b146?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "Amazon Bedrock",
+        "AWS",
+        "データ保持"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHubトレンド: vllm-project/vllm",
+      "original_title": "vllm-project/vllm",
+      "summary": "LLM向けの高スループットでメモリ効率のよい推論・サービングエンジンで、本日GitHub Trendingで55スターを獲得しました。",
+      "url": "https://github.com/vllm-project/vllm",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "vLLM",
+        "LLM推論"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHubトレンド: earendil-works/pi（AIエージェントツールキット）",
+      "original_title": "earendil-works/pi",
+      "summary": "統一LLM API、エージェントループ、TUI、コーディングエージェントCLIを備えたTypeScript製のツールキットで、本日526スターを獲得しています。",
+      "url": "https://github.com/earendil-works/pi",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "AIエージェント",
+        "TypeScript"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHubトレンド: reverse-api-engineer",
+      "original_title": "kalil0321/reverse-api-engineer",
+      "summary": "任意のウェブサイトを型付きAPIクライアントに変換するPython製ツールで、Claude Code、Codex、Cursor、OpenCodeと連携します。本日851スターを獲得しました。",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "Claude Code",
+        "Python",
+        "API"
+      ],
+      "related": []
+    }
+  ]
+}
