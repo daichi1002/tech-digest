@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "NvidiaがフロンティアAIモデル企業へ、OpenAI CodexのMIDI作曲禁止やanacronのバックドアなどAIと安全性の話題が中心",
+  "items": [
+    {
+      "title": "Jensen Huang氏「Nvidiaはフロンティア AI モデル企業になる」",
+      "original_title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "Jensen Huang氏が、Nvidiaはこれからフロンティア AI モデルを手がける企業になると述べたことが報じられ、Hacker Newsで1000ポイント超、600件超のコメントを集めました。GPUベンダーがモデル開発の領域に本格参入することで、AI業界の勢力図に影響する可能性があります。",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51036170",
+      "author": null,
+      "category": "ai",
+      "score": 9,
+      "tags": [
+        "Nvidia",
+        "フロンティアモデル",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "上流のanacronに2025年12月からバックドアが存在",
+      "original_title": "Backdoor in upstream anacron since Dec 2025",
+      "summary": "上流のanacronに2025年12月以降バックドアが含まれていたことが報告され、Hacker Newsで注目を集めています。anacronは定期ジョブ実行に使われる基本的なツールであり、Linuxを運用している場合は影響範囲の確認が必要です。",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51041924",
+      "author": null,
+      "category": "infra",
+      "score": 9,
+      "tags": [
+        "セキュリティ",
+        "anacron",
+        "サプライチェーン",
+        "Linux"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI Codex、MIDI・楽譜・コードによるオリジナル楽曲の作曲を拒否するように",
+      "original_title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "summary": "OpenAI Codexが、MIDIや楽譜、コードを通じたオリジナル音楽の作曲を拒否するようになったと報じられています。複数の投稿がHacker Newsで議論を呼んでおり、コーディングエージェントの利用ポリシーが用途を制限する例として注目されています。",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51042083",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "OpenAI",
+        "Codex",
+        "利用ポリシー"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=51036911"
+        },
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=51033607"
+        }
+      ]
+    },
+    {
+      "title": "Neutrino-2: 4.8GBで26Bクラスの推論モデルを実現",
+      "original_title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "summary": "Neutrino-2は、26Bクラスのフロンティア推論モデルを4.8GBで動かせるとするプロジェクトで、Hacker Newsで700ポイント超を獲得しました。ローカル実行を想定した小型化の流れを示す話題です。",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51033885",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "LLM",
+        "ローカル推論",
+        "量子化"
+      ],
+      "related": []
+    },
+    {
+      "title": "Rust 1.101 リリース",
+      "original_title": "Rust 1.101",
+      "summary": "Rustの新バージョン1.101がリリースされました。Hacker Newsでも話題になっており、Rustを利用している開発者は変更点を確認しておくとよいでしょう。",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51037898",
+      "author": null,
+      "category": "backend",
+      "score": 7,
+      "tags": [
+        "Rust",
+        "リリース"
+      ],
+      "related": []
+    },
+    {
+      "title": "エージェント Skills の供給網攻撃：導入前に確認すべき項目",
+      "original_title": "エージェント Skills の供給網攻撃：入れる前に確認する項目",
+      "summary": "Agent Skillsを取り込む際のサプライチェーン攻撃のリスクと、導入前に確認すべき項目を扱う日本語の解説記事です。VS Code × GitHub Copilotのアドベントカレンダー記事として公開されています。",
+      "url": "https://qiita.com/shahin0809/items/42973bdf4a589a425672?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Agent Skills",
+        "セキュリティ",
+        "GitHub Copilot"
+      ],
+      "related": []
+    },
+    {
+      "title": "anthropics/sandbox-runtime: コンテナ不要のOSレベルサンドボックス",
+      "original_title": "anthropics/sandbox-runtime",
+      "summary": "任意のプロセスに対し、コンテナなしでOSレベルのファイルシステム・ネットワーク制限を課せる軽量なサンドボックスツールです。AIエージェントの実行環境を制限したい場面で役立ちます。",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "sandbox",
+        "Anthropic",
+        "TypeScript"
+      ],
+      "related": []
+    },
+    {
+      "title": "pydantic/monty: AIが書いたコード向けの Rust 製 Python サンドボックス",
+      "original_title": "pydantic/monty",
+      "summary": "AIが生成したコードを安全に実行するための、Rustで書かれたPythonサンドボックスです。GitHub Trendingに登場しました。",
+      "url": "https://github.com/pydantic/monty",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Python",
+        "Rust",
+        "sandbox",
+        "pydantic"
+      ],
+      "related": []
+    },
+    {
+      "title": "t3code・Orca: Claude CodeやCodexを複数台から操作するツールが人気",
+      "original_title": "pingdotgg/t3code",
+      "summary": "pingdotgg/t3codeはClaude CodeやCodexなどを任意のPCやスマホから操作できるツールで、1日で1,000以上のスターを獲得しました。stablyai/orcaも、手持ちのサブスクリプションで複数のエージェントボットを動かせるツールとしてトレンド入りしています。",
+      "url": "https://github.com/pingdotgg/t3code",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "エージェント"
+      ],
+      "related": [
+        {
+          "source": "github",
+          "url": "https://github.com/stablyai/orca"
+        }
+      ]
+    },
+    {
+      "title": "GitHub Copilot Evals入門：自作Agent SkillsをVS Codeでテストする",
+      "original_title": "GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする",
+      "summary": "自作のAgent SkillsをVS CodeのGitHub Copilot Evalsでテストする方法を紹介する日本語記事です。",
+      "url": "https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "GitHub Copilot",
+        "VS Code",
+        "Agent Skills"
+      ],
+      "related": []
+    },
+    {
+      "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
+      "original_title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
+      "summary": "Vitestの設定を見直すことでフロントエンドテストを高速化する方法を扱ったZenn記事です。",
+      "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
+      "source": "zenn",
+      "post_url": null,
+      "author": "socialplus",
+      "category": "web",
+      "score": 6,
+      "tags": [
+        "Vitest",
+        "テスト",
+        "フロントエンド"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026年末、AIコーディング環境の現在地",
+      "original_title": "2026年末、AI コーディング環境の現在地",
+      "summary": "2026年末時点でのAIコーディング環境の状況を振り返るZenn記事です。",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "source": "zenn",
+      "post_url": null,
+      "author": "route06",
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "AIコーディング",
+        "振り返り"
+      ],
+      "related": []
+    },
+    {
+      "title": "設計の重要性、むしろ高まっていませんか？",
+      "original_title": "設計の重要性、むしろ高まっていませんか？",
+      "summary": "エージェントによる開発においてこそ、古典的な設計技法が重要であると論じる、CyberAgent AI Labのアドベントカレンダー記事です。",
+      "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "設計",
+        "AIエージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "普段使いのMacにCI用ユーザーを作り、GitHub Actions self-hosted runnerを動かす",
+      "original_title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
+      "summary": "普段使っているMacにCI専用のユーザーを作成し、その裏でGitHub Actionsのself-hosted runnerを動かす方法を紹介するZenn記事です。",
+      "url": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
+      "source": "zenn",
+      "post_url": null,
+      "author": "yusuga",
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "GitHub Actions",
+        "self-hosted runner",
+        "Mac"
+      ],
+      "related": []
+    },
+    {
+      "title": "TPMを使ってSSH鍵をノートPCに紐づける",
+      "original_title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+      "summary": "ノートPCのTrusted Platform Module（TPM）を使ってSSH鍵を端末に固定する方法を扱った記事です。Lobstersに投稿されました。",
+      "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its",
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "SSH",
+        "TPM",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "SamsungがSmartThings APIアクセスを有料化",
+      "original_title": "Samsung moves SmartThings API access behind paywall",
+      "summary": "SamsungがSmartThings APIへのアクセスを有料プランの背後に移したと報じられ、Hacker Newsで議論になっています。API連携を利用している開発者に影響する可能性があります。",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51034783",
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "SmartThings",
+        "API",
+        "Samsung"
+      ],
+      "related": []
+    },
+    {
+      "title": "Futhark 1.0 リリース",
+      "original_title": "Futhark 1.0 released",
+      "summary": "プログラミング言語Futharkの1.0がリリースされました。Lobstersで話題になっています。",
+      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released",
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "Futhark",
+        "リリース"
+      ],
+      "related": []
+    },
+    {
+      "title": "オランダの裁判所、Metaスマートグラスの販売停止を命令",
+      "original_title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "summary": "オランダの裁判所が、Metaのスマートグラスのオランダ国内での販売を停止するよう命じたと報じられています。複数の報道がHacker Newsに投稿され、大きな注目を集めました。",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51036098",
+      "author": null,
+      "category": "mobile",
+      "score": 4,
+      "tags": [
+        "Meta",
+        "スマートグラス",
+        "規制"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=51036197"
+        },
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=51036267"
+        },
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=51036136"
+        }
+      ]
+    }
+  ]
+}
