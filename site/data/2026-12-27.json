@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:35+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "フロンティアAIがノートPCサイズのオープンモデルへ波及、Proxmox脆弱性など基盤のセキュリティ事案も話題に",
+  "items": [
+    {
+      "title": "フロンティアAIの性能が約11か月遅れでノートPCサイズのオープンモデルに到達",
+      "original_title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "summary": "「Frontier AI arrives in laptop-sized open models approximately 11 months later」と題する記事がHacker Newsで702ポイント・296コメントを集めました。最先端モデルの能力が、約11か月遅れでノートPCで動かせる規模のオープンモデルに現れるという見立てで、ローカルLLM活用を考える開発者にとって注目の議論です。",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51062875",
+      "author": null,
+      "category": "ai",
+      "score": 9,
+      "tags": [
+        "LLM",
+        "オープンモデル",
+        "ローカルLLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "Opus 5.6を使う場合は、プロジェクトやスキルを別プロバイダーでも確認すべきとの指摘",
+      "original_title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "summary": "「If using Opus 5.6, check your projects and skills with a different provider」がHacker Newsで500ポイント・240コメントを獲得しました。特定のモデルに依存したプロジェクトやスキルを他プロバイダーでも検証しておくべきだという提起で、ベンダー依存リスクの観点から議論が活発です。",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51062162",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "Opus 5.6",
+        "LLM",
+        "ベンダー依存"
+      ],
+      "related": []
+    },
+    {
+      "title": "Proxmox VEに脆弱性、コンテナのコンソール利用者がホスト上でroot権限のコマンドを実行可能に",
+      "original_title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "summary": "Proxmox VEの欠陥により、コンテナのコンソールを使えるユーザーがホスト上でroot権限のコマンドを実行できると報じられました。Hacker Newsで129ポイントを集めています。Proxmoxで仮想化基盤を運用している場合は、公式の情報を確認して対応を検討する必要があります。",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51063954",
+      "author": null,
+      "category": "infra",
+      "score": 8,
+      "tags": [
+        "Proxmox",
+        "脆弱性",
+        "仮想化"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemプラットフォームでセキュリティインシデントを調査中",
+      "original_title": "We are investigating a security incident affecting the Gem platform",
+      "summary": "「We are investigating a security incident affecting the Gem platform」と題する告知がHacker Newsで105ポイントを集めました。Gemプラットフォームに影響するセキュリティインシデントを調査中とのことです。詳細は元の告知で確認してください。",
+      "url": "https://status.gem.com",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51061402",
+      "author": null,
+      "category": "backend",
+      "score": 7,
+      "tags": [
+        "セキュリティ",
+        "インシデント"
+      ],
+      "related": []
+    },
+    {
+      "title": "FirefoxにHappy Eyeballs v3が実装",
+      "original_title": "Happy Eyeballs v3 in Firefox",
+      "summary": "「Happy Eyeballs v3 in Firefox」がHacker Newsで161ポイントを集めました。Happy Eyeballsは接続時にIPv4/IPv6などの候補を競合させて接続確立を速める仕組みで、ブラウザのネットワーク挙動に関わる更新として注目されています。",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51058181",
+      "author": null,
+      "category": "web",
+      "score": 7,
+      "tags": [
+        "Firefox",
+        "ネットワーク",
+        "Happy Eyeballs"
+      ],
+      "related": []
+    },
+    {
+      "title": "「コーディングエージェントに必要なツールはBashだけ」という主張",
+      "original_title": "Bash is the only tool a coding agent needs",
+      "summary": "「Bash is the only tool a coding agent needs」がHacker Newsで113ポイント・114コメントを集めました。コーディングエージェントのツール設計をBashに絞るという考え方で、エージェント実装のあり方について議論が交わされています。",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51055600",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "コーディングエージェント",
+        "Bash",
+        "ツール設計"
+      ],
+      "related": []
+    },
+    {
+      "title": "Blackboardがセキュリティインシデントによりグローバルで障害",
+      "original_title": "Global Blackboard service outage due to security incident",
+      "summary": "Blackboardのサービスがセキュリティインシデントを原因として世界規模で停止したと報じられ、Hacker Newsで107ポイントを集めました。教育向けSaaSの障害として、依存サービスの可用性やインシデント対応を考える材料になります。",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51062716",
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "障害",
+        "セキュリティ",
+        "SaaS"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nixに代わる、よりシンプルで高速な選択肢",
+      "original_title": "Simpler, Faster, Alternative to Nix",
+      "summary": "「Simpler, Faster, Alternative to Nix」がHacker Newsで305ポイント・154コメントを集めました。再現可能なビルドや環境構築で使われるNixの代替を掲げるプロジェクトで、開発環境やパッケージ管理に関心のある方は確認する価値があります。",
+      "url": "https://namios.dev/#",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51060641",
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "Nix",
+        "パッケージ管理",
+        "開発環境"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026年の脆弱性報告の大幅増をデータで分析",
+      "original_title": "2026年脆弱性報告の大幅増をデータで分析する",
+      "summary": "2026年は脆弱性の件数が桁違いに増え、CVE番号が6桁になったことを受け、Tomcatなど各種OSSのセキュリティ修正リリースをデータで分析した記事です。パッチ適用や脆弱性管理の負荷が増している状況を把握するのに役立ちます。",
+      "url": "https://qiita.com/tamura__246/items/b92c85e282d87f4a1392?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "backend",
+      "score": 6,
+      "tags": [
+        "脆弱性",
+        "CVE",
+        "OSS"
+      ],
+      "related": []
+    },
+    {
+      "title": "anthropics/claude-code-actionがGitHubトレンド入り",
+      "original_title": "anthropics/claude-code-action",
+      "summary": "anthropics/claude-code-action（TypeScript）が本日251スターを獲得し、GitHub Trendingに登場しました。GitHub上のワークフローからClaude Codeを利用するためのリポジトリで、CI/CDにAIエージェントを組み込む動きの一例です。",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Claude Code",
+        "GitHub Actions",
+        "TypeScript"
+      ],
+      "related": []
+    },
+    {
+      "title": "Alibabaのコードレビューツールopen-code-review、決定的パイプラインとLLMエージェントを併用",
+      "original_title": "alibaba/open-code-review",
+      "summary": "alibaba/open-code-reviewは、決定的なパイプラインとLLMエージェントを組み合わせたハイブリッド構成のコードレビューツールで、行単位のコメントを付けられるとされています。Alibabaの規模での運用実績を掲げており、GitHub Trendingに入りました。",
+      "url": "https://github.com/alibaba/open-code-review",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "コードレビュー",
+        "LLMエージェント",
+        "OSS"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLM・AIエージェントの評価と監視を担うオープンソース基盤future-agi",
+      "original_title": "future-agi/future-agi",
+      "summary": "future-agi/future-agiは、LLMやAIエージェントアプリの評価・可観測性・改善を一貫して扱うオープンソースのプラットフォームです。トレーシング、評価、シミュレーション、データセット、ゲートウェイなどを備えるとされ、GitHub Trendingに登場しました。",
+      "url": "https://github.com/future-agi/future-agi",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "LLMOps",
+        "オブザーバビリティ",
+        "評価"
+      ],
+      "related": []
+    },
+    {
+      "title": "生成UIのオープン標準を掲げるthesysdev/openui",
+      "original_title": "thesysdev/openui",
+      "summary": "thesysdev/openui（TypeScript）は「The Open Standard for Generative UI」を掲げるプロジェクトで、本日910スターを獲得しました。LLMがUIを生成する流れの中で、標準化を目指す取り組みとして注目されます。",
+      "url": "https://github.com/thesysdev/openui",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "生成UI",
+        "TypeScript",
+        "OSS"
+      ],
+      "related": []
+    },
+    {
+      "title": "Metaがエージェント対応を掲げるデザインシステムastryxをオープンソース化",
+      "original_title": "meta/astryx",
+      "summary": "meta/astryx（TypeScript）は、完全にカスタマイズ可能でエージェントに対応したオープンソースのデザインシステムとして紹介されています。GitHub Trendingで本日230スターを集めました。",
+      "url": "https://github.com/meta/astryx",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "デザインシステム",
+        "Meta",
+        "TypeScript"
+      ],
+      "related": []
+    },
+    {
+      "title": "MinerU、PDFやOffice文書をLLM向けのMarkdown/JSONに変換",
+      "original_title": "opendatalab/MinerU",
+      "summary": "opendatalab/MinerU（Python）は、複雑なPDFやOffice文書をエージェント的なワークフローで使いやすいLLM向けのMarkdownやJSONへ変換するツールです。RAGやドキュメント処理の前処理に使えます。GitHub Trendingに入りました。",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "RAG",
+        "ドキュメント処理",
+        "Python"
+      ],
+      "related": []
+    },
+    {
+      "title": "デジタル庁デザインシステムをClaudeに渡して、色を名前で扱えるようにした話",
+      "original_title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "summary": "デジタル庁のデザインシステムをClaudeに渡すことで、色を名前で指定して会話できるようになったという実践記事です。Zennで42いいねを集めています。デザインシステムをAIに理解させる方法の参考になります。",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "source": "zenn",
+      "post_url": null,
+      "author": "gixo",
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "デザインシステム",
+        "Claude",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "CI/CDをコツコツ改善して実行時間を半分に",
+      "original_title": "CI/CD をコツコツ改善したら、半分の時間になった",
+      "summary": "CI/CDを地道に改善した結果、実行時間が半分になったという体験記事です。Zennで31いいねを集めています。パイプラインの高速化に取り組む際の参考になります。",
+      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+      "source": "zenn",
+      "post_url": null,
+      "author": "my_vision",
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "CI/CD",
+        "パフォーマンス",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "「全部E2Eにする」という考えに惹かれる理由",
+      "original_title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
+      "summary": "テストをすべてE2Eにするという考え方がなぜ魅力的なのかを論じたZennの記事で、114いいねを集めました。E2Eテスト中心の戦略を検討している方の議論材料になります。",
+      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
+      "source": "zenn",
+      "post_url": null,
+      "author": "ubie_dev",
+      "category": "web",
+      "score": 4,
+      "tags": [
+        "E2Eテスト",
+        "テスト戦略",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "コーディングエージェントとライブラリの進化",
+      "original_title": "コーディングエージェントとライブラリの進化",
+      "summary": "コーディングエージェントの普及とライブラリの進化の関係を考えるZennの記事です。25いいねを集めています。AI時代のライブラリ選定や設計を考える視点を提供します。",
+      "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
+      "source": "zenn",
+      "post_url": null,
+      "author": "sisiodos",
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "コーディングエージェント",
+        "ライブラリ",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "AIエージェントの検索は1回では終わらない：Context EngineeringとMilvusによる検索基盤設計",
+      "original_title": "AIエージェントの検索は1回では終わらない ― Context EngineeringとMilvusによる検索基盤設計",
+      "summary": "ツールや会話履歴が増えるとAIエージェントが期待どおりに動かなくなる問題を題材に、Context EngineeringとMilvusを用いた検索基盤の設計を解説する記事です。障害調査をエージェントに任せる例を使って説明しています。",
+      "url": "https://qiita.com/sphereSky/items/f98311394320b06f8d59?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "Context Engineering",
+        "Milvus",
+        "エージェント"
+      ],
+      "related": []
+    }
+  ]
+}
