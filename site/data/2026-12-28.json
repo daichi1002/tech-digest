@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "SHA-512への新たな衝突攻撃とGemini向け暗号解析対策が話題に。AI時代のエンジニア像を巡る議論も活発",
+  "items": [
+    {
+      "title": "SHA-512に対する新たな衝突攻撃",
+      "original_title": "New Collision Attacks on SHA-512",
+      "summary": "「New Collision Attacks on SHA-512」がHacker Newsで525ポイント・165コメントを集め、大きな注目を浴びています。ハッシュ関数SHA-512への新しい衝突攻撃が報告されており、暗号やセキュリティに関わるエンジニアは内容を確認しておく価値があります。",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51072633",
+      "author": null,
+      "category": "backend",
+      "score": 9,
+      "tags": [
+        "SHA-512",
+        "暗号",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini向けの専用暗号解析(Cryptanalysis)による保護策",
+      "original_title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "summary": "「Dedicated Cryptanalysis Safeguards for Gemini」がHacker Newsで166ポイント・187コメントを集めました。Geminiを対象とした暗号解析に関する保護策の話題で、議論も活発です。",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51074534",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Gemini",
+        "暗号",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "JSON Huang: GPU上でJSONをパースするアルゴリズム",
+      "original_title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "summary": "GPUでJSONを解析するアルゴリズム「JSON Huang」が、Hacker Newsで422ポイント、Lobstersでも話題になっています。Lobstersでは「Maps, monoids, and prefix scans」というサブタイトルで紹介されており、graphicsおよびRustタグが付いています。",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51075712",
+      "author": null,
+      "category": "backend",
+      "score": 7,
+      "tags": [
+        "JSON",
+        "GPU",
+        "Rust"
+      ],
+      "related": [
+        {
+          "source": "lobsters",
+          "url": "https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on"
+        }
+      ]
+    },
+    {
+      "title": "ローカルCLIからClaude Projectsへ：Claude Projectsの紹介記事",
+      "original_title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "summary": "Zennで119 likesを集めた記事「さよならローカルCLI、Claude Projectsへようこそ」です。同時期にClaude Projectのアップデートを受けた入門記事（概要と使い方）も公開されており、Claude Projectsへの関心が高まっています。",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "source": "zenn",
+      "post_url": null,
+      "author": "karamage",
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Claude",
+        "Claude Projects",
+        "Zenn"
+      ],
+      "related": [
+        {
+          "source": "zenn",
+          "url": "https://zenn.dev/gemcook/articles/claude-projects-intro"
+        }
+      ]
+    },
+    {
+      "title": "暗黙知をAIで言語化する",
+      "original_title": "暗黙知をAIで言語化する",
+      "summary": "Zennで115 likesを集めた記事です。タイトルのとおり、現場に埋もれた暗黙知をAIを使って言語化するというテーマを扱っています。",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "source": "zenn",
+      "post_url": null,
+      "author": "mkj",
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "AI",
+        "ナレッジ",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "Rust の LLM ポリシーは機能していない",
+      "original_title": "Rust’s LLM policy doesn’t work",
+      "summary": "Lobstersで32ポイントを集めた「Rust's LLM policy doesn't work」は、Rustプロジェクトの生成AI(LLM)利用ポリシーを批判的に論じる記事です。cultureやpracticesなどのタグが付いています。",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work",
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Rust",
+        "LLM",
+        "ポリシー"
+      ],
+      "related": []
+    },
+    {
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "original_title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "summary": "Claude Codeなどのコーディングエージェントと並走し、週末2日間で数年前なら3ヶ月かかったはずのアプリを作ったという個人開発者の体験談です。UIも整いテストも通る一方、公開して反響を待つ段階で感じた課題が語られています。",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "個人開発",
+        "Claude Code",
+        "コーディングエージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "日本の流行語に「ぎゅられる」、AIに仕事を奪われることを指す言葉",
+      "original_title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "summary": "日本の年間ワードとして、AIに仕事を奪われることを意味する「gyurareru」が選ばれたという話題がHacker Newsで492ポイント・246コメントを集めました。AIと雇用への関心の高さを示しています。",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51072023",
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "AI",
+        "雇用",
+        "流行語"
+      ],
+      "related": []
+    },
+    {
+      "title": "NvidiaのAIチップ、世界のEUV生産能力の6〜9%を使用",
+      "original_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": "NvidiaのAIチップが世界のEUV（極端紫外線）露光の生産能力の6〜9%を占め、2023年の1%から増加したと報じられ、Hacker Newsで335ポイントを集めました。AIインフラの需要拡大を示す話題です。",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51073598",
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "Nvidia",
+        "EUV",
+        "AIインフラ"
+      ],
+      "related": []
+    },
+    {
+      "title": "Asahi Linux の進捗: Linux 7.4",
+      "original_title": "Asahi Linux Progress Linux 7.4",
+      "summary": "Asahi Linuxの進捗報告（Linux 7.4）がHacker Newsで437ポイント・180コメントを集めました。Apple Silicon向けLinuxの開発状況を追う方に参考になります。",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51072336",
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "Asahi Linux",
+        "Linux"
+      ],
+      "related": []
+    },
+    {
+      "title": "装飾画像のaltは空(alt=\"\")ではなかったのか？ デジタル庁デザインシステムの更新が話題に",
+      "original_title": "装飾画像のaltは空（alt=\"\"）なんじゃなかったの？",
+      "summary": "デジタル庁デザインシステムβ版の代替テキストのページが更新され、注目を集めています。Xでは「ほとんど全ての場合に代替テキストを書く内容になっている」との考察から、装飾画像のaltは空にするべきではないかという議論が起きています。",
+      "url": "https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "アクセシビリティ",
+        "alt",
+        "デジタル庁"
+      ],
+      "related": []
+    },
+    {
+      "title": "Intel GPU D270: 進化するAIモデルに向けたソフトウェア対応",
+      "original_title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary": "「Intel GPU D270: Software Ready for Evolving AI Models」がHacker Newsで139ポイントを集めました。IntelのGPUにおけるAIモデル向けソフトウェア対応を扱う話題です。",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51070459",
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "Intel",
+        "GPU",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Dav1d 1.6.0 Concorde リリース",
+      "original_title": "Dav1d 1.6.0 Concorde",
+      "summary": "AV1デコーダーdav1dのバージョン1.6.0（コードネームConcorde）が公開され、Hacker Newsで255ポイントを集めました。",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51071146",
+      "author": null,
+      "category": "web",
+      "score": 4,
+      "tags": [
+        "dav1d",
+        "AV1",
+        "リリース"
+      ],
+      "related": []
+    },
+    {
+      "title": "エッジ向け日本語TTSが続々登場、M5Stack CoreP4Xでベンチマーク",
+      "original_title": "エッジ向け日本語TTSが続々登場！M5Stack CoreP4Xでベンチマークしてみた",
+      "summary": "マイコン内だけで動作する日本語TTSが相次いで公開されているとして、sanoTTS-jp、Chibi-TTSに加えnonkiTTS、Koyori-TTS-Nano、mameなどをM5Stack CoreP4Xでベンチマークした記事です。",
+      "url": "https://qiita.com/nnn112358/items/71e3ecd63e416d475bf3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "TTS",
+        "エッジAI",
+        "M5Stack"
+      ],
+      "related": []
+    },
+    {
+      "title": "AvaloniaとRustでWindows用の高速画像ビューアーを作った",
+      "original_title": "AvaloniaとRustでWindows用爆速画像ビューアーを作った",
+      "summary": "Windows用の画像・動画ビューアー「IMV」をAvaloniaとRustで開発し公開したという記事です。フォルダツリーとサムネイル一覧から選んで見開きで読め、約11MBのJPEG70枚の初回表示速度をエクスプローラーと比較しています。",
+      "url": "https://qiita.com/radian-jp/items/36f32b6bfac9ea88745b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "backend",
+      "score": 4,
+      "tags": [
+        "Rust",
+        "Avalonia",
+        "個人開発"
+      ],
+      "related": []
+    },
+    {
+      "title": "lusor: 実機のiPhone/Androidをクラウドで大規模に展開しエージェントを動かす",
+      "original_title": "lusor-ai/lusor",
+      "summary": "GitHub Trendingに登場したlusor-ai/lusorは、「Bring agents to mobile」を掲げ、実際のiPhoneとAndroid端末をクラウド上で大規模にデプロイできるTypeScript製プロジェクトです。本日46 starsを獲得しました。",
+      "url": "https://github.com/lusor-ai/lusor",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "mobile",
+      "score": 4,
+      "tags": [
+        "モバイル",
+        "エージェント",
+        "GitHub"
+      ],
+      "related": []
+    },
+    {
+      "title": "NVIDIA/warp: GPU加速のシミュレーション・ロボティクス・機械学習向けPythonフレームワーク",
+      "original_title": "NVIDIA/warp",
+      "summary": "GitHub TrendingでNVIDIA/warpが本日208 starsを獲得しました。GPU加速によるシミュレーション、ロボティクス、機械学習のためのPythonフレームワークです。",
+      "url": "https://github.com/NVIDIA/warp",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "NVIDIA",
+        "Python",
+        "GPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "Horizon: AI搭載の自分専用ニュースレーダー",
+      "original_title": "Thysrael/Horizon",
+      "summary": "GitHub Trendingで本日1,578 starsを獲得したPython製のThysrael/Horizonは、英語と中国語で毎日のブリーフィングを生成する、AI搭載のニュースレーダーです。",
+      "url": "https://github.com/Thysrael/Horizon",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "AI",
+        "ニュース",
+        "GitHub"
+      ],
+      "related": []
+    }
+  ]
+}
