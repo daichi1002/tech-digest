@@ -1,409 +1,414 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "candidates": [
   {
    "id": 0,
    "source": "hn",
-   "title": "Pulling Up the Ladder, Locking Down the Future",
-   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-   "post_url": "https://news.ycombinator.com/item?id=51074546",
-   "snippet": "870 points, 400 comments"
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "post_url": "https://news.ycombinator.com/item?id=51086611",
+   "snippet": "1870 points, 545 comments"
   },
   {
    "id": 1,
    "source": "hn",
-   "title": "New Collision Attacks on SHA-512",
-   "url": "https://eprint.iacr.org/2026/3595",
-   "post_url": "https://news.ycombinator.com/item?id=51072633",
-   "snippet": "525 points, 165 comments"
+   "title": "Time to DeClaude",
+   "url": "https://de-claude.net/",
+   "post_url": "https://news.ycombinator.com/item?id=51093837",
+   "snippet": "1316 points, 291 comments"
   },
   {
    "id": 2,
    "source": "hn",
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "url": "https://www.nippon.com/en/articles/-/58275",
-   "post_url": "https://news.ycombinator.com/item?id=51072023",
-   "snippet": "492 points, 246 comments"
+   "title": "US launches airstrikes on Cuba",
+   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "post_url": "https://news.ycombinator.com/item?id=51083354",
+   "snippet": "921 points, 2041 comments"
   },
   {
    "id": 3,
    "source": "hn",
-   "title": "Asahi Linux Progress Linux 7.4",
-   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "post_url": "https://news.ycombinator.com/item?id=51072336",
-   "snippet": "437 points, 180 comments"
+   "title": "U.S. has launched military strike on Cuba",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "post_url": "https://news.ycombinator.com/item?id=51084326",
+   "snippet": "890 points, 36 comments"
   },
   {
    "id": 4,
    "source": "hn",
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "url": "http://chunkofcoal.com/posts/gpu-json/",
-   "post_url": "https://news.ycombinator.com/item?id=51075712",
-   "snippet": "422 points, 83 comments"
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "post_url": "https://news.ycombinator.com/item?id=51093851",
+   "snippet": "738 points, 261 comments"
   },
   {
    "id": 5,
    "source": "hn",
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "post_url": "https://news.ycombinator.com/item?id=51073598",
-   "snippet": "335 points, 265 comments"
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
+   "post_url": "https://news.ycombinator.com/item?id=51090336",
+   "snippet": "652 points, 107 comments"
   },
   {
    "id": 6,
    "source": "hn",
-   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-   "url": "https://tinyapps.org/",
-   "post_url": "https://news.ycombinator.com/item?id=51073734",
-   "snippet": "306 points, 57 comments"
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "post_url": "https://news.ycombinator.com/item?id=51093501",
+   "snippet": "648 points, 319 comments"
   },
   {
    "id": 7,
    "source": "hn",
-   "title": "He was one of the world’s most wanted men, so he bought a west African country",
-   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-   "post_url": "https://news.ycombinator.com/item?id=51072509",
-   "snippet": "286 points, 144 comments"
+   "title": "OpenSSH 10.7",
+   "url": "https://www.openssh.org/releasenotes.html",
+   "post_url": "https://news.ycombinator.com/item?id=51087429",
+   "snippet": "525 points, 144 comments"
   },
   {
    "id": 8,
    "source": "hn",
-   "title": "Dav1d 1.6.0 Concorde",
-   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-   "post_url": "https://news.ycombinator.com/item?id=51071146",
-   "snippet": "255 points, 51 comments"
+   "title": "Major breach of Ansible's official registry",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "post_url": "https://news.ycombinator.com/item?id=51090466",
+   "snippet": "464 points, 104 comments"
   },
   {
    "id": 9,
    "source": "hn",
-   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-   "post_url": "https://news.ycombinator.com/item?id=51070087",
-   "snippet": "219 points, 432 comments"
+   "title": "I Give Up on Games",
+   "url": "https://ivysly.com/blog/i-give-up-on-games",
+   "post_url": "https://news.ycombinator.com/item?id=51085372",
+   "snippet": "455 points, 433 comments"
   },
   {
    "id": 10,
    "source": "hn",
-   "title": "New stool test detects 90% of colorectal cancer cases",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-   "post_url": "https://news.ycombinator.com/item?id=51076855",
-   "snippet": "219 points, 86 comments"
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "post_url": "https://news.ycombinator.com/item?id=51093899",
+   "snippet": "427 points, 86 comments"
   },
   {
    "id": 11,
    "source": "hn",
-   "title": "Model_Citizens: 40th Chaos Communication Congress",
-   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-   "post_url": "https://news.ycombinator.com/item?id=51074580",
-   "snippet": "207 points, 99 comments"
+   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "post_url": "https://news.ycombinator.com/item?id=51085572",
+   "snippet": "399 points, 123 comments"
   },
   {
    "id": 12,
    "source": "hn",
-   "title": "Dither is a programming language for creative coding",
-   "url": "https://dither-lang.netlify.app/",
-   "post_url": "https://news.ycombinator.com/item?id=51070142",
-   "snippet": "186 points, 47 comments"
+   "title": "SomebodyGPT – Humans Replace AI",
+   "url": "https://somebodygpt.com/",
+   "post_url": "https://news.ycombinator.com/item?id=51086663",
+   "snippet": "384 points, 176 comments"
   },
   {
    "id": 13,
    "source": "hn",
-   "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-   "post_url": "https://news.ycombinator.com/item?id=51074534",
-   "snippet": "166 points, 187 comments"
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "post_url": "https://news.ycombinator.com/item?id=51093131",
+   "snippet": "320 points, 180 comments"
   },
   {
    "id": 14,
    "source": "hn",
-   "title": "OSAI Defense",
-   "url": "https://osaidefense.org/",
-   "post_url": "https://news.ycombinator.com/item?id=51070257",
-   "snippet": "160 points, 50 comments"
+   "title": "What will enter the public domain in 2027?",
+   "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+   "post_url": "https://news.ycombinator.com/item?id=51092981",
+   "snippet": "320 points, 99 comments"
   },
   {
    "id": 15,
    "source": "hn",
-   "title": "AI debt insurance cost surges to record level",
-   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-   "post_url": "https://news.ycombinator.com/item?id=51077249",
-   "snippet": "147 points, 81 comments"
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "post_url": "https://news.ycombinator.com/item?id=51086990",
+   "snippet": "288 points, 67 comments"
   },
   {
    "id": 16,
    "source": "hn",
-   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-   "post_url": "https://news.ycombinator.com/item?id=51070459",
-   "snippet": "139 points, 68 comments"
+   "title": "Geoffrey Hinton wants open weights banned",
+   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+   "post_url": "https://news.ycombinator.com/item?id=51090253",
+   "snippet": "280 points, 360 comments"
   },
   {
    "id": 17,
    "source": "hn",
-   "title": "Windows 3.1 source code leaked",
-   "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-   "post_url": "https://news.ycombinator.com/item?id=51075782",
-   "snippet": "137 points, 28 comments"
+   "title": "Magic the Gathering and D&D staff have unionized",
+   "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+   "post_url": "https://news.ycombinator.com/item?id=51089303",
+   "snippet": "274 points, 113 comments"
   },
   {
    "id": 18,
    "source": "hn",
-   "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
-   "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
-   "post_url": "https://news.ycombinator.com/item?id=51068653",
-   "snippet": "124 points, 96 comments"
+   "title": "University of Arizona Systems Down After Cybersecurity Incident",
+   "url": "https://it.arizona.edu/incident",
+   "post_url": "https://news.ycombinator.com/item?id=51081476",
+   "snippet": "231 points, 26 comments"
   },
   {
    "id": 19,
    "source": "hn",
-   "title": "\"Goodbye, World \" A funeral for coding",
-   "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
-   "post_url": "https://news.ycombinator.com/item?id=51073170",
-   "snippet": "114 points, 129 comments"
+   "title": "QBasically",
+   "url": "https://www.qbasically.com/",
+   "post_url": "https://news.ycombinator.com/item?id=51089265",
+   "snippet": "222 points, 90 comments"
   },
   {
    "id": 20,
    "source": "hn",
-   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-   "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-   "post_url": "https://news.ycombinator.com/item?id=51070392",
-   "snippet": "110 points, 10 comments"
+   "title": "NetHack 5.0.1",
+   "url": "https://www.nethack.org/common/index.html",
+   "post_url": "https://news.ycombinator.com/item?id=51084462",
+   "snippet": "221 points, 66 comments"
   },
   {
    "id": 21,
    "source": "hn",
-   "title": "Full Birch and Swinnerton-Dyer Conjecture",
-   "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
-   "post_url": "https://news.ycombinator.com/item?id=51072320",
-   "snippet": "103 points, 27 comments"
+   "title": "FastAPI now supports MCP (powered by FastMCP)",
+   "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+   "post_url": "https://news.ycombinator.com/item?id=51086720",
+   "snippet": "200 points, 45 comments"
   },
   {
    "id": 22,
    "source": "hn",
-   "title": "The anime girl blocking bots from websites",
-   "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
-   "post_url": "https://news.ycombinator.com/item?id=51077295",
-   "snippet": "102 points, 112 comments"
+   "title": "Joining Thinking Machines",
+   "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+   "post_url": "https://news.ycombinator.com/item?id=51084032",
+   "snippet": "192 points, 76 comments"
   },
   {
    "id": 23,
-   "source": "lobsters",
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
-   "url": "https://chunkofcoal.com/posts/gpu-json/",
-   "post_url": "https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on",
-   "snippet": "16 points, tags: graphics, rust"
+   "source": "hn",
+   "title": "Playing chess with Astra and Fable",
+   "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+   "post_url": "https://news.ycombinator.com/item?id=51083908",
+   "snippet": "182 points, 91 comments"
   },
   {
    "id": 24,
-   "source": "lobsters",
-   "title": "conflagrate.software",
-   "url": "https://conflagrate.software",
-   "post_url": "https://lobste.rs/s/v3eafa/conflagrate_software",
-   "snippet": "24 points, tags: culture"
+   "source": "hn",
+   "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+   "post_url": "https://news.ycombinator.com/item?id=51085553",
+   "snippet": "176 points, 23 comments"
   },
   {
    "id": 25,
-   "source": "lobsters",
-   "title": "ARMing Java: digging into an obscure hardware JVM",
-   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-   "post_url": "https://lobste.rs/s/vbndef/arming_java_digging_into_obscure",
-   "snippet": "12 points, tags: hardware, java"
+   "source": "hn",
+   "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+   "url": "https://www.petervijeh.com/projects/cuba-strike",
+   "post_url": "https://news.ycombinator.com/item?id=51095595",
+   "snippet": "159 points, 75 comments"
   },
   {
    "id": 26,
-   "source": "lobsters",
-   "title": "40C3: Model Citizens Streaming",
-   "url": "https://streaming.media.ccc.de/40c3",
-   "post_url": "https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming",
-   "snippet": "20 points, tags: event, video"
+   "source": "hn",
+   "title": "FM Radio Cartridge for Game Boy",
+   "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+   "post_url": "https://news.ycombinator.com/item?id=51081936",
+   "snippet": "159 points, 24 comments"
   },
   {
    "id": 27,
-   "source": "lobsters",
-   "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-   "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
-   "post_url": "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4",
-   "snippet": "8 points, tags: historical, law"
+   "source": "hn",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "post_url": "https://news.ycombinator.com/item?id=51091536",
+   "snippet": "151 points, 24 comments"
   },
   {
    "id": 28,
-   "source": "lobsters",
-   "title": "Spooky False Sharing at a Distance",
-   "url": "https://orlp.net/blog/spooky-false-sharing/",
-   "post_url": "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance",
-   "snippet": "6 points, tags: mac, performance"
+   "source": "hn",
+   "title": "Mosquito biting preferences at a large music festival",
+   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+   "post_url": "https://news.ycombinator.com/item?id=51092939",
+   "snippet": "128 points, 73 comments"
   },
   {
    "id": 29,
-   "source": "lobsters",
-   "title": "News/Merry Christmas 2026! NEVER SEEN",
-   "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
-   "post_url": "https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen",
-   "snippet": "27 points, tags: games, retrocomputing"
+   "source": "hn",
+   "title": "The recovery of the Morris Worm's original source code, after 38 years",
+   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+   "post_url": "https://news.ycombinator.com/item?id=51095312",
+   "snippet": "123 points, 24 comments"
   },
   {
    "id": 30,
-   "source": "lobsters",
-   "title": "Adventures in hipsterland: trying out JJ",
-   "url": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
-   "post_url": "https://lobste.rs/s/jtabwc/adventures_hipsterland_trying_out_jj",
-   "snippet": "4 points, tags: vcs"
+   "source": "hn",
+   "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+   "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+   "post_url": "https://news.ycombinator.com/item?id=51093891",
+   "snippet": "116 points, 32 comments"
   },
   {
    "id": 31,
    "source": "lobsters",
-   "title": "Rust’s LLM policy doesn’t work",
-   "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
-   "post_url": "https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work",
-   "snippet": "32 points, tags: culture, practices, rant, rust"
+   "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+   "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
+   "post_url": "https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone",
+   "snippet": "34 points, tags: hardware, osdev"
   },
   {
    "id": 32,
    "source": "lobsters",
-   "title": "Vistara: Making CXL Real",
-   "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
-   "post_url": "https://lobste.rs/s/5zcxj3/vistara_making_cxl_real",
-   "snippet": "1 points, tags: hardware, pdf"
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+   "post_url": "https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained",
+   "snippet": "23 points, tags: linux"
   },
   {
    "id": 33,
    "source": "lobsters",
-   "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
-   "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
-   "post_url": "https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault",
-   "snippet": "1 points, tags: ai, show"
+   "title": "youre telling me a QR coded this?",
+   "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+   "post_url": "https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this",
+   "snippet": "37 points, tags: art, event, video"
   },
   {
    "id": 34,
    "source": "lobsters",
-   "title": "[sic] is by humans, for humans and about humans - statement of purpose",
-   "url": "https://sic.pm/about/purpose/",
-   "post_url": "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans",
-   "snippet": "23 points, tags: culture"
+   "title": "Game of Trees moves into OpenBSD base, port removed",
+   "url": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
+   "post_url": "https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port",
+   "snippet": "43 points, tags: openbsd, vcs"
   },
   {
    "id": 35,
    "source": "lobsters",
-   "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
-   "url": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
-   "post_url": "https://lobste.rs/s/sis64k/self_study_cmu_intro_database_systems",
-   "snippet": "2 points, tags: databases"
+   "title": "30 years on Linux, and where I'm going from there",
+   "url": "https://chronicles.mad-scientist.club/tales/xxx/",
+   "post_url": "https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there",
+   "snippet": "54 points, tags: linux, netbsd"
   },
   {
    "id": 36,
-   "source": "github",
-   "title": "Thysrael/Horizon",
-   "url": "https://github.com/Thysrael/Horizon",
-   "snippet": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 / Python / 1,578 stars today"
+   "source": "lobsters",
+   "title": "40c3 lobste.rs meetup",
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/",
+   "post_url": "https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup",
+   "snippet": "30 points, tags: event"
   },
   {
    "id": 37,
-   "source": "github",
-   "title": "0x0funky/agent-sprite-forge",
-   "url": "https://github.com/0x0funky/agent-sprite-forge",
-   "snippet": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. / Python / 770 stars today"
+   "source": "lobsters",
+   "title": "What are you doing this week?",
+   "url": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
+   "post_url": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
+   "snippet": "18 points, tags: ask, programming"
   },
   {
    "id": 38,
-   "source": "github",
-   "title": "Panniantong/Agent-Reach",
-   "url": "https://github.com/Panniantong/Agent-Reach",
-   "snippet": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. / Python / 1,925 stars today"
+   "source": "lobsters",
+   "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]",
+   "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+   "post_url": "https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software",
+   "snippet": "14 points, tags: security, video"
   },
   {
    "id": 39,
-   "source": "github",
-   "title": "sergebulaev/linkedin-skills",
-   "url": "https://github.com/sergebulaev/linkedin-skills",
-   "snippet": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. / Python / 679 stars today"
+   "source": "lobsters",
+   "title": "Ho-ho-ho, it's a new pkgsrc (2026Q4) branch",
+   "url": "https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html",
+   "post_url": "https://lobste.rs/s/6zk2a1/ho_ho_ho_it_s_new_pkgsrc_2026q4_branch",
+   "snippet": "12 points, tags: release, unix"
   },
   {
    "id": 40,
-   "source": "github",
-   "title": "google/or-tools",
-   "url": "https://github.com/google/or-tools",
-   "snippet": "Google's Operations Research tools: / C++ / 645 stars today"
+   "source": "lobsters",
+   "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+   "url": "https://arxiv.org/abs/2612.17672",
+   "post_url": "https://lobste.rs/s/046wo4/reflex_verifying_real_world_distributed",
+   "snippet": "3 points, tags: distributed, formalmethods, rust"
   },
   {
    "id": 41,
-   "source": "github",
-   "title": "google-gemini/demolab",
-   "url": "https://github.com/google-gemini/demolab",
-   "snippet": "Skills, prompts, and scripts used to build and reproduce Gemini model demos / JavaScript / 505 stars today"
+   "source": "lobsters",
+   "title": "From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo",
+   "url": "https://liljedue.dk/blog/maximum-subarray-sum-2/",
+   "post_url": "https://lobste.rs/s/ispedv/from_sequential_parallel_maximum",
+   "snippet": "3 points, tags: programming"
   },
   {
    "id": 42,
-   "source": "github",
-   "title": "openai/whisper",
-   "url": "https://github.com/openai/whisper",
-   "snippet": "Robust Speech Recognition via Large-Scale Weak Supervision / Python / 249 stars today"
+   "source": "lobsters",
+   "title": "Using Merkle trees as a final line of defense (and a challenge!)",
+   "url": "https://blog.magnolia-ca.eu/signer/",
+   "post_url": "https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense",
+   "snippet": "1 points, tags: merkle-trees, security"
   },
   {
    "id": 43,
-   "source": "github",
-   "title": "yushui2022/Moltskin-Browser",
-   "url": "https://github.com/yushui2022/Moltskin-Browser",
-   "snippet": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). / Python / 227 stars today"
+   "source": "lobsters",
+   "title": "Effective ML Revisited (2011)",
+   "url": "https://blog.janestreet.com/effective-ml-revisited/",
+   "post_url": "https://lobste.rs/s/rpiohy/effective_ml_revisited_2011",
+   "snippet": "1 points, tags: ml"
   },
   {
    "id": 44,
-   "source": "github",
-   "title": "HeyPuter/everything",
-   "url": "https://github.com/HeyPuter/everything",
-   "snippet": "We're rebuilding and open-sourcing the world’s software from scratch. / JavaScript / 1,465 stars today"
+   "source": "lobsters",
+   "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+   "url": "https://cargo-portable.netlify.app/",
+   "post_url": "https://lobste.rs/s/pcfvnq/cargo_portable_cross_compile_portable",
+   "snippet": "11 points, tags: rust"
   },
   {
    "id": 45,
    "source": "github",
-   "title": "agegr/pi-web",
-   "url": "https://github.com/agegr/pi-web",
-   "snippet": "Web UI for the pi coding agent / TypeScript / 196 stars today"
+   "title": "0x0funky/agent-sprite-forge",
+   "url": "https://github.com/0x0funky/agent-sprite-forge",
+   "snippet": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. / Python / 1,492 stars today"
   },
   {
    "id": 46,
    "source": "github",
-   "title": "lusor-ai/lusor",
-   "url": "https://github.com/lusor-ai/lusor",
-   "snippet": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. / TypeScript / 46 stars today"
+   "title": "thisnick/agent-wechat",
+   "url": "https://github.com/thisnick/agent-wechat",
+   "snippet": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 / Rust / 841 stars today"
   },
   {
    "id": 47,
    "source": "github",
-   "title": "NVIDIA/warp",
-   "url": "https://github.com/NVIDIA/warp",
-   "snippet": "A Python framework for GPU-accelerated simulation, robotics, and machine learning. / Python / 208 stars today"
+   "title": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "snippet": "Autonomous Hacking Agent for Red Team / Python / 1,546 stars today"
   },
   {
    "id": 48,
-   "source": "zenn",
-   "title": "さよならローカルCLI、Claude Projectsへようこそ",
-   "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-   "author": "karamage",
-   "snippet": "119 likes, tech, published 2026-12-26"
+   "source": "github",
+   "title": "google/or-tools",
+   "url": "https://github.com/google/or-tools",
+   "snippet": "Google's Operations Research tools: / C++ / 605 stars today"
   },
   {
    "id": 49,
-   "source": "zenn",
-   "title": "ping はもう setuid されていないし、raw socket も使ってない",
-   "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-   "author": "かりやみつる",
-   "snippet": "55 likes, tech, published 2026-12-27"
+   "source": "github",
+   "title": "yushui2022/Moltskin-Browser",
+   "url": "https://github.com/yushui2022/Moltskin-Browser",
+   "snippet": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). / Python / 532 stars today"
   },
   {
    "id": 50,
-   "source": "zenn",
-   "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
-   "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-   "author": "knowledgework",
-   "snippet": "75 likes, idea, published 2026-12-25"
+   "source": "github",
+   "title": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "snippet": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. / Python / 2,232 stars today"
   },
   {
    "id": 51,
-   "source": "zenn",
-   "title": "暗黙知をAIで言語化する",
-   "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-   "author": "mkj",
-   "snippet": "115 likes, tech, published 2026-12-24"
+   "source": "github",
+   "title": "sergebulaev/linkedin-skills",
+   "url": "https://github.com/sergebulaev/linkedin-skills",
+   "snippet": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. / Python / 910 stars today"
   },
   {
    "id": 52,
@@ -411,119 +416,167 @@
    "title": "デザイナーとエンジニアは筋トレをしなさい",
    "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
    "author": "appleworld",
-   "snippet": "55 likes, idea, published 2026-12-25"
+   "snippet": "105 likes, idea, published 2026-12-25"
   },
   {
    "id": 53,
    "source": "zenn",
-   "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
-   "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-   "author": "ito",
-   "snippet": "49 likes, idea, published 2026-12-26"
+   "title": "ping はもう setuid されていないし、raw socket も使ってない",
+   "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+   "author": "かりやみつる",
+   "snippet": "73 likes, tech, published 2026-12-27"
   },
   {
    "id": 54,
    "source": "zenn",
-   "title": "マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域",
-   "url": "https://zenn.dev/google_cloud_jp/articles/82a7572741c218",
-   "author": "google_cloud_jp",
-   "snippet": "21 likes, tech, published 2026-12-25"
+   "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+   "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
+   "author": "knowledgework",
+   "snippet": "83 likes, idea, published 2026-12-25"
   },
   {
    "id": 55,
    "source": "zenn",
-   "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
-   "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-   "author": "gemcook",
-   "snippet": "53 likes, tech, published 2026-12-25"
+   "title": "パスキーだから安全だとは思うなよ",
+   "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+   "author": "ncdc",
+   "snippet": "34 likes, tech, published 2026-12-27"
   },
   {
    "id": 56,
    "source": "zenn",
-   "title": "AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか",
-   "url": "https://zenn.dev/deepgroove_blog/articles/89eb867105ef99",
-   "author": "deepgroove_blog",
-   "snippet": "44 likes, idea, published 2026-12-25"
+   "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
+   "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+   "author": "ito",
+   "snippet": "55 likes, idea, published 2026-12-26"
   },
   {
    "id": 57,
    "source": "zenn",
-   "title": "AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話 -",
-   "url": "https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3",
-   "author": "hacobell_dev",
-   "snippet": "29 likes, idea, published 2026-12-25"
+   "title": "検索レコメンドの事業貢献をどうやって実感してもらうか",
+   "url": "https://zenn.dev/dmmdata/articles/854ae68ba526d9",
+   "author": "dmmdata",
+   "snippet": "20 likes, idea, published 2026-12-28"
   },
   {
    "id": 58,
    "source": "rss",
-   "feed": "Qiita - 人気の記事",
-   "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
-   "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "週末の2日間、Claude Code やコーディングエージェントと並走して、数年前なら3ヶ月はかかったはずのアプリを作り上げた。UIは整っているし、テストも通る。巷で揶揄されるような使い捨ての生成物（AIスロップ）ではない。 公開ボタンを押す。Xに #個人開発 を付けてデモ..."
+   "feed": "The GitHub Blog",
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "snippet": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog ."
   },
   {
    "id": 59,
    "source": "rss",
    "feed": "Qiita - 人気の記事",
-   "title": "「人が書きました」っていいよね",
-   "url": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "はじめに 昨日、『Ruby 4.1で発生する「プロを目指す人のためのRuby入門 改訂2版」との差異について』という記事を書きました。 「さくっと書いてさくっと公開しよう。目標は1時間ぐらいかな」と思って書き始めたのですが、結局3〜4時間かけてしまいました。 まあ、..."
+   "title": "データ指向アプリケーションデザインを読んでみた！",
+   "url": "https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "はじめに 大学も冬休みに入り、年末は暇になりそうだなーと思っていたところ、以下の動画を見つけました。「データ指向アプリケーションデザイン」という本自体は前々から知っており、なかなかボリュームがあり内容も難しそうだったので敬遠していたのですが、今回重い腰を上げてついに読んで..."
   },
   {
    "id": 60,
    "source": "rss",
    "feed": "Qiita - 人気の記事",
-   "title": "装飾画像のaltは空（alt=\"\"）なんじゃなかったの？",
-   "url": "https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "デジタル庁デザインシステムβ版の代替テキストのページがアップデートされ、その内容が注目されています。 Twiter（X）では「ほとんど全ての場合に代替テキストを書くような内容になっている」という考察から、「装飾画像のaltは空（alt=\"\"）にするべきではなかったのか」とい..."
+   "title": "Failed to parse source for import analysis because the content contains invalid JS syntax. If you are using JSX, make sure to name the file with the .jsx or .tsx extension.",
+   "url": "https://qiita.com/J-T_ky2g/items/0c1fc214acc0d6a15d8d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "はじめに 表題のエラーが出て画面が見えない 問題 WebStormで Chakra UIのスニペットを開いたりするたびに、自動でトランスパイルして.jsファイルが生成されていた 解決 WebStormで変更時に再コンパイルするをOFFにして、不要なjsファイ..."
   },
   {
    "id": 61,
    "source": "rss",
    "feed": "Qiita - 人気の記事",
-   "title": "「ありがとう」と「対話」でつくる心理的安全性 ― 受け止めると受け入れるは違う、現場リーダーの実践",
-   "url": "https://qiita.com/teppei19980914/items/77de60fa4e731ca9edf7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "この記事は約11分で読めます。 「ありがとう」を言えば心理的安全性が高まる、という話ではありません。感謝すべきことと指摘すべきことを切り分けること、そして「受け止める」と「受け入れる」を混同しないこと。この2点を外すと、感謝も対話も形だけのものになってしまいます。 本記..."
+   "title": "Tailwind CSSのクラス名を動的変更に対応させたいときにやるべきこと",
+   "url": "https://qiita.com/nagi-0106/items/c0cb891ea9d84fa1851e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "はじめに ReactでTailwind CSSを使用時にpropsの値に応じて効かせるクラスの名前を変更したい場面がありましたが、その際の対応に詰まったので備忘録として記事とします。 ※当記事ではロジックに直接関係のない型定義などは省略しています。 詰まった内容 以下の..."
   },
   {
    "id": 62,
    "source": "rss",
    "feed": "Qiita - 人気の記事",
-   "title": "新卒2年目・独学のCISA合格体験記（2026年12月）",
-   "url": "https://qiita.com/Bibirina_hiyoko/items/1cd9ad6e4d0ffc6aa703?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "はじめに 2026年12月上旬にCISA（公認情報システム監査人）の試験を受け、551点で合格しました。 トレーニングや講習は受けず、ISACAの公式問題集とUdemyの模擬試験で勉強しました。 CISAとは CISAは、ISACAが認定する情報システム監査の国際資格で..."
+   "title": "人間中心専門家の私が、プロダクトオーナーになってユーザーを見失った話 ― 立場が変わることで失われる俯瞰性",
+   "url": "https://qiita.com/AyakoKawasaki/items/fbc235816208641fbf85?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "はじめに 私は人間中心設計（HCD）専門家として、長年UI/UXデザインに携わってきました。 これまでのBIPROGYにおけるUI/UXの活動については、以下の記事でも紹介しています。 また、BIPROGYのUXデザイナーが執筆した記事を以下のストックリストにまとめ..."
   },
   {
    "id": 63,
    "source": "rss",
    "feed": "Qiita - 人気の記事",
-   "title": "私の2026年振り返りと2027年の目標 ～JAWS-UGの活動・re:Invent～",
-   "url": "https://qiita.com/amarelo_n24/items/a9b025a281c3a01fc322?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "はじめに Advent Calendarの期限に間に合わず恐縮ですが、「AWSのあれこれ Advent Calendar 2026」25日目の記事を書いていきます。 今年も2026年の終わりが近づいてきました。今日は、私のAWSに関する2026年の振り返りを使用と思います..."
+   "title": "SharePoint の Copilot で複数リストをまたいだダッシュボードが作れるか試してみた",
+   "url": "https://qiita.com/Takashi_Masumori/items/b77b584b6494fa056356?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "はじめに SharePoint の Copilot では、チャットで依頼するだけで、リストの中身をグラフや数字で見せる画面を作れるようになってきました。作り方は大きく2つあります。 ダッシュボード ビュー：リストのビューの1つとして作る HTML ページ：サイトのペ..."
   },
   {
    "id": 64,
    "source": "rss",
    "feed": "Qiita - 人気の記事",
-   "title": "「Error: Argument of type 'unknown' is not assignable to parameter of type 'string | Uint8Array<ArrayBufferLike>'.」の解決方法",
-   "url": "https://qiita.com/keikeigo/items/51aacc434bd92ead7060?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "はじめに TypeScriptでRSSフィードを取得し、fast-xml-parserでパースしようとした際に型エラーが発生しました。 問題 元のコード import { XMLParser } from \"fast-xml-parser\"; const parser..."
+   "title": "レビューしてくれる人がいない現場で、AIが書いたものをどう検収するか",
+   "url": "https://qiita.com/naoyukiyamax/items/e963bed1ed0e4e04b0fc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "この記事は、Qiita Advent Calendar 2026「AIが書いたコードのレビュー、どうしてる？」の参加記事です。 小さな工場でITまわりを見ていると、AIにコードや手順を作らせる機会は増えたのに、レビューしてくれる相手が常時いるわけではありません。Claude..."
   },
   {
    "id": 65,
    "source": "rss",
    "feed": "Qiita - 人気の記事",
-   "title": "AvaloniaとRustでWindows用爆速画像ビューアーを作った",
-   "url": "https://qiita.com/radian-jp/items/36f32b6bfac9ea88745b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "Windows 用の画像・動画ビューアー「IMV」を作って公開しています。フォルダツリーとサムネイル一覧から選び、見開きで読めるビューアーです。 まずは、サムネイル表示の速さをエクスプローラーと比べた動画をご覧ください。 約11MBのJPEG画像70枚を初めて開いたとき、..."
+   "title": "AIに自動テストを書かせたら「全部緑」なのに半分アウトだった話と、手抜きを防ぐプロンプト",
+   "url": "https://qiita.com/koB4y4sh1/items/898ee8df047ed2466d1b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "AIに実装とテストを任せていると、「テストが10件全部通った！よし次へ」と思いたくなる。 しかし先日、開発中の経営シミュレーションゲームでテストは全部緑なのに、4つある経営方針のうち2つで仕様を満たしていないことが分かった。 「テストが緑でも安心できない」なんて当たり前の話..."
   },
   {
    "id": 66,
    "source": "rss",
    "feed": "Qiita - 人気の記事",
-   "title": "エッジ向け日本語TTSが続々登場！M5Stack CoreP4Xでベンチマークしてみた",
-   "url": "https://qiita.com/nnn112358/items/71e3ecd63e416d475bf3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "snippet": "最適な TTS を探す 時は2026年末、マイコンの中だけで動く日本語 TTS が続々と公開されています。sanoTTS-jp と Chibi-TTS は前に記事を書きましたが、その他にも相次いでnonkiTTS、Koyori-TTS-Nano、mame-tts、kome..."
+   "title": "AWS Ops Agent に GitHub を PAT で登録したら git だけ失敗した件",
+   "url": "https://qiita.com/_YukiOgawa/items/2aa1a71b62d465315521?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "はじめに AWS Ops Agent(旧 DevOps Agent)に GitHub のリポジトリをつないだら、登録してある README は読み込めましたが、ブランチ一覧とコミット履歴が失敗しました。 原因は Ops Agent 側の不具合でした。 AWS サポートに問..."
+  },
+  {
+   "id": 67,
+   "source": "rss",
+   "feed": "Qiita - 人気の記事",
+   "title": "Claude Codeの作業を新しいチャットに引き継ぐ方法：作業状況をファイルに書き、/handoffと/resume-workで続ける",
+   "url": "https://qiita.com/gataca27/items/026af270ef8d7a194be0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "Claude Codeの作業を新しいチャットに引き継ぐ方法 はじめに Claude Code で長い作業をしていると、こんな場面がありませんか？ 席を外している間に、キャッシュの期限が切れた 5時間ごとの使用量の上限に達して、作業の途中で止まった 実装の後にテストをし..."
+  },
+  {
+   "id": 68,
+   "source": "rss",
+   "feed": "Qiita - 人気の記事",
+   "title": "Claude CodeのスキルをAI自身に改善させる仕組み：指摘を記録し、再現ケースで確かめ、採用は人が決める",
+   "url": "https://qiita.com/gataca27/items/7cb830ba736ed18b36c5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "Claude CodeのスキルをAI自身に改善させる仕組み はじめに Claude Code のスキル（SKILL.md）を使っていると、こんな場面がありませんか？ 会話の中で注意したのに、次のチャットでまた同じ間違いをする 「直しておいて」と頼むと、SKILL.md..."
+  },
+  {
+   "id": 69,
+   "source": "rss",
+   "feed": "Qiita - 人気の記事",
+   "title": "LLMベンチマーク入門（後編） ～P50・P95・P99から実運用の性能を読み解く～",
+   "url": "https://qiita.com/kooohei/items/2589c767463ec8570fdb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "はじめに 前編「LLMベンチマーク入門（前編） ～TTFT・Latency・Throughputを図解で理解する～」では、LLMの推論性能を評価するための基本的な指標について解説しました。 今回は、ベンチマーク結果を読み解くうえで重要となる、以下の指標について解説します。..."
+  },
+  {
+   "id": 70,
+   "source": "rss",
+   "feed": "Qiita - 人気の記事",
+   "title": "【React Router】useNavigateでボタンを押したときにページ遷移する方法",
+   "url": "https://qiita.com/hiroshi_buildup/items/a480660fa88928ff5651?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "はじめに ログイン画面で、「入力した ID のページに移動する」処理を作りました。 最初は Link で書こうとしてうまくいかなかったので、useNavigate を使った方法をまとめます。 基本の使い方 import { useNavigate } from \"rea..."
+  },
+  {
+   "id": 71,
+   "source": "rss",
+   "feed": "Qiita - 人気の記事",
+   "title": "「This Worker does not exist yet, so secrets cannot be set in advance with `cf workers secrets update」の解決方法",
+   "url": "https://qiita.com/keikeigo/items/71dbd0cf21c521103522?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "はじめに 作ったアプリをCloudflare Workersにデプロイしようとしたところエラーが発生しました。 問題 Error │ The following required secrets have not been set: LINE_CHANNEL_ACCES..."
+  },
+  {
+   "id": 72,
+   "source": "rss",
+   "feed": "Qiita - 人気の記事",
+   "title": "小学生が書く、小学生でも分かる【GC】",
+   "url": "https://qiita.com/tukinyanJP/items/ba5f0ce8ade83b7754b0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "snippet": "小学生が書く、小学生でも分かる【GC】 目次: はじめに：プログラムが動くと 「ゴミ」 が出る！？ どうやってゴミを見つける？ 2つの大作戦！ 作戦①：人気投票方式「参照カウント法」 作戦②：宝探し方式「マーク＆スイープ法」 GCのちょっとした弱点「Stop The ..."
   }
  ]
 }
