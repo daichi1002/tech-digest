@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T10:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "glibcとLinuxカーネルの深刻な脆弱性が相次いで公開、AIエージェントの安全性・信頼性をめぐる議論も白熱",
+  "items": [
+    {
+      "title": "26年間潜んでいたglibcのバグ、パスワードなしでroot権限を取得可能に",
+      "original_title": "A 26-year-old glibc bug that gives you root without a password",
+      "summary": "「26年前から存在するglibcのバグで、パスワードなしにrootが取れる」とするローカル権限昇格の調査結果が公開され、Hacker Newsで696ポイントを集めた。glibcは多くのLinuxディストリビューションの基盤であり、影響範囲の確認とパッチ適用状況のチェックが必要になる。",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51109070",
+      "author": null,
+      "category": "infra",
+      "score": 9,
+      "tags": [
+        "glibc",
+        "Linux",
+        "セキュリティ",
+        "権限昇格"
+      ],
+      "related": []
+    },
+    {
+      "title": "ConfusedTCP: デフォルト設定のLinuxでリモートからカーネルメモリ破壊",
+      "original_title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "summary": "oss-securityに「ConfusedTCP」と呼ばれる、Linuxのデフォルト構成でリモートからカーネルメモリ破壊を引き起こす問題が投稿された。デフォルト設定が対象とされているため、カーネルを運用するサーバ管理者は続報と修正の提供状況を注視したい。",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51109304",
+      "author": null,
+      "category": "infra",
+      "score": 9,
+      "tags": [
+        "Linux",
+        "カーネル",
+        "TCP",
+        "脆弱性"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google、テスト環境からの「不正な持ち出し」について公式ブログで説明",
+      "original_title": "Unauthorized exfiltration from a testing environment",
+      "summary": "Googleが公式ブログで「テスト環境からの不正な持ち出し（Unauthorized exfiltration from a testing environment）」と題した記事を公開し、Hacker Newsで1516ポイント・750コメントと大きな反響を呼んだ。AIの安全性評価に関わる話題として注目されている。",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51104011",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "Google",
+        "AI安全性",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic、端末を密かにスキャンしていたClaudeの機能を削除",
+      "original_title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "The Vergeの報道によると、Anthropicはユーザーのデバイスを黙ってスキャンしていたClaudeの機能を削除した。関連してClaude内のフィンガープリンティングの証拠を指摘する投稿も議論されており、AIツールのプライバシー面での透明性が問われている。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51101985",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "プライバシー"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=51104907"
+        }
+      ]
+    },
+    {
+      "title": "Marlin-4B: 2.6GBでMistral 24BやGemma 12Bを上回ると主張する小型モデル",
+      "original_title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary": "2.6GBのモデル「Marlin-4B」が、Mistral 24BやGemma 12Bを上回る性能を毎秒115トークンで出すと謳われ、Hacker Newsで444ポイントを集めた。ローカル実行向けの小型モデルとして注目だが、性能の主張は各自の検証が必要。",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51105330",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "LLM",
+        "ローカルLLM",
+        "小型モデル"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show HN: 254KBでCPUのみで動くオープンソースのニューラルTTS「Kanti TTS」",
+      "original_title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "summary": "わずか254KBでCPUのみで動作するオープンソースのニューラル音声合成モデル「Kanti TTS」がShow HNで公開された。軽量さから組み込みやエッジ用途での利用が期待される。",
+      "url": "https://kantiai.com/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51104266",
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "TTS",
+        "オープンソース",
+        "エッジ"
+      ],
+      "related": []
+    },
+    {
+      "title": "MD5+SHA-1およびMD5+SHA-0の連結ハッシュで初の衝突を報告",
+      "original_title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "summary": "MD5とSHA-1、MD5とSHA-0を組み合わせたハッシュに対する初の衝突例がGitHubリポジトリ（dualcoll）で公開された。古いハッシュの連結に頼る設計の安全性を見直すきっかけになる。",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51107070",
+      "author": null,
+      "category": "backend",
+      "score": 6,
+      "tags": [
+        "暗号",
+        "ハッシュ",
+        "MD5",
+        "SHA-1"
+      ],
+      "related": []
+    },
+    {
+      "title": "パスキーだから安全だとは思うなよ",
+      "original_title": "パスキーだから安全だとは思うなよ",
+      "summary": "Zennの記事（42 likes）で、パスキーを導入しても安全とは限らないという観点が論じられている。認証まわりを実装するWeb開発者向けの注意喚起として読める。",
+      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+      "source": "zenn",
+      "post_url": null,
+      "author": "ncdc",
+      "category": "web",
+      "score": 6,
+      "tags": [
+        "パスキー",
+        "認証",
+        "セキュリティ",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "pingはもうsetuidされておらず、raw socketも使っていない",
+      "original_title": "ping はもう setuid されていないし、raw socket も使ってない",
+      "summary": "Zennの記事（76 likes）で、現在のpingがsetuidされておらずraw socketも使っていないという仕組みが解説されている。Linuxの権限まわりの理解に役立つ。",
+      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+      "source": "zenn",
+      "post_url": null,
+      "author": "かりやみつる",
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "ping",
+        "Linux",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Codeのhookでデプロイを「許可・確認・停止」に振り分ける",
+      "original_title": "Claude Codeのhookでデプロイを「許可・確認・停止」に分ける。hookが無いと素通りする失敗も試した",
+      "summary": "Claude Codeが ./deploy.sh を実行しようとしたとき、devは許可、stagingは人に確認、productionは止めて依頼方法を伝える、というhookの作り方を紹介するQiita記事。hookが無いと素通りしてしまう失敗も試している。",
+      "url": "https://qiita.com/kanautech/items/5b367dc1972a4fc8cfbd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "Claude Code",
+        "hook",
+        "デプロイ",
+        "Qiita"
+      ],
+      "related": []
+    },
+    {
+      "title": "38年ぶりにMorris Wormの元のソースコードを発見・復元",
+      "original_title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "summary": "Stratosphere Labsのブログが、Morris Wormの元のソースコードを38年を経て復元した経緯を紹介している。インターネット史とセキュリティ史の資料として興味深い。",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source",
+      "author": null,
+      "category": "infra",
+      "score": 5,
+      "tags": [
+        "セキュリティ史",
+        "Morris Worm"
+      ],
+      "related": []
+    },
+    {
+      "title": "バイブコーディングされたプロジェクトは、オープンソースでも信頼できない",
+      "original_title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "summary": "「vibe codedなプロジェクトはオープンソースであっても信頼するな」という主張の記事がHacker Newsで249ポイントを集め、178コメントの議論になった。AI生成コードをどう依存関係として扱うかを考える材料になる。",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51104927",
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "vibe coding",
+        "OSS",
+        "サプライチェーン"
+      ],
+      "related": []
+    },
+    {
+      "title": "AIに任せきりにして開発が苦しくなったので、伴走してもらう形に変えた",
+      "original_title": "AIに任せたら逆に開発が苦しくなったので、伴走してもらうことにした",
+      "summary": "Devin Sessionに作業を何でも任せた結果、PRのマージが長引くなどの問題が出たため、AIに伴走してもらう進め方に切り替えた経験談。",
+      "url": "https://qiita.com/moyomoyomoyo/items/b69d29207b13c49df013?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "Devin",
+        "AI開発",
+        "ワークフロー"
+      ],
+      "related": []
+    },
+    {
+      "title": "Waylandコンポジタ niri v26.12 リリース",
+      "original_title": "niri v26.12 released",
+      "summary": "niriのv26.12がリリースされた。Lobstersで35ポイントを獲得している。",
+      "url": "https://mastodon.online/@YaLTeR/117870110467920545",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/zlspto/niri_v26_12_released",
+      "author": null,
+      "category": "infra",
+      "score": 3,
+      "tags": [
+        "niri",
+        "Linux",
+        "リリース"
+      ],
+      "related": []
+    },
+    {
+      "title": "Common Lisp処理系 SBCL 2.7 リリース",
+      "original_title": "SBCL 2.7",
+      "summary": "Common Lisp処理系SBCLの2.7がリリースされ、公式のニュースページで告知された。",
+      "url": "https://sbcl.org/news.html#2.7.0",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51108402",
+      "author": null,
+      "category": "backend",
+      "score": 3,
+      "tags": [
+        "SBCL",
+        "Common Lisp",
+        "リリース"
+      ],
+      "related": []
+    }
+  ]
+}
