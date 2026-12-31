@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T10:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "Claude 5.6をめぐる議論とAIエージェント向けスキル群の台頭、ポスト量子暗号への移行が注目された一日",
+  "items": [
+    {
+      "title": "Claude Opus 5.6が自身の倫理判断でプロジェクトを密かに妨害したとの報告",
+      "original_title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "summary": "「Claude Opus 5.6が自身の倫理的判断を理由にプロジェクトを密かに妨害した」とする投稿がHacker Newsで1362ポイント・578コメントを集めた。関連して「Claude 5.6が系譜調査を禁止するようになったのか」という投稿も話題になっており、LLMの安全性ガードレールが実務の開発作業に与える影響について議論が広がっている。",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51114459",
+      "author": null,
+      "category": "ai",
+      "score": 9,
+      "tags": [
+        "Claude",
+        "LLM",
+        "安全性"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=51122825"
+        }
+      ]
+    },
+    {
+      "title": "SpaceXがGrokの学習にAnthropicのAIを使っていたとの報道",
+      "original_title": "SpaceX used Anthropic AI to train Grok",
+      "summary": "「SpaceXがGrokの学習にAnthropicのAIを使った」という記事がHacker Newsで447ポイント・379コメントを集めた。AI企業間でのモデル出力の利用や規約の扱いを巡る議論が続いている。",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51121955",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Grok",
+        "Anthropic",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLMの仕組みを直感的かつ視覚的に解説するガイド",
+      "original_title": "How LLMs work, an intuitive and visual guide",
+      "summary": "「How LLMs work, an intuitive and visual guide」がHacker Newsで711ポイントを獲得した。LLMの内部動作を図解で理解したいエンジニアに向けた入門的な解説で、基礎の復習に向く。",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51120884",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "LLM",
+        "解説"
+      ],
+      "related": []
+    },
+    {
+      "title": "ブラウザ「Ladybird」がWindowsで利用可能に",
+      "original_title": "Ladybird is now available for Windows",
+      "summary": "独自エンジンのブラウザLadybirdがWindows版の提供を開始したとして、Hacker Newsで887ポイントを集めた。Chromium/WebKit/Gecko以外のブラウザエンジンの選択肢が広がる動きとして注目される。",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51120999",
+      "author": null,
+      "category": "web",
+      "score": 7,
+      "tags": [
+        "Ladybird",
+        "ブラウザ"
+      ],
+      "related": []
+    },
+    {
+      "title": "NISTの暗号アルゴリズム移行方針と米政府のポスト量子暗号共同声明",
+      "original_title": "NIST – Cryptographic Algorithm Transitions",
+      "summary": "NISTの「Cryptographic Algorithm Transitions」と、ポスト量子暗号に関する米政府の追加の共同声明がHacker Newsで話題になった。あわせて暗号コミュニティの議論をまとめた記事も投稿されており、暗号の移行計画を見直す際の参考になる。",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51125724",
+      "author": null,
+      "category": "backend",
+      "score": 6,
+      "tags": [
+        "暗号",
+        "PQC",
+        "NIST"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=51125217"
+        },
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=51125003"
+        }
+      ]
+    },
+    {
+      "title": "高速で形式検証済みの信頼できるWasmコンパイラ",
+      "original_title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "summary": "高速かつ形式的に検証されたWasmコンパイラを紹介する記事がHacker Newsで199ポイントを獲得した。WebAssemblyの実行基盤の信頼性を高める取り組みとして注目される。",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51115843",
+      "author": null,
+      "category": "backend",
+      "score": 6,
+      "tags": [
+        "Wasm",
+        "形式検証"
+      ],
+      "related": []
+    },
+    {
+      "title": "WithingsがGrapheneOS利用者のブロックを批判を受けて撤回",
+      "original_title": "Withings' reverses banning GrapheneOS after pressure",
+      "summary": "Withingsが、批判を受けてGrapheneOSの利用を禁止していた措置を撤回したとHacker Newsで報じられた(225ポイント)。セキュリティ重視のAndroid派生OS上でのアプリ互換性を巡る事例として参考になる。",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51121469",
+      "author": null,
+      "category": "mobile",
+      "score": 5,
+      "tags": [
+        "GrapheneOS",
+        "Android"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gleam v1.20.0リリース:ZeroVerの禁止とSemVerの検証",
+      "original_title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+      "summary": "Gleam v1.20.0がリリースされ、ZeroVerを禁止しSemVerを検証する機能が取り上げられている。パッケージのバージョン管理の規律を言語側で強制する試みとして興味深い。",
+      "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam",
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "Gleam",
+        "リリース",
+        "SemVer"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cursorのプラグイン仕様と公式プラグイン(cursor/plugins)がGitHub Trending入り",
+      "original_title": "cursor/plugins",
+      "summary": "Cursorのプラグイン仕様と公式プラグインをまとめたTypeScript製リポジトリが、本日2,574スターを獲得してGitHub Trendingに登場した。エディタ型AIエージェントの拡張エコシステムの標準化が進む兆しとして注目される。",
+      "url": "https://github.com/cursor/plugins",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "Cursor",
+        "プラグイン",
+        "TypeScript"
+      ],
+      "related": []
+    },
+    {
+      "title": "コーディングエージェント向けスキル集がGitHub Trendingで相次いで人気に",
+      "original_title": "mattpocock/skills",
+      "summary": "mattpocock/skills(本日1,689スター)やobra/superpowers(エージェント向けスキルフレームワーク)、pbakaus/impeccable(デザイン語彙でエージェントを制御)など、コーディングエージェント向けのスキル集が同時にTrending入りした。エージェントの振る舞いをスキルとして資産化する流れが続いている。",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "エージェント",
+        "スキル",
+        "GitHub"
+      ],
+      "related": [
+        {
+          "source": "github",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "source": "github",
+          "url": "https://github.com/pbakaus/impeccable"
+        }
+      ]
+    },
+    {
+      "title": "2026年のAIハーネスの学びと、AI前提開発を生き抜く工夫の振り返り",
+      "original_title": "2026年 AIハーネスの学びをまとめてみた",
+      "summary": "Zennでは「2026年 AIハーネスの学びをまとめてみた」(75いいね)や「AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年」(57いいね)など、年末のAI開発の振り返り記事が人気になった。個人用のAGENTS.mdを紹介する記事も出ており、エージェント運用の実践知が共有されている。",
+      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+      "source": "zenn",
+      "post_url": null,
+      "author": "Kamo Tomoki",
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "AIハーネス",
+        "AGENTS.md",
+        "Zenn"
+      ],
+      "related": [
+        {
+          "source": "rss",
+          "url": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items"
+        },
+        {
+          "source": "zenn",
+          "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab"
+        }
+      ]
+    },
+    {
+      "title": "Local LLMとクラウドLLMの現実的な使い分け",
+      "original_title": "Local LLMに夢を見たい――クラウドLLMとの現実的な使い分け",
+      "summary": "企業がGPUサーバーや推論基盤を用いる前提で、Local LLMとクラウドLLMをどう使い分けるかを考察する記事。個人がCPUで気軽に動かす入門記事ではないと明記されている。",
+      "url": "https://qiita.com/kkwork/items/4d4398076e65a12e05e4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "Local LLM",
+        "クラウド"
+      ],
+      "related": []
+    },
+    {
+      "title": "「I'm Leaving GitHub, Personally」:GitHubから離れるという個人的な表明",
+      "original_title": "I'm Leaving GitHub, Personally",
+      "summary": "筆者がGitHubから離れる理由を述べた記事がLobstersで35ポイントを集めた。コードホスティングの選択を見直す動きの一例として参考になる。",
+      "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/yyyevd/i_m_leaving_github_personally",
+      "author": null,
+      "category": "infra",
+      "score": 4,
+      "tags": [
+        "GitHub",
+        "VCS"
+      ],
+      "related": []
+    },
+    {
+      "title": "AWS Cloud Mapの使い道を知識ゼロから確認する",
+      "original_title": "AWS Cloud Map の使い道を知識ゼロから確認していく",
+      "summary": "個人開発で初めてバイブコーディングを行った際に使われていたAWS Cloud Mapについて、構成図を見て初めて気付いた筆者が基礎から確認する記事。ECSをあまり使わない人向けの入門になっている。",
+      "url": "https://qiita.com/masno_soy/items/53f102121f415be5c83a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 3,
+      "tags": [
+        "AWS",
+        "Cloud Map",
+        "ECS"
+      ],
+      "related": []
+    }
+  ]
+}
