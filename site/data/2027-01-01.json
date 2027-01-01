@@ -1,0 +1,417 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T10:34+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "Grok 5・River-1-Base・Kimi 3.2 Flashなどモデル公開が続く一方、AIツールのプライバシーと暗号移行が話題に",
+  "items": [
+    {
+      "title": "Grok 5 が公開",
+      "original_title": "Grok 5",
+      "summary": "Hacker Newsで「Grok 5」が672ポイント、477コメントと大きな注目を集めました。新年初日の最大級のAIモデル関連話題で、コメント数も多く議論が活発です。詳細な仕様は候補データに含まれていないため、元記事での確認が必要です。",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51138528",
+      "author": null,
+      "category": "ai",
+      "score": 9,
+      "tags": [
+        "Grok",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "River-1-Base: 2.66T パラメータのオープンウェイトモデル",
+      "original_title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "2.66兆パラメータ規模のオープンウェイトモデル「River-1-Base」がHacker Newsで559ポイントを獲得しました。オープンウェイトとして公開されており、巨大モデルを自前で検証・活用したいエンジニアにとって注目の公開です。",
+      "url": "https://river.ai/river-1-base",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51136885",
+      "author": null,
+      "category": "ai",
+      "score": 9,
+      "tags": [
+        "オープンウェイト",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT Desktopがローカルコードをアップロードする問題、Claude Desktopにはプライバシー集団訴訟",
+      "original_title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "summary": "「ChatGPT Desktopは学習と分析をオフにしてもローカルのコードをアップロードする」との指摘がHacker Newsで1302ポイント、463コメントを集めました。関連してAnthropicのClaude Desktopに対するプライバシー集団訴訟の訴状も話題になっています。デスクトップ型AIツールのデータ取り扱いを確認する必要があります。",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51133672",
+      "author": null,
+      "category": "ai",
+      "score": 8,
+      "tags": [
+        "プライバシー",
+        "ChatGPT",
+        "Claude"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=51129158"
+        }
+      ]
+    },
+    {
+      "title": "Kimi 3.2 Flash (332B) が登場",
+      "original_title": "Kimi 3.2 Flash (332B)",
+      "summary": "332Bパラメータの「Kimi 3.2 Flash」がHacker Newsで139ポイントを集めました。Flashの名称から軽量・高速寄りのモデルと見られますが、詳細は候補データにないため元記事で確認してください。",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51132311",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Kimi",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "暗号移行の動き: EC-256との決別、NISTの移行タイムライン、RSA-4096論",
+      "original_title": "Goodbye EC-256",
+      "summary": "「Goodbye EC-256」がHacker Newsで注目され、Zenn/Qiita系ではNISTが2026年12月30日に暗号アルゴリズムの移行スケジュールを示したとしてP-256の寿命を解説する記事が出ています。Lobstersでは「RSA-4096を使えばよい」という論も議論されました。暗号方式の選定と移行計画を見直す契機になります。",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51132170",
+      "author": null,
+      "category": "backend",
+      "score": 7,
+      "tags": [
+        "暗号",
+        "NIST",
+        "P-256"
+      ],
+      "related": [
+        {
+          "source": "lobsters",
+          "url": "https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring"
+        },
+        {
+          "source": "rss",
+          "url": "https://qiita.com/satokan3/items/ad51db0e73351d2ef92d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items"
+        }
+      ]
+    },
+    {
+      "title": "ローカルLLMの実用化: Macでの「十分な」推論とオンプレLLM",
+      "original_title": "\"Good Enough\" Local Inference on Mac",
+      "summary": "Hacker Newsの「Good Enough Local Inference on Mac」は249ポイントを集めました。Zennでは「2026年、オンプレミスLLMは実務で使えるまでに進化した」、Qiitaでは M5 Max 128GB でローカルLLM 3種にPythonを修正させたところAIが書いたテストにバグがあった、という報告もあります。ローカル推論が実務の選択肢になりつつあります。",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51132881",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "ローカルLLM",
+        "Mac",
+        "オンプレ"
+      ],
+      "related": [
+        {
+          "source": "zenn",
+          "url": "https://zenn.dev/neoai/articles/2832d92c146f4b"
+        },
+        {
+          "source": "rss",
+          "url": "https://qiita.com/jiro227097/items/7b24c5aac87aa47e1c5d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items"
+        }
+      ]
+    },
+    {
+      "title": "フロンティアラボによるユーザー追跡と、Claudeデータの開示請求",
+      "original_title": "Most frontier labs are tracking you, and you cannot stop them",
+      "summary": "「多くのフロンティアラボはユーザーを追跡しており止められない」という記事が435ポイントを集めました。あわせて「Request Your Claude Data」と題した、自身のClaudeデータを請求する話題も284ポイントで議論されています。AIサービス利用時のデータ管理への関心の高まりを示します。",
+      "url": "https://awfulaitools.com/blog",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51135759",
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "プライバシー",
+        "LLM"
+      ],
+      "related": [
+        {
+          "source": "hn",
+          "url": "https://news.ycombinator.com/item?id=51128612"
+        }
+      ]
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "original_title": "Claude Sift Beacon Evidence",
+      "summary": "「Claude Sift Beacon Evidence」がHacker Newsで1342ポイントと最上位の支持を集めました。コメントは2件と少なく、内容の詳細は候補データにはありません。Claudeに関する注目度の高い話題として掲載します。",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51130170",
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Claude"
+      ],
+      "related": []
+    },
+    {
+      "title": "CRYPTREC暗号リスト改定とML-DSA-44の扱い",
+      "original_title": "CRYPTREC暗号リスト改定：「Category 3以上を推奨」でML-DSA-44は使えなくなるのか",
+      "summary": "2026年12月25日にデジタル庁・総務省・経済産業省などから暗号リストの改定が示されたとして、「Category 3以上を推奨」によりML-DSA-44が使えなくなるのかを解説する記事です。ポスト量子暗号の採用を検討する日本のエンジニア向けの内容です。",
+      "url": "https://qiita.com/satokan3/items/236c064dc12b5b55d351?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "backend",
+      "score": 6,
+      "tags": [
+        "CRYPTREC",
+        "ML-DSA",
+        "暗号"
+      ],
+      "related": []
+    },
+    {
+      "title": "packages.ubuntu.com の証明書が2026年12月30日に期限切れ",
+      "original_title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+      "summary": "packages.ubuntu.comのTLS証明書が2026年12月30日に期限切れになったと報告され、Hacker Newsで136ポイントを集めました。パッケージ取得の自動化に影響し得る証明書管理の事例です。",
+      "url": "https://packages.ubuntu.com/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51136376",
+      "author": null,
+      "category": "infra",
+      "score": 6,
+      "tags": [
+        "Ubuntu",
+        "TLS",
+        "証明書"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChromiumがF-Droidに登場",
+      "original_title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "summary": "Google Chromeの元になるオープンソースのブラウザChromiumがF-Droidで配布されるようになった、との話題がHacker Newsで269ポイントを集めました。Androidでオープンソース配布のブラウザの選択肢が広がります。",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51129807",
+      "author": null,
+      "category": "mobile",
+      "score": 6,
+      "tags": [
+        "Chromium",
+        "F-Droid",
+        "Android"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI前提の開発の振り返り: 生き残るための工夫とレビューのボトルネック",
+      "original_title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+      "summary": "Zennの「AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年」は89いいねを集めました。AIが書いたコードをほとんど読まなくなり、ボトルネックが「理解」に移ったとする記事や、過去の自分に伝えたいことをまとめた記事も並び、2026年のAI開発の実感が共有されています。",
+      "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+      "source": "zenn",
+      "post_url": null,
+      "author": "Takashi Yoneyama",
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "AI駆動開発",
+        "振り返り",
+        "コードレビュー"
+      ],
+      "related": [
+        {
+          "source": "zenn",
+          "url": "https://zenn.dev/izm/articles/c3be71d879f65e"
+        },
+        {
+          "source": "rss",
+          "url": "https://qiita.com/nic-gorilla/items/31d1fef482c3a12bce40?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items"
+        }
+      ]
+    },
+    {
+      "title": "GNUパッケージにLLM生成コードを入れるべきでないという議論",
+      "original_title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+      "summary": "Lobstersで「LLMが生成したコードをGNUパッケージに入れないで」という記事が45ポイントを集めました。関連してFOSSY 2026での著作権とLLMに関する講演も共有されています。OSSにおけるAI生成コードの扱いをめぐる議論です。",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/0fidy2/please_do_not_install_code_generated_by",
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "OSS",
+        "ライセンス",
+        "LLM"
+      ],
+      "related": [
+        {
+          "source": "lobsters",
+          "url": "https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually"
+        }
+      ]
+    },
+    {
+      "title": "Ruby 4.1 の変更点",
+      "original_title": "Ruby 4.1 changes",
+      "summary": "Lobstersで「Ruby 4.1 changes」が共有されました。Ruby 4.1での変更点をまとめた記事です。詳細な内容は候補データにないため、元記事で確認してください。",
+      "url": "https://rubyreferences.github.io/rubychanges/4.1.html",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/leains/ruby_4_1_changes",
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "Ruby"
+      ],
+      "related": []
+    },
+    {
+      "title": "Shannon: Webアプリ/API向けAIペンテスター",
+      "original_title": "KeygraphHQ/shannon",
+      "summary": "GitHub Trendingに登場したShannonは、ソースコードを解析して攻撃経路を特定するAIペンテスターで、WebアプリとAPIが対象です。開発中のアプリのセキュリティ検証にAIを使う事例として注目されます。",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "セキュリティ",
+        "GitHub",
+        "AIエージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "Firecrawl: エージェントをWebにつなぐ基盤",
+      "original_title": "firecrawl/firecrawl",
+      "summary": "GitHub Trendingのfirecrawlは、エージェントをWebに接続し賢くするための「ナレッジインフラ」と説明されています。AIエージェントのWebデータ取得基盤として利用できます。",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "Firecrawl",
+        "AIエージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hatchet: バックグラウンドタスクとAIエージェント向けオーケストレーション",
+      "original_title": "hatchet-dev/hatchet",
+      "summary": "GitHub Trendingのhatchet-dev/hatchetは、バックグラウンドタスク、AIエージェント、耐久ワークフローのためのオーケストレーションエンジンです。Goで書かれています。",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "backend",
+      "score": 5,
+      "tags": [
+        "Hatchet",
+        "Go",
+        "ワークフロー"
+      ],
+      "related": []
+    },
+    {
+      "title": "deer-flow: 長時間タスク向けオープンソースSuperAgent",
+      "original_title": "bytedance/deer-flow",
+      "summary": "ByteDanceのdeer-flowは、調査、コーディング、作成を長時間にわたって行うオープンソースのSuperAgentハーネスで、サンドボックスを活用します。GitHub Trendingに掲載されました。",
+      "url": "https://github.com/bytedance/deer-flow",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "ByteDance",
+        "AIエージェント"
+      ],
+      "related": []
+    },
+    {
+      "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
+      "original_title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
+      "summary": "Zennの記事で、ワンタイムパスワードがフィッシングを防げない理由と、パスキーが防げる理由を解説しています。34いいねを集めました。認証方式の選定を考える際の参考になります。",
+      "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
+      "source": "zenn",
+      "post_url": null,
+      "author": "loglass",
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "パスキー",
+        "認証",
+        "セキュリティ"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLMにタブIDを書き写させるのをやめ、分類待ち時間が約45秒から約4秒に",
+      "original_title": "LLMにタブIDを500個書き写させるのをやめたら、分類の待ち時間が約45秒から約4秒になった",
+      "summary": "タブ整理拡張「TabZipsa」の開発者による記事で、LLMによる大量データ分類が遅くなる原因は「考える時間」よりも「答えを書き写す長さ」だったと述べています。タブIDを500個書き写させるのをやめたところ、待ち時間が約45秒から約4秒になったとのことです。",
+      "url": "https://qiita.com/tabzipsa/items/0bcb114b2ca9e1afe7d3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "LLM",
+        "パフォーマンス"
+      ],
+      "related": []
+    },
+    {
+      "title": "Niri 26.12 リリース",
+      "original_title": "Niri 26.12 Released",
+      "summary": "スクロール型Waylandコンポジタ関連のリリースとしてNiri 26.12が公開され、Hacker Newsで175ポイントを集めました。Linuxデスクトップ環境を使うエンジニア向けの更新です。",
+      "url": "https://lwn.net/Articles/1117144/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51133629",
+      "author": null,
+      "category": "infra",
+      "score": 4,
+      "tags": [
+        "Niri",
+        "Linux"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nimony 6.0.0 リリース",
+      "original_title": "Nimony 6.0.0 – The final evolution of Nim",
+      "summary": "Nim言語の次世代実装とされるNimony 6.0.0が公開され、Hacker Newsで149ポイントを集めました。Nimを使う、または関心のある開発者にとって確認価値のあるリリースです。",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51135159",
+      "author": null,
+      "category": "backend",
+      "score": 4,
+      "tags": [
+        "Nim",
+        "Nimony"
+      ],
+      "related": []
+    }
+  ]
+}
