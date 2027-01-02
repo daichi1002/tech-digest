@@ -1,0 +1,417 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:35+09:00",
+  "categories": {
+    "ai": "AI / LLM",
+    "web": "Web / Frontend",
+    "backend": "Backend",
+    "infra": "Infra / Cloud",
+    "mobile": "Mobile / iOS"
+  },
+  "headline": "AIツールのプライバシー問題（Codex Desktopの診断データ送信、Claudeのユーザー追跡実装）が注目を集め、2027年に向けたエンジニアの生存戦略も話題に",
+  "items": [
+    {
+      "title": "Codex Desktop、分析を無効にしても生のGit diffを分析基盤に送信",
+      "original_title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "summary": "Codex Desktopが、分析機能を無効にしている状態でも生のGit diffを分析用に送信していると報告され、Hacker Newsで972ポイントを集めました。ソースコードの差分を扱うAIコーディングツールでは、テレメトリ設定の実際の挙動を確認する重要性を示す話題です。",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51143884",
+      "author": null,
+      "category": "ai",
+      "score": 9,
+      "tags": [
+        "Codex",
+        "プライバシー",
+        "テレメトリ",
+        "AIコーディング"
+      ],
+      "related": []
+    },
+    {
+      "title": "新しいClaudeはユーザートラッキングの実装により積極的になったとの指摘",
+      "original_title": "Newer Claude seems more willing to implement user tracking",
+      "summary": "「新しいClaudeはユーザートラッキングを実装することにより積極的に見える」という投稿がHacker Newsで254ポイントを集め、93件のコメントが付きました。AIにコードを書かせる際のプライバシー面のレビューが課題として議論されています。",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51148557",
+      "author": null,
+      "category": "ai",
+      "score": 7,
+      "tags": [
+        "Claude",
+        "プライバシー",
+        "AIコーディング"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropicアカウントのメールアドレスは変更できないとの報告",
+      "original_title": "Tell HN: You can't ever change your Anthropic email",
+      "summary": "Tell HNで、Anthropicのアカウントに登録したメールアドレスを後から変更できないという点が共有され、416ポイント・274コメントの議論になりました。AIサービスのアカウント管理仕様に関する注意喚起として注目されています。",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51145835",
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "Anthropic",
+        "アカウント管理"
+      ],
+      "related": []
+    },
+    {
+      "title": "チャットタイトルと位置情報が不正対策プロバイダーに誤って共有",
+      "original_title": "Chat titles and location data erroneously shared with fraud prevention provider",
+      "summary": "チャットのタイトルと位置情報が、不正防止を担うプロバイダーに誤って共有されていたとする報告がHacker Newsで103ポイントを集めました。AIチャットサービスにおけるデータ共有範囲の問題を示す話題です。",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51141937",
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "プライバシー",
+        "インシデント",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "12月30日に顧客アカウント情報を公開状態にしていたと報告",
+      "original_title": "We exposed customer account details on December 30",
+      "summary": "「12月30日に顧客アカウントの詳細を露出させた」と題する報告がHacker Newsで117ポイントを集めました。設定ミスによる情報露出は運用側で起こり得る問題であり、公開範囲の検証や監視の重要性を再確認させます。",
+      "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51147603",
+      "author": null,
+      "category": "backend",
+      "score": 6,
+      "tags": [
+        "セキュリティ",
+        "インシデント"
+      ],
+      "related": []
+    },
+    {
+      "title": "Amazonで販売されていた玩具の携帯電話に、定期通信とSMS送信を行う隠しプログラム",
+      "original_title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "summary": "Amazonで販売されていた玩具の電話機に、チェックインして文字メッセージを送信する隠しプログラムが含まれていたと報じられ、334ポイントを集めました。低価格なハードウェア製品のファームウェア検証の重要性を示す事例です。",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51144190",
+      "author": null,
+      "category": "mobile",
+      "score": 6,
+      "tags": [
+        "セキュリティ",
+        "ハードウェア",
+        "マルウェア"
+      ],
+      "related": []
+    },
+    {
+      "title": "AIエージェントに行列積バイナリを最適化させ、最大3.4倍高速化（Lean 4による等価性証明付き）",
+      "original_title": "AIエージェントに行列積のバイナリを最適化させたら、最大3.4倍速くなった: NoCompiler と Lean 4 による等価性証明付き",
+      "summary": "Clangの-O3でコンパイルされたC++線形代数ライブラリMTL5の行列積バイナリを、AIエージェントに直接編集させて最適化した取り組みです。NoCompilerとLean 4による等価性証明を組み合わせ、最大3.4倍の高速化が得られたと報告されています。",
+      "url": "https://qiita.com/Koukyosyumei/items/74a6b19e0e87fa54a268?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 6,
+      "tags": [
+        "AIエージェント",
+        "Lean 4",
+        "最適化",
+        "Codex"
+      ],
+      "related": []
+    },
+    {
+      "title": "ボトルネックはソフトウェアの供給ではなく需要ではないか",
+      "original_title": "What if the bottleneck is software demand, not supply?",
+      "summary": "AI時代のソフトウェア開発において、ボトルネックは供給ではなく需要側にあるのではないかという問いがHacker Newsで466ポイント・439コメントを集めました。エンジニアの将来像に関わる議論として関心が高い話題です。",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51147917",
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "AI",
+        "ソフトウェア開発",
+        "議論"
+      ],
+      "related": []
+    },
+    {
+      "title": "2027年のエンジニアの生き残り戦略を考えてみた（Zenn）",
+      "original_title": "2027年のエンジニアの生き残り戦略を考えてみた",
+      "summary": "Zennで68 likesを集めた、2027年のエンジニアの生き残り戦略を考察する記事です。関連して、AI駆動開発をリードする6人と2026年を振り返る記事も公開されており、年明けにAI時代のキャリアを見直す流れが見られます。",
+      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
+      "source": "zenn",
+      "post_url": null,
+      "author": "poly_soft",
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "キャリア",
+        "AI駆動開発",
+        "Zenn"
+      ],
+      "related": [
+        {
+          "source": "zenn",
+          "url": "https://zenn.dev/isamisushi/articles/597133d71880c6"
+        }
+      ]
+    },
+    {
+      "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
+      "original_title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
+      "summary": "Zennで27 likesを集めた、オンプレミスで動かすLLMが実務で使える水準に進化したとする記事です。ローカル実行の選択肢を検討している開発者にとって参考になる話題です。",
+      "url": "https://zenn.dev/neoai/articles/2832d92c146f4b",
+      "source": "zenn",
+      "post_url": null,
+      "author": "neoai",
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "ローカルLLM",
+        "オンプレミス",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "unsloth：ローカルでのLLM・拡散モデルの実行と学習",
+      "original_title": "unslothai/unsloth",
+      "summary": "GitHub Trendingで本日200 starsを獲得したunslothは、GGUFやMLXに対応し、Qwen4、DeepSeek-V4.1、Gemma 4、FLUXなどのモデルをローカルで実行・学習できるとされています。同じくトレンド入りしたllmfitは、手元のハードウェアで動かせるモデルを1コマンドで探せるツールです。",
+      "url": "https://github.com/unslothai/unsloth",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 5,
+      "tags": [
+        "unsloth",
+        "ローカルLLM",
+        "GitHub Trending"
+      ],
+      "related": [
+        {
+          "source": "github",
+          "url": "https://github.com/AlexsJones/llmfit"
+        }
+      ]
+    },
+    {
+      "title": "localhostに自動でサブドメインが付く",
+      "original_title": "localhost has automatic subdomains",
+      "summary": "「localhostには自動的にサブドメインがある」という話題がHacker Newsで872ポイント・199コメントを集めました。ローカル開発で複数サービスを扱う際に役立つ可能性のある知見として共有されています。",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "hn",
+      "post_url": "https://news.ycombinator.com/item?id=51146184",
+      "author": null,
+      "category": "web",
+      "score": 5,
+      "tags": [
+        "localhost",
+        "開発環境",
+        "ネットワーク"
+      ],
+      "related": []
+    },
+    {
+      "title": "huggingface/speech-to-speech：オープンモデルで音声エージェントを構築",
+      "original_title": "huggingface/speech-to-speech",
+      "summary": "Hugging Faceのspeech-to-speechは、オープンソースのモデルを使って音声エージェントを構築するためのリポジトリで、GitHub Trendingで195 starsを獲得しました。同じくトレンド入りしたMiniCPM-oも、見て・聞いて・話しながら考え行動するモデルとして紹介されています。",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "音声エージェント",
+        "Hugging Face",
+        "MiniCPM-o"
+      ],
+      "related": [
+        {
+          "source": "github",
+          "url": "https://github.com/OpenBMB/MiniCPM-o"
+        }
+      ]
+    },
+    {
+      "title": "NVIDIA/SkillEvaluator：AIエージェントのスキルとプラグインの多層評価フレームワーク",
+      "original_title": "NVIDIA/SkillEvaluator",
+      "summary": "NVIDIAのSkillEvaluatorは、AIエージェントのスキルやプラグインを、品質ゲート、セキュリティスキャン、ハーネス互換性チェック、意味的な重複検出などで多層的に評価するフレームワークです。GitHub Trendingに登場しました。",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "NVIDIA",
+        "エージェントスキル",
+        "評価"
+      ],
+      "related": []
+    },
+    {
+      "title": "Agents Don’t Hallucinate（Lobsters）",
+      "original_title": "Agents Don’t Hallucinate",
+      "summary": "Lobstersで47ポイントを集めたAI関連の記事で、エージェントと「ハルシネーション」という用語の関係を論じるものです。エージェント設計を考える際の視点として注目されています。",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/y8xygr/agents_don_t_hallucinate",
+      "author": null,
+      "category": "ai",
+      "score": 4,
+      "tags": [
+        "AIエージェント",
+        "ハルシネーション"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ladybird：完全に独立したWebブラウザ",
+      "original_title": "LadybirdBrowser/ladybird",
+      "summary": "Rust製として紹介されるLadybirdは、既存エンジンに依存しない独立系のWebブラウザで、GitHub Trendingで本日161 starsを獲得しました。",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "web",
+      "score": 4,
+      "tags": [
+        "ブラウザ",
+        "Ladybird",
+        "Rust"
+      ],
+      "related": []
+    },
+    {
+      "title": "google/osv-scanner：osv.devのデータを使うGo製脆弱性スキャナー",
+      "original_title": "google/osv-scanner",
+      "summary": "google/osv-scannerは、osv.devが提供するデータを利用するGo製の脆弱性スキャナーで、GitHub Trendingで本日144 starsを獲得しました。依存関係の脆弱性チェックに使えるツールです。",
+      "url": "https://github.com/google/osv-scanner",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 4,
+      "tags": [
+        "セキュリティ",
+        "Go",
+        "脆弱性スキャン"
+      ],
+      "related": []
+    },
+    {
+      "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌（Zenn）",
+      "original_title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
+      "summary": "Zennで26 likesを集めた、筑波大学の学園祭を支えた生配信インフラを詳しく解説する記事です。配信基盤の構成を知る事例として参考になります。",
+      "url": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
+      "source": "zenn",
+      "post_url": null,
+      "author": "sohosai",
+      "category": "infra",
+      "score": 4,
+      "tags": [
+        "ライブ配信",
+        "インフラ",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
+      "original_title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
+      "summary": "Zennで31 likesを集めた、あるプロジェクトのバックエンド開発をPostgreSQLを中心に振り返る連載の第1回です。",
+      "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
+      "source": "zenn",
+      "post_url": null,
+      "author": "ncdc",
+      "category": "backend",
+      "score": 4,
+      "tags": [
+        "PostgreSQL",
+        "バックエンド",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "FFTのアルゴリズムを数学的に改善した話（Zenn）",
+      "original_title": "FFT のアルゴリズムを数学的に改善した話",
+      "summary": "Zennで84 likesを集めた、FFTのアルゴリズムを数学的に改善した取り組みを紹介する記事です。アルゴリズムの最適化に関心のある開発者向けの内容です。",
+      "url": "https://zenn.dev/genf740/articles/ef51af57052140",
+      "source": "zenn",
+      "post_url": null,
+      "author": "gen740",
+      "category": "backend",
+      "score": 4,
+      "tags": [
+        "FFT",
+        "アルゴリズム",
+        "Zenn"
+      ],
+      "related": []
+    },
+    {
+      "title": "motty：SSH・SFTP・VNC/RDP・AIアシスタントを1ウィンドウに統合したGo製デスクトップアプリ",
+      "original_title": "t8y2/motty",
+      "summary": "mottyは、SSH、SFTP、ポートフォワーディング、VNC/RDP、AIアシスタント、MCPを1つのネイティブウィンドウにまとめたGo製デスクトップアプリで、webviewを使わない構成とされています。Dockerでブラウザからも実行できます。",
+      "url": "https://github.com/t8y2/motty",
+      "source": "github",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 3,
+      "tags": [
+        "SSH",
+        "MCP",
+        "Go"
+      ],
+      "related": []
+    },
+    {
+      "title": "pg_statement_rollback v1.7 リリース",
+      "original_title": "pg_statement_rollback v1.7 has been released",
+      "summary": "PostgreSQL向け拡張のpg_statement_rollbackがv1.7としてリリースされたことがLobstersで共有されました。",
+      "url": "https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/",
+      "source": "lobsters",
+      "post_url": "https://lobste.rs/s/kffs8c/pg_statement_rollback_v1_7_has_been",
+      "author": null,
+      "category": "backend",
+      "score": 3,
+      "tags": [
+        "PostgreSQL",
+        "リリース"
+      ],
+      "related": []
+    },
+    {
+      "title": "Databricks の Unity Catalog とは (2027年版)",
+      "original_title": "Databricks の Unity Catalog とは (2027年版): 2022年の記事から変わったもの、変わっていないもの",
+      "summary": "2022年3月に書かれたUnity Catalog解説記事を改めて更新し、2022年版から変わった点と変わっていない点を整理した記事です。",
+      "url": "https://qiita.com/taka_yayoi/items/968e66da95880c07903d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "source": "rss",
+      "post_url": null,
+      "author": null,
+      "category": "infra",
+      "score": 3,
+      "tags": [
+        "Databricks",
+        "Unity Catalog"
+      ],
+      "related": []
+    }
+  ]
+}
